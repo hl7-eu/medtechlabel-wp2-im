@@ -1,13 +1,13 @@
 { 
   "name": "hl7-eu.medtechlabel.template",
+  "version": "1.0.0",
   "type": "fhir.template",
   "license": "CC0-1.0",
-  "description": "HL7-EU IG Template",
+  "description": "HL7-EU MedTechLabel IG Template",
   "author": "http://hl7-europe.org/fhir",
   "canonical": "http://hl7-europe.org/fhir/templates/hl7-eu.medtechlabel.template",
   "base": "fhir.base.template",
   "dependencies": {
-    "fhir.base.template": "current"
-  },
-  "version": "1.0.0"
+    "fhir.base.template": "1.0.0"
+  }
 }
