@@ -32,6 +32,8 @@ Description: "**Type of Digital Label Element**"
 * #format "format" "formats for representing data"
 * #text "text" "special fixed strings"
 * #actor "actor" "actor in a process"
+* #ignore "ignore" "ignore"
+
 
 //ValueSet
 

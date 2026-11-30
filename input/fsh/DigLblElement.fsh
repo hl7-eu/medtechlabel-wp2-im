@@ -102,16 +102,16 @@ This list is also referred to as *digital label element library*.
     * #container "container" "box containing the items"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #package "package" "outer container declared as the complete product"
+    * #package "package" "outer container declared as the complete product, can ombody other containers"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
   * #organization "organization" "any kind of an organization being involved"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
-  * #person "Person" "person"
+  * #person "Person" "any type of person"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
-    * #naturalPerson "natural person" "natural person"
+    * #naturalPerson "natural person" "natural (living) person"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
     * #jurisdictionalPerson "jurisdictional person" "jurisdictional person"
@@ -131,6 +131,8 @@ This list is also referred to as *digital label element library*.
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
     * #digitalLabel "digital Label" "digital label, potentially misleading with its generic meaning"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #ignore
     * #printedLabel "printed Label" "label in printed format"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -181,7 +183,7 @@ This list is also referred to as *digital label element library*.
     * #specification "specification" "specification"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
-      * #standard "standard" "standard"
+      * #standard "standard" "standard document, eg. ISO, IEC etc."
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
         * #iso639 "ISO 639" "ISO 639: language codes"
@@ -290,19 +292,19 @@ This list is also referred to as *digital label element library*.
   * #information "information" "any kind of information about the product"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
-    * #addtlInfo "additional information"
+    * #addtlInfo "additional information" "information provided in addition to other documentation"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
     * #accompanyingInfo "accompanying information" "information supplied by the manufacturer"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #generalInfo "general information"
+    * #generalInfo "general information" "general information describing the product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #packagingInfo "packaging information"
+    * #packagingInfo "packaging information" "information about the package and its containment"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #safetyInfo "safety information"
+    * #safetyInfo "safety information" "safety information"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
     * #markingInfo "marking" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
@@ -311,13 +313,13 @@ This list is also referred to as *digital label element library*.
   * #instruction "instruction" "any kind of instruction for someone"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
-    * #specialOperatingInstruction "special operating instruction"
+    * #specialOperatingInstruction "special operating instruction" "instruction for operating the device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #instructionForUse "instruction for use"
+    * #instructionForUse "instruction for use" "instructions for using this device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #requirement "requirement"
+    * #requirement "requirement" "any kind of requirement in combination with this device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
   * #risk "risk" "risk when using the product"
@@ -325,7 +327,7 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueString = "this branch is mentioned and belongs to the general development of MDs but is not further considered here"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #abstract
-    * #generalRisk "general risk"
+    * #generalRisk "general risk" "general risk"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
     * #residualRisk "residual risk" "remaining risk after mitigation"
@@ -337,41 +339,45 @@ This list is also referred to as *digital label element library*.
       * #microbialHazard "microbial hazard" "microbial hazard"
         * #infection "infection"
       * #environmentalHazard "environmental hazard" "environmental hazard"
-      * #radiationHazard "radiation hazard"
-      * #allergicReactionHazard "allergic reaction hazard"
-      * #physicalHazard "physical hazard"
+      * #radiationHazard "radiation hazard" "radiation hazard"
+      * #allergicReactionHazard "allergic reaction" "allergic reaction hazard"
+      * #physicalHazard "physical" "physical hazard"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #legal
-      * #carcinogenicHazard "carcinogenic"
+      * #carcinogenicHazard "carcinogenic" "carcinogenic hazard"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #legal
-      * #mutagenicHazard "mutagenic"
+      * #mutagenicHazard "mutagenic" "mutagenic hazard"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #legal
-      * #toxicHazard "toxic"
+      * #toxicHazard "toxic" "toxic hazard"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #legal
-        * #toxicToReproductionHazard "toxic to reproduction"
+        * #toxicToReproductionHazard "toxic to reproduction" "toxic to reproduction hazard"
           * ^property[+].code = #requirement
           * ^property[=].valueCode = #legal
-      * #endocrineDisruptingHazard "endcorine disrupting"
+      * #endocrineDisruptingHazard "endcorine disrupting" "endcorine disrupting hazard"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #legal
-    * #riskControlMeasure "risk control measure"
+    * #riskControlMeasure "risk control measure" "risk control measure"
   * #intendedUse "intended use" "description of the intended use (normally in combination with any risk)"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
-  * #criticalCharacteristic "critical characteristics"
+  * #criticalCharacteristic "critical characteristics" "critical characteristics"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
     * ^property[+].code = #comment
     * ^property[=].valueString = "belongs to properties?"
-  * #environment "environment"
+  * #environment "environment" "environment"
     * ^property[+].code = #comment
     * ^property[=].valueString = "as object or just as element?"
-  * #interface "interface"
-  * #policy "policy"
-    * #applicablePolicy "applicable policy"
+  * #interface "interface" "interface"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #model
+  * #policy "policy" "policy"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #model
+    * #applicablePolicy "applicable policy" "applicable policy"
   * #authority "authority" "any kind of an authority; could be an organization or person"
   * #role "role" "role that someone plays"
     * ^property[+].code = #comment
@@ -381,7 +387,7 @@ This list is also referred to as *digital label element library*.
     * #rolePatient "patient (role)"
     * #roleManufracturer "manufacturer (role)"
     * #roleProducer "producer (role)"
-  * #jurisdiction "jurisdiction"
+  * #jurisdiction "jurisdiction" "jurisdiction"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #abstract
   * #lot "lot" "defined amount of material or a defined number of medical devices, including finished product and accessories, that is manufactured in one process or a series of related processes and is intended to be homogenous"
@@ -450,7 +456,7 @@ This list is also referred to as *digital label element library*.
     * #organizationName "organization name" "name of an organization"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #productName "name of the product"
+    * #productName "product name" "name of the product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #synonym
@@ -520,24 +526,24 @@ This list is also referred to as *digital label element library*.
     * #usageCountByTime "usage count by time (period of time^)"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-  * #date "any date"
+  * #date "any date" "any date"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #abstract
-    * #productionDate "production date"
+    * #productionDate "production date" "date when this specific device has been produced"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #synonym
       * ^property[=].valueCode = #manufacturingDate
-    * #manufacturingDate "production date"
+    * #manufacturingDate "production date" "date when this specific device has been produced"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #dateSafeForUse "date until safe for use"
+    * #dateSafeForUse "date until safe for use" "date until this device is safe for use"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #revisionDate "revision date"
+    * #revisionDate "revision date" "revision date"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-  * #size "size" "size"
+  * #size "size" "size information for this device"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
     * #physicalSize "physical size" "physical size of the medical device"
@@ -1686,6 +1692,7 @@ This list is also referred to as *digital label element library*.
   * ^property[+].code = #inactive
   * ^property[=].valueBoolean = true
   * #use "use" "use"
+  * #ignore "ignore" "ignore element"
   * #dleType "dleType" "dleType"
   * #model "model" "model"
   * #legal "legal" "legal"

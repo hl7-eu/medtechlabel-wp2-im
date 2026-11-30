@@ -1,6 +1,8 @@
 @ECHO OFF
 setlocal enabledelayedexpansion
 
+CD /D "%~dp0.."
+
 SET "dlurl=https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar"
 SET "publisher_jar=publisher.jar"
 SET "input_cache_path=%CD%\input-cache\"
