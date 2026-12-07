@@ -191,11 +191,11 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #identifiedBy
   * ^property[=].valueCode = #modelNumber
 
-* #sparePart "spart part" "spare part replacing whole or part of the original medical device"
+* #sparePart "spare part" "spare part replacing whole or part of the original medical device"
 * #battery "battery" "battery providing electrical power to a medical device"
 * #component "component" "component of the medical device"
 * #detachableComponent "detachable component" "detachable component of the medical device"
-* #accessory "accessory"
+* #accessory "accessory" "additional accompanying item to be used with the device"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #consumableComponent
   * ^property[+].code = #parent
@@ -206,9 +206,9 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #catalogNumber
   * ^property[+].code = #identifiedBy
   * ^property[=].valueCode = #udi
-* #consumableComponent "consumable component"
+* #consumableComponent "consumable component" "item that is consumed during usage and requires refill"
 * #container "container" "box containing the items"
-* #package "package" "outer container declared as the complete product"
+* #package "package" "outer container declared as the complete product, can embody other containers"
 * #organization "organization" "any kind of an organization being involved"
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #organizationName
@@ -219,7 +219,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #implies
   * ^property[=].valueCode = #responsible
 
-* #person "Person" "person"
+* #person "Person" "any type of person"
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #personName
   * ^property[+].code = #hasComponent
@@ -227,7 +227,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #contactInformation
 
-* #naturalPerson "natural person" "natural person"
+* #naturalPerson "natural person" "natural (living) person"
 * #jurisdictionalPerson "jurisdictional person" "jurisdictional person"
 * #animal "Animal" "animal"
 
@@ -418,15 +418,15 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #instructionForUse
 * #installationManual "installation manual" "manual describing the installation of the product"
-* #quickReferenceGuide "quick reference guide"
+* #quickReferenceGuide "quick reference guide" "a guide with a short introduction listing the most important details to know"
 * #protocol "protocol" "protocol of electronic interface"
 * #disposeInformation "dispose information" "information for disposing a medical device"
 * #passport "passport" "any kind of passport, that collects or accomponies information"
 * #implantCard "implant card" "information about an implanted medical device"
 * #digitalImplantCard "digital implant card" "information about an implanted medical device"
-* #batteryPassport "battery passport" 
+* #batteryPassport "battery passport"
 * #specification "specification" "specification"
-* #standard "standard" "standard"
+* #standard "standard" "standard document, eg. ISO, IEC etc."
   * ^property[+].code = #mentions
   * ^property[=].valueCode = #iso3166
   * ^property[+].code = #mentions
@@ -622,13 +622,23 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #iso7010 "ISO 7010" "ISO 7010: Safety colours and safety signs"
 * #iso14617 "ISO 14617" "ISO 14617: Graphical symbols for diagrams"
 * #iso14971 "ISO 14971" "ISO 14971: Medical Devices - Application of Risk Management"
-* #iso15223 "ISO 15223" "ISO 15223: Medical devices - Symbols to be used with information to be supplied by the manufacturer"
+* #iso15223 "ISO 15223:2021" "ISO 15223:2021: Medical devices - Symbols to be used with information to be supplied by the manufacturer"
+* #iso18113 "ISO 18113:2022" "ISO 18113"
+* #iso18113-1 "ISO 18113-1:2022" "ISO 18113-1: Common IVD information (Part 1)"
+* #iso18113-2 "ISO 18113-2:2022" "ISO 18113-2: Professional reagents (Part 2)"
+* #iso18113-3 "ISO 18113-3:2022" "ISO 18113-3: Professional instruments (Part 3)"
+* #iso18113-4 "ISO 18113-4:2022" "ISO 18113-4: Professional Self-testing reagents (Part 4)"
+* #iso18113-5 "ISO 18113-5:2022" "ISO 18113-5: Professional Self-testing instruments (Part 5)"
+* #iso18975 "ISO/IEC 18975:2024" "ISO/IEC 18975:2024: HTTP identifiers"
 * #iso20417 "ISO 20417" "ISO 20417:2026"
+* #iso23903 "ISO 23903" "ISO 23903:2021: Semantic integration"
+* #iso24884 "ISO 24884" "ISO 24884:2026: Electronic IFU delivery"
 * #iec60417 "IEC 60417" "IEC 60417: Medical devices - Graphical Symbols for use on Equipment (database)"
 * #iso80000 "ISO 80000" "ISO 80000: Quantity and Units"
 * #iec60878 "IEC/TR 60878" "IEC/TR 60878"
+* #iec82304 "IEC 82304" "IEC 82304"
 * #implementationGuide "IG" "implementation guide"
-* #productSpecification "product specification"	  
+* #productSpecification "product specification" "detailed specification describing the product"
 * #purpose "purpose" "purpose of use"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #diagnostics
@@ -658,7 +668,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #symbol
 
-* #addtlInfo "additional information"
+* #addtlInfo "additional information" "information provided in addition to other documentation"
 * #accompanyingInfo "accompanying information" "information supplied by the manufacturer"
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #edocumentation
@@ -731,8 +741,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
   * ^property[+].code = #implies
   * ^property[=].valueCode = #knowledge
-* #generalInfo "general information"
-* #packagingInfo "packaging information"
+* #generalInfo "general information" "general information describing the product"
+* #packagingInfo "packaging information" "information about the package and its containment"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #noReuse
 
@@ -756,7 +766,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #authorizedRepresentative
 
-* #safetyInfo "safety information"
+* #safetyInfo "safety information" "safety information"
   * ^property[+].code = #implies
   * ^property[=].valueCode = #riskManagement
 
@@ -782,8 +792,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #implies
   * ^property[=].valueCode = #risk
 * #instruction "instruction" "any kind of instruction for someone"
-* #specialOperatingInstruction "special operating instruction"
-* #instructionForUse "instruction for use"
+* #specialOperatingInstruction "special operating instruction" "instruction for operating the device"
+* #instructionForUse "instruction for use" "instructions for using this device"
   * ^property[+].code = #implies
   * ^property[=].valueCode = #roleUser
 
@@ -808,9 +818,9 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #specialOperatingInstruction
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #warning
-* #requirement "requirement"
+* #requirement "requirement" "any kind of requirement in combination with this device"
 * #risk "risk" "risk when using the product"
-* #generalRisk "general risk"
+* #generalRisk "general risk" "general risk"
 * #residualRisk "residual risk" "remaining risk after mitigation"
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #limitation
@@ -823,21 +833,21 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #warning
-* #hazard "hazard"
-* #microbialHazard "microbial hazard"
+* #hazard "hazard" "hazard"
+* #microbialHazard "microbial hazard" "microbial hazard"
 * #infection "infection"
-* #environmentalHazard "environmental hazard"
-* #radiationHazard "radiation hazard"
-* #allergicReactionHazard "allergic reaction hazard"
-* #physicalHazard "physical hazard"
-* #carcinogenicHazard "carcinogenic"
-* #mutagenicHazard "mutagenic"
-* #toxicHazard "toxic"
-* #toxicToReproductionHazard "toxic to reproduction"
-* #endocrineDisruptingHazard "endcorine disrupting"
-* #riskControlMeasure "risk control measure"
+* #environmentalHazard "environmental hazard" "environmental hazard"
+* #radiationHazard "radiation hazard" "radiation hazard"
+* #allergicReactionHazard "allergic reaction" "allergic reaction hazard"
+* #physicalHazard "physical" "physical hazard"
+* #carcinogenicHazard "carcinogenic" "carcinogenic hazard"
+* #mutagenicHazard "mutagenic" "mutagenic hazard"
+* #toxicHazard "toxic" "toxic hazard"
+* #toxicToReproductionHazard "toxic to reproduction" "toxic to reproduction hazard"
+* #endocrineDisruptingHazard "endcorine disrupting" "endcorine disrupting hazard"
+* #riskControlMeasure "risk control measure" "risk control measure"
 * #intendedUse "intended use" "description of the intended use (normally in combination with any risk)"
-* #criticalCharacteristic "critical characteristics"
+* #criticalCharacteristic "critical characteristics" "critical characteristics"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #usability
   * ^property[+].code = #hasValue
@@ -846,7 +856,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #satisfaction
   * ^property[+].code = #hasComponent
   * ^property[=].valueCode = #humanBehavior
-* #environment "environment"
+* #environment "environment" "environment"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #useEnvironment
   * ^property[+].code = #hasComponent
@@ -854,9 +864,9 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #condition
-* #interface "interface"
-* #policy "policy"
-* #applicablePolicy "applicable policy"
+* #interface "interface" "interface"
+* #policy "policy" "policy"
+* #applicablePolicy "applicable policy" "applicable policy"
   * ^property[+].code = #defines
   * ^property[=].valueCode = #requirement
   * ^property[+].code = #defines
@@ -870,7 +880,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #rolePatient "patient (role)"
 * #roleManufracturer "manufacturer (role)"
 * #roleProducer "producer (role)"
-* #jurisdiction "jurisdiction"
+* #jurisdiction "jurisdiction" "jurisdiction"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #countryOfOrigin
 * #lot "lot" "defined amount of material or a defined number of medical devices, including finished product and accessories, that is manufactured in one process or a series of related processes and is intended to be homogenous"
@@ -1004,7 +1014,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #organizationName "organization name" "name of an organization"
   * ^property[+].code = #hasDataType
   * ^property[=].valueCode = #DTstring
-* #productName "name of the product"
+* #productName "product name" "name of the product"
 * #tradeName "trade name" "trade name for the product"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #registered
@@ -1069,7 +1079,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #usageCount "usage count"
 * #usageCountByCycle "usage count by cycle (repetitions)"
 * #usageCountByTime "usage count by time (period of time^)"
-* #date "any date"
+* #date "any date" "any date"
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #dateYYYYMMDD
 
@@ -1078,15 +1088,15 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #dateYYYY
-* #productionDate "production date"
+* #productionDate "production date" "date when this specific device has been produced"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #symbolIso7000
-* #manufacturingDate "production date"
-* #dateSafeForUse "date until safe for use"
+* #manufacturingDate "production date" "date when this specific device has been produced"
+* #dateSafeForUse "date until safe for use" "date until this device is safe for use"
   * ^property[+].code = #identifiedBy
   * ^property[=].valueCode = #symbolIso7000
-* #revisionDate "revision date"
-* #size "size" "size"
+* #revisionDate "revision date" "revision date"
+* #size "size" "size information for this device"
 * #physicalSize "physical size" "physical size of the medical device"
 * #height "height" "height"
 * #width "width" "width"
@@ -1375,10 +1385,10 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #methodOfSterilization "method of sterilization"
 * #methodOfRiskElimination "method of risk elimination"
 * #methodOfRadiationProtection "protective measure against radiation"
-* #origin "origin"
-* #biologicalOrigin "biological origin"
-* #humanOrigin "human origin"
-* #animalOrigin "animal origin"
+* #origin "origin" "origin"
+* #biologicalOrigin "biological origin" "material has biological origin"
+* #humanOrigin "human origin" "the material has a human origin"
+* #animalOrigin "animal origin" "the material comes from an animal"
 * #containment "contains ..."
 * #containsMedicalSubstance "contains medical substance"
 * #containsNanoParticle "contains nano particles"
@@ -1660,23 +1670,30 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #humanBlood "human blood"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #humanOrigin
-* #plasmaDerivative "plasma derivative" 
+* #plasmaDerivative "plasma derivative"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #humanOrigin
-* #tissue "tissue" 
+* #tissue "tissue"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #humanOrigin
-* #humanCell "human cell" 
+* #humanCell "human cell"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #humanOrigin
-* #animalCell "animal cell" 
+* #animalCell "animal cell"
 * #eudamed "European Database on Medical Devices (EUDAMED)"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #organization
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #organization
-* #AIsystem "AI system" 
-* #generativeAIsystem "generative AI system" 
+* #AIsystem "AI system"
+* #generativeAIsystem "generative AI system"
+* #supplemental "supplemental concepts" "following a list of items that are defined here to eliminate reference errors but should not be used for definitions"
+* #use "use" "use"
+* #ignore "ignore" "ignore element"
+* #dleType "dleType" "dleType"
+* #model "model" "model"
+* #legal "legal" "legal"
+* #synonym "synonym" "synonym"
 
 
 //ValueSet

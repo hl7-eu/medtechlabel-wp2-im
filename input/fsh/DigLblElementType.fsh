@@ -2,7 +2,7 @@
 
 CodeSystem: DigitalLabelElementTypeCS
 Id: DigitalLabelElementType
-Title: "Digital Label Element Type"
+Title: "Digital Label Element Type (CS)"
 Description: "**Type of Digital Label Element**"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/CodeSystem/DigitalLabelElementType"
@@ -39,7 +39,7 @@ Description: "**Type of Digital Label Element**"
 
 ValueSet: DigitalLabelElementTypeVS
 Id: DigitalLabelElementType
-Title: "Digital Label Element Type"
+Title: "Digital Label Element Type (VS)"
 Description: "**Type of Digital Label Element**"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElementType"

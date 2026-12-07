@@ -2,7 +2,7 @@
 
 CodeSystem: TablePropertyCS
 Id: TableProperty
-Title: "Table Property"
+Title: "Table Property (CS)"
 Description: "**Property** for Element Library"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty"
@@ -64,7 +64,7 @@ Description: "**Property** for Element Library"
 
 ValueSet: TablePropertyVS
 Id: TableProperty
-Title: "Table Property"
+Title: "Table Property (VS)"
 Description: "**Property** for Data Element Library"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/TableProperty"

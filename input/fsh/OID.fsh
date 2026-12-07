@@ -1,6 +1,6 @@
 CodeSystem: OIDCS
 Id: OID
-Title: "OID"
+Title: "OID (CS)"
 Description: "**OID**s used in this IG"
 
 * ^version = "1.0.0"
@@ -78,7 +78,7 @@ Description: "**OID**s used in this IG"
 
 ValueSet: OIDVS
 Id: OID
-Title: "OID"
+Title: "OID (VS)"
 Description: "**OID**s used in this IG"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/OID"

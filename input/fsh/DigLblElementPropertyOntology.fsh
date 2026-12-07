@@ -1,6 +1,6 @@
 CodeSystem: DigitalLabelElementPropertyOntologyCS
 Id: DigitalLabelElementPropertyOntology
-Title: "Digital Label Element Ontology for Properties"
+Title: "Digital Label Element Ontology for Properties (CS)"
 Description: "Ontology that supplements the **Digital Label Elements** (based on Supplement) for the different properties"
 
 * ^language = #en
@@ -72,7 +72,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
 ValueSet: DigitalLabelElementPropertyOntologyVS
 Id: DigitalLabelElementPropertyOntology
-Title: "Digital Label Element Ontology for Properties"
+Title: "Digital Label Element Ontology for Properties (VS)"
 Description: "Ontology for **properties** that supplements the **Digital Label Elements** (based on Supplement)"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElementPropertyOntology"

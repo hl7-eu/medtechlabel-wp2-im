@@ -1,6 +1,6 @@
 CodeSystem: DigitalLabelElementCS
 Id: DigitalLabelElement
-Title: "Digital Label Element"
+Title: "Digital Label Element (CS)"
 Description: """
 All possible **digital label elements** are listed in this codesystem
 in form of a taxonomy to help aligning it with.
@@ -66,8 +66,8 @@ This list is also referred to as *digital label element library*.
 // ======================= OBJECTS ==========================================
 
 * #object "any kind of object" "basic information objects for our model; these must be represented in the information model as classes"
-  * ^property[+].code = #inactive
-  * ^property[=].valueBoolean = true
+  * ^property[+].code = #status
+  * ^property[=].valueCode = #depracted
   * #physicalObject "physical Object" "an object that physically exists"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #abstract
@@ -79,7 +79,7 @@ This list is also referred to as *digital label element library*.
       * #medicalDevice "medical device" "instrument, apparatus, implement, machine, appliance, implant, reagent for in vitro use, software, material or other similar or related article, intended by the manufacturer to be used, alone or in combination, for patients (3.29), for one or more of the specific medical purpose(s)"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #model
-      * #sparePart "spart part" "spare part replacing whole or part of the original medical device"
+      * #sparePart "spare part" "spare part replacing whole or part of the original medical device"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #model
         * #battery "battery" "battery providing electrical power to a medical device"
@@ -102,7 +102,7 @@ This list is also referred to as *digital label element library*.
     * #container "container" "box containing the items"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
-    * #package "package" "outer container declared as the complete product, can ombody other containers"
+    * #package "package" "outer container declared as the complete product, can embody other containers"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
   * #organization "organization" "any kind of an organization being involved"
@@ -212,30 +212,30 @@ This list is also referred to as *digital label element library*.
           * ^property[=].valueCode = #standard
           * ^property[+].code = #comment
           * ^property[=].valueString = "PRI-02"
-        * #iso18113 "ISO 13113:2022" "ISO 18113"
+        * #iso18113 "ISO 18113:2022" "ISO 18113"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #standard
-          * #iso18113-1 "ISO 13113-1:2022" "ISO 18113-1: Common IVD information (Part 1)"
+          * #iso18113-1 "ISO 18113-1:2022" "ISO 18113-1: Common IVD information (Part 1)"
             * ^property[+].code = #dleType
             * ^property[=].valueCode = #standard
             * ^property[+].code = #comment
             * ^property[=].valueString = "PRI-04"
-          * #iso18113-2 "ISO 13113-2:2022" "ISO 18113-2: Professional reagents (Part 2)"
+          * #iso18113-2 "ISO 18113-2:2022" "ISO 18113-2: Professional reagents (Part 2)"
             * ^property[+].code = #dleType
             * ^property[=].valueCode = #standard
             * ^property[+].code = #comment
             * ^property[=].valueString = "PRI-05"
-          * #iso18113-3 "ISO 13113-3:2022" "ISO 18113-3: Professional instruments (Part 3)"
+          * #iso18113-3 "ISO 18113-3:2022" "ISO 18113-3: Professional instruments (Part 3)"
             * ^property[+].code = #dleType
             * ^property[=].valueCode = #standard
             * ^property[+].code = #comment
             * ^property[=].valueString = "PRI-06"
-          * #iso18113-4 "ISO 13113-4:2022" "ISO 18113-4: Professional Self-testing reagents (Part 4)"
+          * #iso18113-4 "ISO 18113-4:2022" "ISO 18113-4: Professional Self-testing reagents (Part 4)"
             * ^property[+].code = #dleType
             * ^property[=].valueCode = #standard
             * ^property[+].code = #comment
             * ^property[=].valueString = "PRI-07"
-          * #iso18113-5 "ISO 13113-5:2022" "ISO 18113-5: Professional Self-testing instruments (Part 5)"
+          * #iso18113-5 "ISO 18113-5:2022" "ISO 18113-5: Professional Self-testing instruments (Part 5)"
             * ^property[+].code = #dleType
             * ^property[=].valueCode = #standard
             * ^property[+].code = #comment
@@ -1688,7 +1688,7 @@ This list is also referred to as *digital label element library*.
 
 // ======================= SUPPLEMENTAL CONCEPTS ==========================================
   
-* #supplemental "supplemental concepts" "following a list of items that are defined here to eleminate reference errors but sohuld not be used for definitions"
+* #supplemental "supplemental concepts" "following a list of items that are defined here to eliminate reference errors but should not be used for definitions"
   * ^property[+].code = #inactive
   * ^property[=].valueBoolean = true
   * #use "use" "use"
@@ -1702,7 +1702,7 @@ This list is also referred to as *digital label element library*.
 
 ValueSet: DigitalLabelElementVS
 Id: DigitalLabelElement
-Title: "Digital Label Element"
+Title: "Digital Label Element (VS)"
 Description: "all concept/items from **Digital Label Element**"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"

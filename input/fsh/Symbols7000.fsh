@@ -1,6 +1,6 @@
 CodeSystem: Symbols7000CS
 Id: Symbols7000
-Title: "ISO 7000: Graphical Symbols for use on Equipment"
+Title: "ISO 7000: Graphical Symbols for use on Equipment (CS)"
 Description: """
 **ISO 7000** - Graphical Symbols for use on Equipment
 (This list contains the symbols from ISO 7000 that are mentioned in the standards somewhere.)
@@ -153,7 +153,7 @@ Description: """
 
 ValueSet: Symbols7000VS
 Id: Symbols7000
-Title: "ISO 7000: Graphical Symbols for use on Equipment"
+Title: "ISO 7000: Graphical Symbols for use on Equipment (VS)"
 Description: "**ISO 7000** - Graphical Symbols for use on Equipment"
 
 

@@ -1,6 +1,6 @@
 CodeSystem: SafetySign7010CategoryCS
 Id: SafetySign7010Category
-Title: "ISO 7010: Safety categories"
+Title: "ISO 7010: Safety categories (CS)"
 Description: "**ISO 7010** - Safety categories"
 
 * ^version = "0.1.0"
@@ -39,7 +39,7 @@ Description: "**ISO 7010** - Safety categories"
 
 ValueSet: SafetySign7010CategoryVS
 Id: SafetySign7010Category
-Title: "ISO 7010: Safety categories"
+Title: "ISO 7010: Safety categories (VS)"
 Description: "ISO 7010 - Safety categories"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/SafetySign7010Category"

@@ -1,6 +1,6 @@
 CodeSystem: RelationshipCS
 Id: Relationship
-Title: "Relationship"
+Title: "Relationship (CS)"
 Description: """
 **Relationship**
 """
@@ -50,7 +50,7 @@ Description: """
 
 ValueSet: RelationshipVS
 Id: Relationship
-Title: "Relationship"
+Title: "Relationship (VS)"
 Description: "**Relationship**"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/Relationship"

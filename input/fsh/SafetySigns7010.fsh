@@ -1,6 +1,6 @@
 CodeSystem: SafetySigns7010CS
 Id: SafetySigns7010
-Title: "ISO 7010: Safety colours and safety signs"
+Title: "ISO 7010: Safety colours and safety signs (CS)"
 Description: "**ISO 7010** - Safety colours and safety signs"
 
 * ^version = "0.1.0"
@@ -73,7 +73,7 @@ Description: "**ISO 7010** - Safety colours and safety signs"
 
 ValueSet: SafetySigns7010VS
 Id: SafetySigns7010
-Title: "ISO 7010: Safety Signs"
+Title: "ISO 7010: Safety colours and safety signs (VS)"
 Description: "**ISO 7010** - Safety Signs"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/SafetySigns7010"
