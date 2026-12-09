@@ -25,6 +25,8 @@ Description: """
   * ^designation[=].value = "objet"
   * ^designation[+].language = #nl
   * ^designation[=].value = "object"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "objeto"
 * #physicalObject "physical Object" "an object that physically exists"
   * ^designation[+].language = #de
   * ^designation[=].value = "physisch existierendes Objekt"
@@ -32,6 +34,8 @@ Description: """
   * ^designation[=].value = "objet physique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "fysiek object"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "objeto físico"
 * #product "product" "product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produkt"
@@ -39,6 +43,8 @@ Description: """
   * ^designation[=].value = "produit"
   * ^designation[+].language = #nl
   * ^designation[=].value = "product"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "producto"
 * #medicalDevice "medical device" "instrument, apparatus, implement, machine, appliance, implant, reagent for in vitro use, software, material or other similar or related article, intended by the manufacturer to be used, alone or in combination, for patients (3.29), for one or more of the specific medical purpose(s)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Medizinprodukt"
@@ -46,6 +52,8 @@ Description: """
   * ^designation[=].value = "dispositif médical"
   * ^designation[+].language = #nl
   * ^designation[=].value = "medisch hulpmiddel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "producto sanitario"
 * #sparePart "spare part" "spare part replacing whole or part of the original medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Ersatzteil"
@@ -53,6 +61,8 @@ Description: """
   * ^designation[=].value = "pièce de rechange"
   * ^designation[+].language = #nl
   * ^designation[=].value = "reserveonderdeel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "pieza de repuesto"
 * #battery "battery" "battery providing electrical power to a medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Batterie"
@@ -60,6 +70,8 @@ Description: """
   * ^designation[=].value = "batterie"
   * ^designation[+].language = #nl
   * ^designation[=].value = "batterij"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "batería"
 * #component "component" "component of the medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Komponente"
@@ -67,6 +79,8 @@ Description: """
   * ^designation[=].value = "composant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "component"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "componente"
 * #detachableComponent "detachable component" "detachable component of the medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "abtrennbare Komponente"
@@ -74,6 +88,8 @@ Description: """
   * ^designation[=].value = "composant amovible"
   * ^designation[+].language = #nl
   * ^designation[=].value = "afneembaar component"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "componente desmontable"
 * #accessory "accessory" "additional accompanying item to be used with the device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zubehör"
@@ -81,6 +97,8 @@ Description: """
   * ^designation[=].value = "accessoire"
   * ^designation[+].language = #nl
   * ^designation[=].value = "accessoire"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "accesorio"
 * #consumableComponent "consumable component" "item that is consumed during usage and requires refill"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verbrauchskomponente"
@@ -88,6 +106,8 @@ Description: """
   * ^designation[=].value = "composant consommable"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verbruikscomponent"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "componente consumible"
 * #container "container" "box containing the items"
   * ^designation[+].language = #de
   * ^designation[=].value = "Container/Behälter"
@@ -95,6 +115,8 @@ Description: """
   * ^designation[=].value = "conteneur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "container"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "contenedor"
 * #package "package" "outer container declared as the complete product, can embody other containers"
   * ^designation[+].language = #de
   * ^designation[=].value = "Paket"
@@ -102,6 +124,8 @@ Description: """
   * ^designation[=].value = "emballage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verpakking"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "embalaje"
 * #organization "organization" "any kind of an organization being involved"
   * ^designation[+].language = #de
   * ^designation[=].value = "Organisation"
@@ -109,6 +133,8 @@ Description: """
   * ^designation[=].value = "organisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "organisatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "organización"
 * #person "Person" "any type of person"
   * ^designation[+].language = #de
   * ^designation[=].value = "Person"
@@ -116,6 +142,8 @@ Description: """
   * ^designation[=].value = "personne"
   * ^designation[+].language = #nl
   * ^designation[=].value = "persoon"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "persona"
 * #naturalPerson "natural person" "natural (living) person"
   * ^designation[+].language = #de
   * ^designation[=].value = "natürliche Person"
@@ -123,6 +151,8 @@ Description: """
   * ^designation[=].value = "personne physique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "natuurlijke persoon"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "persona física"
 * #jurisdictionalPerson "jurisdictional person" "jurisdictional person"
   * ^designation[+].language = #de
   * ^designation[=].value = "juristische Person"
@@ -130,6 +160,8 @@ Description: """
   * ^designation[=].value = "personne morale"
   * ^designation[+].language = #nl
   * ^designation[=].value = "rechtspersoon"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "persona jurídica"
 * #animal "Animal" "animal"
   * ^designation[+].language = #de
   * ^designation[=].value = "Tier"
@@ -137,6 +169,8 @@ Description: """
   * ^designation[=].value = "animal"
   * ^designation[+].language = #nl
   * ^designation[=].value = "dier"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "animal"
 * #label "Label" "label for medicinal product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Label"
@@ -144,6 +178,8 @@ Description: """
   * ^designation[=].value = "étiquette"
   * ^designation[+].language = #nl
   * ^designation[=].value = "etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "etiqueta"
 * #electronicLabel "electronic Label" "label in electronic format"
   * ^designation[+].language = #de
   * ^designation[=].value = "elektr. Label"
@@ -151,6 +187,8 @@ Description: """
   * ^designation[=].value = "étiquette électronique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "elektronisch etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "etiqueta electrónica"
 * #digitalLabel "digital Label" "digital label, potentially misleading with its generic meaning"
   * ^designation[+].language = #de
   * ^designation[=].value = "digitales Label"
@@ -158,6 +196,8 @@ Description: """
   * ^designation[=].value = "étiquette numérique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "digitaal etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "etiqueta digital"
 * #printedLabel "printed Label" "label in printed format"
   * ^designation[+].language = #de
   * ^designation[=].value = "gedrucktes Label"
@@ -165,6 +205,8 @@ Description: """
   * ^designation[=].value = "étiquette imprimée"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gedrukt etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "etiqueta impresa"
 * #secondaryLabel "2nd Label" "any other label provided for medicinal product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zweitetikett"
@@ -172,6 +214,8 @@ Description: """
   * ^designation[=].value = "étiquette secondaire"
   * ^designation[+].language = #nl
   * ^designation[=].value = "secundair etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "etiqueta secundaria"
 * #document "document" "any kind of a document"
   * ^designation[+].language = #de
   * ^designation[=].value = "Dokument"
@@ -179,6 +223,8 @@ Description: """
   * ^designation[=].value = "document"
   * ^designation[+].language = #nl
   * ^designation[=].value = "document"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "documento"
 * #shippingDocument "shipping document" "document that is shipped with the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Versanddokument"
@@ -186,6 +232,8 @@ Description: """
   * ^designation[=].value = "document d'expédition"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verzenddocument"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "documento de envío"
 * #packagingList "packaging list" "list of items packaged with the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Packliste"
@@ -193,6 +241,8 @@ Description: """
   * ^designation[=].value = "liste de colisage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "paklijst"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "lista de embalaje"
 * #technicalDescription "technical description" "description with technical details"
   * ^designation[+].language = #de
   * ^designation[=].value = "Technische Beschreibung"
@@ -200,6 +250,8 @@ Description: """
   * ^designation[=].value = "description technique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "technische beschrijving"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "descripción técnica"
 * #installationManual "installation manual" "manual describing the installation of the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Installationsbeschreibung"
@@ -207,6 +259,8 @@ Description: """
   * ^designation[=].value = "manuel d'installation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "installatiehandleiding"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "manual de instalación"
 * #quickReferenceGuide "quick reference guide" "a guide with a short introduction listing the most important details to know"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kurzanleitung"
@@ -214,6 +268,8 @@ Description: """
   * ^designation[=].value = "guide de référence rapide"
   * ^designation[+].language = #nl
   * ^designation[=].value = "beknopte handleiding"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "guía de referencia rápida"
 * #protocol "protocol" "protocol of electronic interface"
   * ^designation[+].language = #de
   * ^designation[=].value = "Protokoll"
@@ -221,6 +277,8 @@ Description: """
   * ^designation[=].value = "protocole"
   * ^designation[+].language = #nl
   * ^designation[=].value = "protocol"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "protocolo"
 * #disposeInformation "dispose information" "information for disposing a medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Entsorgungsinformation"
@@ -228,6 +286,8 @@ Description: """
   * ^designation[=].value = "informations d'élimination"
   * ^designation[+].language = #nl
   * ^designation[=].value = "afvoerinformatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información de eliminación"
 * #passport "passport" "any kind of passport, that collects or accomponies information"
   * ^designation[+].language = #de
   * ^designation[=].value = "Pass"
@@ -235,6 +295,8 @@ Description: """
   * ^designation[=].value = "passeport"
   * ^designation[+].language = #nl
   * ^designation[=].value = "paspoort"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "pasaporte"
 * #implantCard "implant card" "information about an implanted medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Implantatausweis"
@@ -242,6 +304,8 @@ Description: """
   * ^designation[=].value = "carte d'implant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "implantaatkaart"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tarjeta de implante"
 //TODO: patients name/id, institution name/addresss, date of implantation		
 * #digitalImplantCard "digital implant card" "information about an implanted medical device"
   * ^designation[+].language = #de
@@ -250,6 +314,8 @@ Description: """
   * ^designation[=].value = "carte d'implant numérique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "digitale implantaatkaart"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tarjeta de implante digital"
 * #batteryPassport "battery passport"
   * ^designation[+].language = #de
   * ^designation[=].value = "Batteriepass"
@@ -257,6 +323,8 @@ Description: """
   * ^designation[=].value = "passeport de batterie"
   * ^designation[+].language = #nl
   * ^designation[=].value = "batterijpaspoort"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "pasaporte de batería"
 * #specification "specification" "specification"
   * ^designation[+].language = #de
   * ^designation[=].value = "Spezifikation"
@@ -264,6 +332,8 @@ Description: """
   * ^designation[=].value = "spécification"
   * ^designation[+].language = #nl
   * ^designation[=].value = "specificatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "especificación"
 * #standard "standard" "standard document, eg. ISO, IEC etc."
   * ^designation[+].language = #de
   * ^designation[=].value = "Standard"
@@ -271,12 +341,16 @@ Description: """
   * ^designation[=].value = "norme"
   * ^designation[+].language = #nl
   * ^designation[=].value = "norm"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "norma"
   * #iso639 "ISO 639" "ISO 639: language codes"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 639"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO 639"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 639"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO 639"
   * #iso3166 "ISO 3166" "ISO 3166: country codes"
     * ^designation[+].language = #de
@@ -285,12 +359,16 @@ Description: """
     * ^designation[=].value = "ISO 3166"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 3166"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 3166"
   * #iso3864 "ISO 3864" "ISO 3864: colours for safety signs"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 3864"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO 3864"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 3864"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO 3864"
   * #iso7000 "ISO 7000" "ISO 7000: Graphical Symbols for use on Equipment"
     * ^designation[+].language = #de
@@ -299,12 +377,16 @@ Description: """
     * ^designation[=].value = "ISO 7000"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 7000"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 7000"
   * #iso7010 "ISO 7010" "ISO 7010: Safety colours and safety signs"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 7010"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO 7010"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 7010"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO 7010"
   * #iso14617 "ISO 14617" "ISO 14617: Graphical symbols for diagrams"
     * ^designation[+].language = #de
@@ -313,12 +395,16 @@ Description: """
     * ^designation[=].value = "ISO 14617"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 14617"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 14617"
   * #iso14971 "ISO 14971" "ISO 14971: Medical Devices - Application of Risk Management"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 14971"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO 14971"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 14971"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO 14971"
   * #iso15223 "ISO 15223:2021" "ISO 15223:2021: Medical devices - Symbols to be used with information to be supplied by the manufacturer"
     * ^designation[+].language = #de
@@ -327,12 +413,16 @@ Description: """
     * ^designation[=].value = "ISO 15223:2021"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 15223:2021"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 15223:2021"
   * #iso18113 "ISO 18113:2022" "ISO 18113"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 18113:2022"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO 18113:2022"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 18113:2022"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO 18113:2022"
   * #iso18113-1 "ISO 18113-1:2022" "ISO 18113-1: Common IVD information (Part 1)"
     * ^designation[+].language = #de
@@ -341,12 +431,16 @@ Description: """
     * ^designation[=].value = "ISO 18113-1:2022"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 18113-1:2022"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 18113-1:2022"
   * #iso18113-2 "ISO 18113-2:2022" "ISO 18113-2: Professional reagents (Part 2)"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 18113-2:2022"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO 18113-2:2022"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 18113-2:2022"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO 18113-2:2022"
   * #iso18113-3 "ISO 18113-3:2022" "ISO 18113-3: Professional instruments (Part 3)"
     * ^designation[+].language = #de
@@ -355,12 +449,16 @@ Description: """
     * ^designation[=].value = "ISO 18113-3:2022"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 18113-3:2022"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 18113-3:2022"
   * #iso18113-4 "ISO 18113-4:2022" "ISO 18113-4: Professional Self-testing reagents (Part 4)"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 18113-4:2022"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO 18113-4:2022"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 18113-4:2022"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO 18113-4:2022"
   * #iso18113-5 "ISO 18113-5:2022" "ISO 18113-5: Professional Self-testing instruments (Part 5)"
     * ^designation[+].language = #de
@@ -369,12 +467,16 @@ Description: """
     * ^designation[=].value = "ISO 18113-5:2022"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 18113-5:2022"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 18113-5:2022"
   * #iso18975 "ISO/IEC 18975:2024" "ISO/IEC 18975:2024: HTTP identifiers"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO/IEC 18975:2024"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO/IEC 18975:2024"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO/IEC 18975:2024"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO/IEC 18975:2024"
   * #iso20417 "ISO 20417" "ISO 20417:2026"
     * ^designation[+].language = #de
@@ -383,12 +485,16 @@ Description: """
     * ^designation[=].value = "ISO 20417"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 20417"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 20417"
   * #iso23903 "ISO 23903" "ISO 23903:2021: Semantic integration"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 23903"
     * ^designation[+].language = #fr
     * ^designation[=].value = "ISO 23903"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 23903"
+    * ^designation[+].language = #es
     * ^designation[=].value = "ISO 23903"
   * #iso24884 "ISO 24884" "ISO 24884:2026: Electronic IFU delivery"
     * ^designation[+].language = #de
@@ -397,12 +503,16 @@ Description: """
     * ^designation[=].value = "ISO 24884"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 24884"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 24884"
   * #iec60417 "IEC 60417" "IEC 60417: Medical devices - Graphical Symbols for use on Equipment (database)"
     * ^designation[+].language = #de
     * ^designation[=].value = "IEC 60417"
     * ^designation[+].language = #fr
     * ^designation[=].value = "IEC 60417"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "IEC 60417"
+    * ^designation[+].language = #es
     * ^designation[=].value = "IEC 60417"
   * #iso80000 "ISO 80000" "ISO 80000: Quantity and Units"
     * ^designation[+].language = #de
@@ -411,12 +521,16 @@ Description: """
     * ^designation[=].value = "ISO 80000"
     * ^designation[+].language = #nl
     * ^designation[=].value = "ISO 80000"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 80000"
   * #iec60878 "IEC/TR 60878" "IEC/TR 60878"
     * ^designation[+].language = #de
     * ^designation[=].value = "IEC/TR 60878"
     * ^designation[+].language = #fr
     * ^designation[=].value = "IEC/TR 60878"
     * ^designation[+].language = #nl
+    * ^designation[=].value = "IEC/TR 60878"
+    * ^designation[+].language = #es
     * ^designation[=].value = "IEC/TR 60878"
   * #iec82304 "IEC 82304" "IEC 82304"
     * ^designation[+].language = #de
@@ -425,6 +539,8 @@ Description: """
     * ^designation[=].value = "IEC 82304"
     * ^designation[+].language = #nl
     * ^designation[=].value = "IEC 82304"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "IEC 82304"
 * #implementationGuide "IG" "implementation guide"
   * ^designation[+].language = #de
   * ^designation[=].value = "Implementierungsleitfaden"
@@ -432,6 +548,8 @@ Description: """
   * ^designation[=].value = "guide d'implémentation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "implementatiegids"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "guía de implementación"
 * #productSpecification "product specification" "detailed specification describing the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktspezifikation"
@@ -439,6 +557,8 @@ Description: """
   * ^designation[=].value = "spécification du produit"
   * ^designation[+].language = #nl
   * ^designation[=].value = "productspecificatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "especificación del producto"
 * #purpose "purpose" "purpose of use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zweck"
@@ -446,6 +566,8 @@ Description: """
   * ^designation[=].value = "finalité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "doel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "finalidad"
 * #pictogram "pictogram" "graphical representation of something"
   * ^designation[+].language = #de
   * ^designation[=].value = "Piktogramm"
@@ -453,6 +575,8 @@ Description: """
   * ^designation[=].value = "pictogramme"
   * ^designation[+].language = #nl
   * ^designation[=].value = "pictogram"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "pictograma"
 * #icon "icon" "symbol or icon"
   * ^designation[+].language = #de
   * ^designation[=].value = "Icon"
@@ -460,6 +584,8 @@ Description: """
   * ^designation[=].value = "icône"
   * ^designation[+].language = #nl
   * ^designation[=].value = "pictogram (icoon)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "icono"
 * #information "information" "any kind of information about the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Information"
@@ -467,6 +593,8 @@ Description: """
   * ^designation[=].value = "information"
   * ^designation[+].language = #nl
   * ^designation[=].value = "informatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información"
 * #addtlInfo "additional information" "information provided in addition to other documentation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zusatzinformation"
@@ -474,6 +602,8 @@ Description: """
   * ^designation[=].value = "information complémentaire"
   * ^designation[+].language = #nl
   * ^designation[=].value = "aanvullende informatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información adicional"
 * #accompanyingInfo "accompanying information" "information supplied by the manufacturer"
   * ^designation[+].language = #de
   * ^designation[=].value = "Begleitinformation"
@@ -481,6 +611,8 @@ Description: """
   * ^designation[=].value = "information d'accompagnement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "begeleidende informatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información de acompañamiento"
 * #generalInfo "general information" "general information describing the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "allgemeine Information"
@@ -488,6 +620,8 @@ Description: """
   * ^designation[=].value = "information générale"
   * ^designation[+].language = #nl
   * ^designation[=].value = "algemene informatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información general"
 * #packagingInfo "packaging information" "information about the package and its containment"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verpackungsinformation"
@@ -495,6 +629,8 @@ Description: """
   * ^designation[=].value = "information sur l'emballage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verpakkingsinformatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información sobre el embalaje"
 * #safetyInfo "safety information" "safety information"
   * ^designation[+].language = #de
   * ^designation[=].value = "Sicherheitsinformation"
@@ -502,6 +638,8 @@ Description: """
   * ^designation[=].value = "information de sécurité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "veiligheidsinformatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información de seguridad"
 * #markingInfo "marking" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kennzeichnung"
@@ -509,6 +647,8 @@ Description: """
   * ^designation[=].value = "marquage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "markering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marcado"
 * #instruction "instruction" "any kind of instruction for someone"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anweisung"
@@ -516,6 +656,8 @@ Description: """
   * ^designation[=].value = "instruction"
   * ^designation[+].language = #nl
   * ^designation[=].value = "instructie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "instrucción"
 * #specialOperatingInstruction "special operating instruction" "instruction for operating the device"
   * ^designation[+].language = #de
   * ^designation[=].value = "besondere Bedienungsanweisung"
@@ -523,6 +665,8 @@ Description: """
   * ^designation[=].value = "instruction d'utilisation particulière"
   * ^designation[+].language = #nl
   * ^designation[=].value = "speciale bedieningsinstructie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "instrucción de funcionamiento especial"
 * #instructionForUse "instruction for use" "instructions for using this device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Gebrauchsanweisung"
@@ -530,6 +674,8 @@ Description: """
   * ^designation[=].value = "notice d'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gebruiksaanwijzing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "instrucciones de uso"
 * #requirement "requirement" "any kind of requirement in combination with this device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anforderung"
@@ -537,6 +683,8 @@ Description: """
   * ^designation[=].value = "exigence"
   * ^designation[+].language = #nl
   * ^designation[=].value = "eis"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "requisito"
 * #risk "risk" "risk when using the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Risiko"
@@ -544,6 +692,8 @@ Description: """
   * ^designation[=].value = "risque"
   * ^designation[+].language = #nl
   * ^designation[=].value = "risico"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "riesgo"
 * #generalRisk "general risk" "general risk"
   * ^designation[+].language = #de
   * ^designation[=].value = "generelles Risiko"
@@ -551,6 +701,8 @@ Description: """
   * ^designation[=].value = "risque général"
   * ^designation[+].language = #nl
   * ^designation[=].value = "algemeen risico"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "riesgo general"
 * #residualRisk "residual risk" "remaining risk after mitigation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verbleibendes Risiko"
@@ -558,6 +710,8 @@ Description: """
   * ^designation[=].value = "risque résiduel"
   * ^designation[+].language = #nl
   * ^designation[=].value = "restrisico"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "riesgo residual"
 * #hazard "hazard" "hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "Gefahr"
@@ -565,6 +719,8 @@ Description: """
   * ^designation[=].value = "danger"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gevaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "peligro"
 * #microbialHazard "microbial hazard" "microbial hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "mikrobielle Gefährdung"
@@ -572,6 +728,8 @@ Description: """
   * ^designation[=].value = "danger microbien"
   * ^designation[+].language = #nl
   * ^designation[=].value = "microbieel gevaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "peligro microbiano"
 * #infection "infection"
   * ^designation[+].language = #de
   * ^designation[=].value = "Infektion"
@@ -579,6 +737,8 @@ Description: """
   * ^designation[=].value = "infection"
   * ^designation[+].language = #nl
   * ^designation[=].value = "infectie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "infección"
 * #environmentalHazard "environmental hazard" "environmental hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "Umweltgefährdung"
@@ -586,6 +746,8 @@ Description: """
   * ^designation[=].value = "danger pour l'environnement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "milieugevaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "peligro para el medio ambiente"
 * #radiationHazard "radiation hazard" "radiation hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "Strahlungsgefährdung"
@@ -593,6 +755,8 @@ Description: """
   * ^designation[=].value = "danger lié aux rayonnements"
   * ^designation[+].language = #nl
   * ^designation[=].value = "stralingsgevaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "peligro por radiación"
 * #allergicReactionHazard "allergic reaction" "allergic reaction hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "allergische Reaktion"
@@ -600,6 +764,8 @@ Description: """
   * ^designation[=].value = "réaction allergique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "allergische reactie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reacción alérgica"
 * #physicalHazard "physical" "physical hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "physikalisch"
@@ -607,6 +773,8 @@ Description: """
   * ^designation[=].value = "physique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "fysisch"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "físico"
 * #carcinogenicHazard "carcinogenic" "carcinogenic hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "karzinogen"
@@ -614,6 +782,8 @@ Description: """
   * ^designation[=].value = "cancérogène"
   * ^designation[+].language = #nl
   * ^designation[=].value = "kankerverwekkend"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "cancerígeno"
 * #mutagenicHazard "mutagenic" "mutagenic hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "mutagen"
@@ -621,6 +791,8 @@ Description: """
   * ^designation[=].value = "mutagène"
   * ^designation[+].language = #nl
   * ^designation[=].value = "mutageen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "mutágeno"
 * #toxicHazard "toxic" "toxic hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "toxisch"
@@ -628,6 +800,8 @@ Description: """
   * ^designation[=].value = "toxique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "giftig"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tóxico"
   * #toxicToReproductionHazard "toxic to reproduction" "toxic to reproduction hazard"
     * ^designation[+].language = #de
     * ^designation[=].value = "reproduktionstoxisch"
@@ -635,6 +809,8 @@ Description: """
     * ^designation[=].value = "toxique pour la reproduction"
     * ^designation[+].language = #nl
     * ^designation[=].value = "giftig voor de voortplanting"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "tóxico para la reproducción"
 * #endocrineDisruptingHazard "endcorine disrupting" "endcorine disrupting hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "endokrin wirksam"
@@ -642,6 +818,8 @@ Description: """
   * ^designation[=].value = "perturbateur endocrinien"
   * ^designation[+].language = #nl
   * ^designation[=].value = "hormoonontregelend"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "alterador endocrino"
 * #riskControlMeasure "risk control measure" "risk control measure"
   * ^designation[+].language = #de
   * ^designation[=].value = "Risiko-Kontrollmassnahme"
@@ -649,6 +827,8 @@ Description: """
   * ^designation[=].value = "mesure de maîtrise du risque"
   * ^designation[+].language = #nl
   * ^designation[=].value = "risicobeheersmaatregel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "medida de control del riesgo"
 * #intendedUse "intended use" "description of the intended use (normally in combination with any risk)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zweckbestimmung"
@@ -656,6 +836,8 @@ Description: """
   * ^designation[=].value = "utilisation prévue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "beoogd gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "finalidad prevista"
 * #criticalCharacteristic "critical characteristics" "critical characteristics"
   * ^designation[+].language = #de
   * ^designation[=].value = "kritische Merkmale"
@@ -663,6 +845,8 @@ Description: """
   * ^designation[=].value = "caractéristiques critiques"
   * ^designation[+].language = #nl
   * ^designation[=].value = "kritieke kenmerken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "características críticas"
 * #environment "environment" "environment"
   * ^designation[+].language = #de
   * ^designation[=].value = "Umgebung"
@@ -670,6 +854,8 @@ Description: """
   * ^designation[=].value = "environnement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "omgeving"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "entorno"
 * #interface "interface" "interface"
   * ^designation[+].language = #de
   * ^designation[=].value = "Schnittstelle"
@@ -677,6 +863,8 @@ Description: """
   * ^designation[=].value = "interface"
   * ^designation[+].language = #nl
   * ^designation[=].value = "interface"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "interfaz"
 * #policy "policy" "policy"
   * ^designation[+].language = #de
   * ^designation[=].value = "Policy"
@@ -684,6 +872,8 @@ Description: """
   * ^designation[=].value = "politique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "beleid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "política"
 * #applicablePolicy "applicable policy" "applicable policy"
   * ^designation[+].language = #de
   * ^designation[=].value = "anwendbare Policy"
@@ -691,6 +881,8 @@ Description: """
   * ^designation[=].value = "politique applicable"
   * ^designation[+].language = #nl
   * ^designation[=].value = "toepasselijk beleid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "política aplicable"
 * #authority "authority" "any kind of an authority; could be an organization or person"
   * ^designation[+].language = #de
   * ^designation[=].value = "Behörde"
@@ -698,12 +890,16 @@ Description: """
   * ^designation[=].value = "autorité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "autoriteit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "autoridad"
 * #role "role" "role that someone plays"
   * ^designation[+].language = #de
   * ^designation[=].value = "Rolle"
   * ^designation[+].language = #fr
   * ^designation[=].value = "rôle"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "rol"
+  * ^designation[+].language = #es
   * ^designation[=].value = "rol"
 * #roleUser "user (role)"
   * ^designation[+].language = #de
@@ -712,6 +908,8 @@ Description: """
   * ^designation[=].value = "utilisateur (rôle)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gebruiker (rol)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "usuario (rol)"
 * #roleLayUser "lay user (role)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Laie"
@@ -719,6 +917,8 @@ Description: """
   * ^designation[=].value = "profane (rôle)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "leek (rol)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "profano (rol)"
 * #rolePatient "patient (role)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Patient (Rolle)"
@@ -726,6 +926,8 @@ Description: """
   * ^designation[=].value = "patient (rôle)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "patiënt (rol)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "paciente (rol)"
 * #roleManufracturer "manufacturer (role)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Hersteller (Rolle)"
@@ -733,6 +935,8 @@ Description: """
   * ^designation[=].value = "fabricant (rôle)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "fabrikant (rol)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fabricante (rol)"
 * #roleProducer "producer (role)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produzent (Rolle)"
@@ -740,6 +944,8 @@ Description: """
   * ^designation[=].value = "producteur (rôle)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "producent (rol)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "productor (rol)"
 * #jurisdiction "jurisdiction" "jurisdiction"
   * ^designation[+].language = #de
   * ^designation[=].value = "Rechtsraum"
@@ -747,6 +953,8 @@ Description: """
   * ^designation[=].value = "juridiction"
   * ^designation[+].language = #nl
   * ^designation[=].value = "rechtsgebied"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "jurisdicción"
 * #lot "lot" "defined amount of material or a defined number of medical devices, including finished product and accessories, that is manufactured in one process or a series of related processes and is intended to be homogenous"
   * ^designation[+].language = #de
   * ^designation[=].value = "Los"
@@ -754,12 +962,16 @@ Description: """
   * ^designation[=].value = "lot"
   * ^designation[+].language = #nl
   * ^designation[=].value = "partij"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "lote"
 * #software "software" "software used in conjunction with the medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Software"
   * ^designation[+].language = #fr
   * ^designation[=].value = "logiciel"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "software"
+  * ^designation[+].language = #es
   * ^designation[=].value = "software"
 
 
@@ -772,6 +984,8 @@ Description: """
   * ^designation[=].value = "élément de données"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gegevenselement"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "elemento de datos"
 * #identifier "identifier" "any kind of identifier"
   * ^designation[+].language = #de
   * ^designation[=].value = "Identifikator"
@@ -779,6 +993,8 @@ Description: """
   * ^designation[=].value = "identifiant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "identificatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "identificador"
 * #catalogNumber "catalog number" "number in a catalog"
   * ^designation[+].language = #de
   * ^designation[=].value = "Katalognummer"
@@ -786,6 +1002,8 @@ Description: """
   * ^designation[=].value = "numéro de catalogue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "catalogusnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de catálogo"
 * #productIdentifier "product identifier" "product identifier"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produkt-Identifikator"
@@ -793,6 +1011,8 @@ Description: """
   * ^designation[=].value = "identifiant du produit"
   * ^designation[+].language = #nl
   * ^designation[=].value = "productidentificatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "identificador del producto"
 * #productionControlIdentifier "production control identifier" "production control identifier"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktions-Identifikator"
@@ -800,6 +1020,8 @@ Description: """
   * ^designation[=].value = "identifiant de contrôle de production"
   * ^designation[+].language = #nl
   * ^designation[=].value = "productiecontrole-identificatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "identificador de control de producción"
 * #productCode "product code"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktcode"
@@ -807,13 +1029,17 @@ Description: """
   * ^designation[=].value = "code produit"
   * ^designation[+].language = #nl
   * ^designation[=].value = "productcode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código de producto"
 * #lotNumber "lot number" "lot number"
   * ^designation[+].language = #de
-  * ^designation[=].value = "Chargenbezeichnung"
+  * ^designation[=].value = "????"
   * ^designation[+].language = #fr
   * ^designation[=].value = "numéro de lot"
   * ^designation[+].language = #nl
   * ^designation[=].value = "partijnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de lote"
 * #batchNumber "batch number" "batch number"
   * ^designation[+].language = #de
   * ^designation[=].value = "Chargennummer"
@@ -821,6 +1047,8 @@ Description: """
   * ^designation[=].value = "numéro de lot de fabrication"
   * ^designation[+].language = #nl
   * ^designation[=].value = "batchnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de lote de fabricación"
 * #modelNumber "model number" "model number"
   * ^designation[+].language = #de
   * ^designation[=].value = "Modellnummer"
@@ -828,6 +1056,8 @@ Description: """
   * ^designation[=].value = "numéro de modèle"
   * ^designation[+].language = #nl
   * ^designation[=].value = "modelnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de modelo"
 * #serialNumber "serial number" "serial number"
   * ^designation[+].language = #de
   * ^designation[=].value = "Seriennummer"
@@ -835,6 +1065,8 @@ Description: """
   * ^designation[=].value = "numéro de série"
   * ^designation[+].language = #nl
   * ^designation[=].value = "serienummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de serie"
 * #versionIdentifier "version identifier" "version identifier"
   * ^designation[+].language = #de
   * ^designation[=].value = "Versionskennung"
@@ -842,6 +1074,8 @@ Description: """
   * ^designation[=].value = "identifiant de version"
   * ^designation[+].language = #nl
   * ^designation[=].value = "versie-identificatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "identificador de versión"
 * #donorIdentifier "donor identifier" "identifier for the donor"
   * ^designation[+].language = #de
   * ^designation[=].value = "Spenderkennung"
@@ -849,12 +1083,16 @@ Description: """
   * ^designation[=].value = "identifiant du donneur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "donoridentificatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "identificador del donante"
 * #udi "UDI" "unique device identifier"
   * ^designation[+].language = #de
   * ^designation[=].value = "UDI"
   * ^designation[+].language = #fr
   * ^designation[=].value = "IUD"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "UDI"
+  * ^designation[+].language = #es
   * ^designation[=].value = "UDI"
 * #symbolToIdentify "symbol to identify on a label" "what is the symbol used on a label to identify this product?"
   * ^designation[+].language = #de
@@ -863,12 +1101,16 @@ Description: """
   * ^designation[=].value = "symbole d'identification sur une étiquette"
   * ^designation[+].language = #nl
   * ^designation[=].value = "symbool ter identificatie op een etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "símbolo de identificación en una etiqueta"
 * #url "url" "URL or webaddress"
   * ^designation[+].language = #de
   * ^designation[=].value = "URL"
   * ^designation[+].language = #fr
   * ^designation[=].value = "URL"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "URL"
+  * ^designation[+].language = #es
   * ^designation[=].value = "URL"
 * #name "name" "name of something, eg. person, organization, product"
   * ^designation[+].language = #de
@@ -877,6 +1119,8 @@ Description: """
   * ^designation[=].value = "nom"
   * ^designation[+].language = #nl
   * ^designation[=].value = "naam"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre"
 * #personName "person name" "name of a person"
   * ^designation[+].language = #de
   * ^designation[=].value = "Personenname"
@@ -884,6 +1128,8 @@ Description: """
   * ^designation[=].value = "nom de la personne"
   * ^designation[+].language = #nl
   * ^designation[=].value = "persoonsnaam"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre de la persona"
 * #givenName "given name" "given or first name of a person"
   * ^designation[+].language = #de
   * ^designation[=].value = "Vorname"
@@ -891,6 +1137,8 @@ Description: """
   * ^designation[=].value = "prénom"
   * ^designation[+].language = #nl
   * ^designation[=].value = "voornaam"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre de pila"
 * #familyName "family name" "family name of a person"
   * ^designation[+].language = #de
   * ^designation[=].value = "Nachname"
@@ -898,6 +1146,8 @@ Description: """
   * ^designation[=].value = "nom de famille"
   * ^designation[+].language = #nl
   * ^designation[=].value = "achternaam"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "apellido"
 * #organizationName "organization name" "name of an organization"
   * ^designation[+].language = #de
   * ^designation[=].value = "Organisationsname"
@@ -905,6 +1155,8 @@ Description: """
   * ^designation[=].value = "nom de l'organisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "organisatienaam"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre de la organización"
 * #productName "product name" "name of the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktname"
@@ -912,6 +1164,8 @@ Description: """
   * ^designation[=].value = "nom du produit"
   * ^designation[+].language = #nl
   * ^designation[=].value = "productnaam"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre del producto"
 * #tradeName "trade name" "trade name for the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Handelsname"
@@ -919,6 +1173,8 @@ Description: """
   * ^designation[=].value = "nom commercial"
   * ^designation[+].language = #nl
   * ^designation[=].value = "handelsnaam"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre comercial"
 * #tradeMark "trade mark" "trade mark for the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Marke"
@@ -926,6 +1182,8 @@ Description: """
   * ^designation[=].value = "marque"
   * ^designation[+].language = #nl
   * ^designation[=].value = "merk"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marca"
 * #address "address" "address and parts thereof"
   * ^designation[+].language = #de
   * ^designation[=].value = "Adresse"
@@ -933,6 +1191,8 @@ Description: """
   * ^designation[=].value = "adresse"
   * ^designation[+].language = #nl
   * ^designation[=].value = "adres"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "dirección"
 * #street "street" "street name"
   * ^designation[+].language = #de
   * ^designation[=].value = "Straße"
@@ -940,6 +1200,8 @@ Description: """
   * ^designation[=].value = "rue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "straat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "calle"
 * #number "number" "number/house/floor"
   * ^designation[+].language = #de
   * ^designation[=].value = "Hausnummer"
@@ -947,6 +1209,8 @@ Description: """
   * ^designation[=].value = "numéro"
   * ^designation[+].language = #nl
   * ^designation[=].value = "huisnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número"
 * #city "city" "city"
   * ^designation[+].language = #de
   * ^designation[=].value = "Stadt"
@@ -954,6 +1218,8 @@ Description: """
   * ^designation[=].value = "ville"
   * ^designation[+].language = #nl
   * ^designation[=].value = "plaats"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "ciudad"
 * #state "state" "(federal) state"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bundesland"
@@ -961,6 +1227,8 @@ Description: """
   * ^designation[=].value = "état"
   * ^designation[+].language = #nl
   * ^designation[=].value = "staat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "estado"
 * #region "region" "region (by name)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Region"
@@ -968,6 +1236,8 @@ Description: """
   * ^designation[=].value = "région"
   * ^designation[+].language = #nl
   * ^designation[=].value = "regio"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "región"
 * #postalCode "postal code" "postal or ZIP code"
   * ^designation[+].language = #de
   * ^designation[=].value = "Postleitzahl"
@@ -975,6 +1245,8 @@ Description: """
   * ^designation[=].value = "code postal"
   * ^designation[+].language = #nl
   * ^designation[=].value = "postcode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código postal"
 * #country "country" "country as string or code (ISO 3166)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Land"
@@ -982,6 +1254,8 @@ Description: """
   * ^designation[=].value = "pays"
   * ^designation[+].language = #nl
   * ^designation[=].value = "land"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "país"
 * #title "title" "title"
   * ^designation[+].language = #de
   * ^designation[=].value = "Titel"
@@ -989,6 +1263,8 @@ Description: """
   * ^designation[=].value = "titre"
   * ^designation[+].language = #nl
   * ^designation[=].value = "titel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "título"
 * #description "description" "a long description"
   * ^designation[+].language = #de
   * ^designation[=].value = "Beschreibung"
@@ -996,6 +1272,8 @@ Description: """
   * ^designation[=].value = "description"
   * ^designation[+].language = #nl
   * ^designation[=].value = "beschrijving"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "descripción"
 * #timePeriod "period of time" "period of time"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zeitraum"
@@ -1003,6 +1281,8 @@ Description: """
   * ^designation[=].value = "période"
   * ^designation[+].language = #nl
   * ^designation[=].value = "periode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "período"
 * #expectedLifeTime "expected lifetime" "period specified by the manufacturer during which the product is expected to remain safe and effective for use"
   * ^designation[+].language = #de
   * ^designation[=].value = "erwartete Lebensdauer"
@@ -1010,6 +1290,8 @@ Description: """
   * ^designation[=].value = "durée de vie prévue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verwachte levensduur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "vida útil prevista"
 * #absoluteExpectedLifeTime "absolute" "absolute expected lifetime"
   * ^designation[+].language = #de
   * ^designation[=].value = "absolut"
@@ -1017,6 +1299,8 @@ Description: """
   * ^designation[=].value = "absolue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "absoluut"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "absoluta"
 * #relativeExpectedLifeTime "relative" "relative expected lifetime"
   * ^designation[+].language = #de
   * ^designation[=].value = "relativ"
@@ -1024,6 +1308,8 @@ Description: """
   * ^designation[=].value = "relative"
   * ^designation[+].language = #nl
   * ^designation[=].value = "relatief"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "relativa"
 * #expectedServiceTime "expected service Time" "expected time this product is in service"
   * ^designation[+].language = #de
   * ^designation[=].value = "erwartete Nutzungsdauer"
@@ -1031,6 +1317,8 @@ Description: """
   * ^designation[=].value = "durée de service prévue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verwachte gebruiksduur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tiempo de servicio previsto"
 * #shelfLife "shelf-life" "period during which a product maintains its stability"
   * ^designation[+].language = #de
   * ^designation[=].value = "Haltbarkeit"
@@ -1038,6 +1326,8 @@ Description: """
   * ^designation[=].value = "durée de conservation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "houdbaarheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "vida útil en almacenamiento"
 * #usageCount "usage count"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anzahl der Verwendungen"
@@ -1045,6 +1335,8 @@ Description: """
   * ^designation[=].value = "nombre d'utilisations"
   * ^designation[+].language = #nl
   * ^designation[=].value = "aantal keren gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de usos"
 * #usageCountByCycle "usage count by cycle (repetitions)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anzahl der Verwendungen nach Zyklen (Wiederholungen)"
@@ -1052,6 +1344,8 @@ Description: """
   * ^designation[=].value = "nombre d'utilisations par cycle (répétitions)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "aantal keren gebruik per cyclus (herhalingen)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de usos por ciclo (repeticiones)"
 * #usageCountByTime "usage count by time (period of time^)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anzahl der Verwendungen nach Zeit (Zeitraum)"
@@ -1059,6 +1353,8 @@ Description: """
   * ^designation[=].value = "nombre d'utilisations par durée (période)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "aantal keren gebruik per tijd (periode)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de usos por tiempo (período)"
 * #date "any date" "any date"
   * ^designation[+].language = #de
   * ^designation[=].value = "Datum"
@@ -1066,13 +1362,17 @@ Description: """
   * ^designation[=].value = "date"
   * ^designation[+].language = #nl
   * ^designation[=].value = "datum"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fecha"
 * #productionDate "production date" "date when this specific device has been produced"
   * ^designation[+].language = #de
-  * ^designation[=].value = "Herstellungsdatum"
+  * ^designation[=].value = "Produktionsdatum"
   * ^designation[+].language = #fr
   * ^designation[=].value = "date de production"
   * ^designation[+].language = #nl
   * ^designation[=].value = "productiedatum"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fecha de producción"
 * #manufacturingDate "production date" "date when this specific device has been produced"
   * ^designation[+].language = #de
   * ^designation[=].value = "Herstellungsdatum"
@@ -1080,6 +1380,8 @@ Description: """
   * ^designation[=].value = "date de fabrication"
   * ^designation[+].language = #nl
   * ^designation[=].value = "fabricagedatum"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fecha de fabricación"
 * #dateSafeForUse "date until safe for use" "date until this device is safe for use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verwendbar bis"
@@ -1087,6 +1389,8 @@ Description: """
   * ^designation[=].value = "date limite d'utilisation sûre"
   * ^designation[+].language = #nl
   * ^designation[=].value = "veilig te gebruiken tot"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fecha de caducidad"
 * #revisionDate "revision date" "revision date"
   * ^designation[+].language = #de
   * ^designation[=].value = "Revisionsdatum"
@@ -1094,6 +1398,8 @@ Description: """
   * ^designation[=].value = "date de révision"
   * ^designation[+].language = #nl
   * ^designation[=].value = "revisiedatum"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fecha de revisión"
 * #size "size" "size information for this device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Größe"
@@ -1101,6 +1407,8 @@ Description: """
   * ^designation[=].value = "taille"
   * ^designation[+].language = #nl
   * ^designation[=].value = "grootte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tamaño"
 * #physicalSize "physical size" "physical size of the medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "physische Größe"
@@ -1108,6 +1416,8 @@ Description: """
   * ^designation[=].value = "taille physique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "fysieke grootte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tamaño físico"
 * #height "height" "height"
   * ^designation[+].language = #de
   * ^designation[=].value = "Höhe"
@@ -1115,6 +1425,8 @@ Description: """
   * ^designation[=].value = "hauteur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "hoogte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "altura"
 * #width "width" "width"
   * ^designation[+].language = #de
   * ^designation[=].value = "Breite"
@@ -1122,6 +1434,8 @@ Description: """
   * ^designation[=].value = "largeur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "breedte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "anchura"
 * #depth "depth" "depth"
   * ^designation[+].language = #de
   * ^designation[=].value = "Tiefe"
@@ -1129,6 +1443,8 @@ Description: """
   * ^designation[=].value = "profondeur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "diepte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "profundidad"
 * #packagingSize "packaging size" "packaging size of the medical device in form of contained items"
   * ^designation[+].language = #de
   * ^designation[=].value = "Packungsgröße"
@@ -1136,6 +1452,8 @@ Description: """
   * ^designation[=].value = "taille de l'emballage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verpakkingsgrootte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tamaño del envase"
 * #marking "marking" "marking"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kennzeichnung"
@@ -1143,6 +1461,8 @@ Description: """
   * ^designation[=].value = "marquage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "markering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marcado"
 * #markCE "CE mark" "mark with CE symbol"
   * ^designation[+].language = #de
   * ^designation[=].value = "CE-Zeichen"
@@ -1150,6 +1470,8 @@ Description: """
   * ^designation[=].value = "marquage CE"
   * ^designation[+].language = #nl
   * ^designation[=].value = "CE-markering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marcado CE"
 * #statement "statement" "any kind of a statement"
   * ^designation[+].language = #de
   * ^designation[=].value = "Aussage"
@@ -1157,6 +1479,8 @@ Description: """
   * ^designation[=].value = "déclaration"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verklaring"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "declaración"
 * #justification "justification" "justification for (the omission) of an activity"
   * ^designation[+].language = #de
   * ^designation[=].value = "Begründung"
@@ -1164,6 +1488,8 @@ Description: """
   * ^designation[=].value = "justification"
   * ^designation[+].language = #nl
   * ^designation[=].value = "rechtvaardiging"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "justificación"
 * #compatibilityStatement "compatibility statement" "statement of compatibility"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kompatibilitätserklärung"
@@ -1171,6 +1497,8 @@ Description: """
   * ^designation[=].value = "déclaration de compatibilité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "compatibiliteitsverklaring"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "declaración de compatibilidad"
 * #conformityDeclarationEU "EU conformity declaration"
   * ^designation[+].language = #de
   * ^designation[=].value = "EU-Konformitätserklärung"
@@ -1178,6 +1506,8 @@ Description: """
   * ^designation[=].value = "déclaration UE de conformité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "EU-conformiteitsverklaring"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "declaración UE de conformidad"
 * #contactInformation "contact" "contact information"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kontaktinformation"
@@ -1185,6 +1515,8 @@ Description: """
   * ^designation[=].value = "coordonnées"
   * ^designation[+].language = #nl
   * ^designation[=].value = "contactgegevens"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "datos de contacto"
 * #telephoneNumber "telephone" "telephone number"
   * ^designation[+].language = #de
   * ^designation[=].value = "Telefonnummer"
@@ -1192,6 +1524,8 @@ Description: """
   * ^designation[=].value = "numéro de téléphone"
   * ^designation[+].language = #nl
   * ^designation[=].value = "telefoonnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de teléfono"
 * #mobilePhone "mobile" "mobile phone number"
   * ^designation[+].language = #de
   * ^designation[=].value = "Mobiltelefon"
@@ -1199,6 +1533,8 @@ Description: """
   * ^designation[=].value = "téléphone portable"
   * ^designation[+].language = #nl
   * ^designation[=].value = "mobiele telefoon"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "teléfono móvil"
 * #email "email" "email address"
   * ^designation[+].language = #de
   * ^designation[=].value = "Email"
@@ -1206,12 +1542,16 @@ Description: """
   * ^designation[=].value = "e-mail"
   * ^designation[+].language = #nl
   * ^designation[=].value = "e-mail"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "correo electrónico"
 * #fax "fax" "telefax"
   * ^designation[+].language = #de
   * ^designation[=].value = "Fax"
   * ^designation[+].language = #fr
   * ^designation[=].value = "fax"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "fax"
+  * ^designation[+].language = #es
   * ^designation[=].value = "fax"
 * #website "website" "(url of) website"
   * ^designation[+].language = #de
@@ -1220,6 +1560,8 @@ Description: """
   * ^designation[=].value = "site web"
   * ^designation[+].language = #nl
   * ^designation[=].value = "website"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sitio web"
 * #dataCarrier "data carier"
   * ^designation[+].language = #de
   * ^designation[=].value = "Datenträger"
@@ -1227,6 +1569,8 @@ Description: """
   * ^designation[=].value = "support de données"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gegevensdrager"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "soporte de datos"
 * #language "language"
   * ^designation[+].language = #de
   * ^designation[=].value = "Sprache"
@@ -1234,6 +1578,8 @@ Description: """
   * ^designation[=].value = "langue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "taal"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "idioma"
 * #educationalLevel "educational level"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bildungsniveau"
@@ -1241,6 +1587,8 @@ Description: """
   * ^designation[=].value = "niveau d'éducation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "opleidingsniveau"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nivel educativo"
 * #timeOfSynchronisation "time of synchronisation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zeitpunkt der Synchronisation"
@@ -1248,6 +1596,8 @@ Description: """
   * ^designation[=].value = "heure de synchronisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tijdstip van synchronisatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "hora de sincronización"
 * #summaryOfTesting "summary of testing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zusammenfassung der Prüfungen"
@@ -1255,6 +1605,8 @@ Description: """
   * ^designation[=].value = "résumé des essais"
   * ^designation[+].language = #nl
   * ^designation[=].value = "samenvatting van de tests"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "resumen de los ensayos"
 * #connectionSetting "connection setting"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verbindungseinstellung"
@@ -1262,6 +1614,8 @@ Description: """
   * ^designation[=].value = "paramètre de connexion"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verbindingsinstelling"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "parámetro de conexión"
 * #sterileBarrierConfiguration "sterile barrier configuration"
   * ^designation[+].language = #de
   * ^designation[=].value = "Konfiguration der Sterilbarriere"
@@ -1269,6 +1623,8 @@ Description: """
   * ^designation[=].value = "configuration de la barrière stérile"
   * ^designation[+].language = #nl
   * ^designation[=].value = "configuratie van de steriele barrière"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "configuración de la barrera estéril"
 * #unit "units" "units of measurement, eg. SI or UCUM"
   * ^designation[+].language = #de
   * ^designation[=].value = "Einheit"
@@ -1276,6 +1632,8 @@ Description: """
   * ^designation[=].value = "unités"
   * ^designation[+].language = #nl
   * ^designation[=].value = "eenheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "unidades"
 * #unitSI "SI units" "SI"
   * ^designation[+].language = #de
   * ^designation[=].value = "SI-Einheit"
@@ -1283,6 +1641,8 @@ Description: """
   * ^designation[=].value = "unités SI"
   * ^designation[+].language = #nl
   * ^designation[=].value = "SI-eenheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "unidades SI"
 * #unitUCUM "UCUM units" "Unified Codes for Units of Measurement (UCUM)"
   * ^designation[+].language = #de
   * ^designation[=].value = "UCUM Einheit"
@@ -1290,6 +1650,8 @@ Description: """
   * ^designation[=].value = "unités UCUM"
   * ^designation[+].language = #nl
   * ^designation[=].value = "UCUM-eenheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "unidades UCUM"
 
   
 // ======================= DATA TYPES ==========================================
@@ -1301,6 +1663,8 @@ Description: """
   * ^designation[=].value = "type de données"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gegevenstype"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tipo de datos"
 * #DTidentifier "identifier (DT)" "identifier (as datatype)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Identifikator (DT)"
@@ -1308,6 +1672,8 @@ Description: """
   * ^designation[=].value = "identifiant (DT)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "identificatie (DT)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "identificador (DT)"
 * #DTstring "string" "any character sequence"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zeichenkette"
@@ -1315,6 +1681,8 @@ Description: """
   * ^designation[=].value = "chaîne de caractères"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tekenreeks"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "cadena de caracteres"
 * #DTdate "date" "a date of any precision (YYYY,MM, DD)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Datum"
@@ -1322,6 +1690,8 @@ Description: """
   * ^designation[=].value = "date"
   * ^designation[+].language = #nl
   * ^designation[=].value = "datum"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fecha"
 * #DTtime "time" "time (clock)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Uhrzeit"
@@ -1329,6 +1699,8 @@ Description: """
   * ^designation[=].value = "heure"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tijd"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "hora"
 * #DTdateTime "time" "a point in time"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zeitpunkt"
@@ -1336,6 +1708,8 @@ Description: """
   * ^designation[=].value = "horodatage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tijdstip"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fecha y hora"
 * #DTcode "code" "coded information (code + codesystem + codesystemversion)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Code"
@@ -1343,6 +1717,8 @@ Description: """
   * ^designation[=].value = "code"
   * ^designation[+].language = #nl
   * ^designation[=].value = "code"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código"
 * #DTquantity "quantity" "physical quantity (value + unit)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Menge"
@@ -1350,6 +1726,8 @@ Description: """
   * ^designation[=].value = "quantité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "hoeveelheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "cantidad"
 * #DTlength "lentgh" "length (value + unit)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Länge"
@@ -1357,6 +1735,8 @@ Description: """
   * ^designation[=].value = "longueur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "lengte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "longitud"
 * #DTvolume "volume" "volume (value + unit)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Volumen"
@@ -1364,6 +1744,8 @@ Description: """
   * ^designation[=].value = "volume"
   * ^designation[+].language = #nl
   * ^designation[=].value = "volume"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "volumen"
 * #DTportion "portion"
   * ^designation[+].language = #de
   * ^designation[=].value = "Portion"
@@ -1371,6 +1753,8 @@ Description: """
   * ^designation[=].value = "portion"
   * ^designation[+].language = #nl
   * ^designation[=].value = "portie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "porción"
 
 
 // ======================= FORMATS ==========================================
@@ -1382,6 +1766,8 @@ Description: """
   * ^designation[=].value = "format"
   * ^designation[+].language = #nl
   * ^designation[=].value = "formaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formato"
 * #dateTimeFormat "date/time formats"
   * ^designation[+].language = #de
   * ^designation[=].value = "Datums-/Zeitformate"
@@ -1389,6 +1775,8 @@ Description: """
   * ^designation[=].value = "formats de date/heure"
   * ^designation[+].language = #nl
   * ^designation[=].value = "datum-/tijdnotaties"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formatos de fecha/hora"
 * #dateYYYY "format as YYYY"
   * ^designation[+].language = #de
   * ^designation[=].value = "Format JJJJ"
@@ -1396,6 +1784,8 @@ Description: """
   * ^designation[=].value = "format AAAA"
   * ^designation[+].language = #nl
   * ^designation[=].value = "formaat JJJJ"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formato AAAA"
 * #dateYYYYMM "format as YYYY-MM"
   * ^designation[+].language = #de
   * ^designation[=].value = "Format JJJJ-MM"
@@ -1403,6 +1793,8 @@ Description: """
   * ^designation[=].value = "format AAAA-MM"
   * ^designation[+].language = #nl
   * ^designation[=].value = "formaat JJJJ-MM"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formato AAAA-MM"
 * #dateYYYYMMDD "format as YYYY-MM-DD"
   * ^designation[+].language = #de
   * ^designation[=].value = "Format JJJJ-MM-TT"
@@ -1410,6 +1802,8 @@ Description: """
   * ^designation[=].value = "format AAAA-MM-JJ"
   * ^designation[+].language = #nl
   * ^designation[=].value = "formaat JJJJ-MM-DD"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formato AAAA-MM-DD"
 * #timeFormat "time formats"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zeitformate"
@@ -1417,6 +1811,8 @@ Description: """
   * ^designation[=].value = "formats d'heure"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tijdnotaties"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formatos de hora"
 //    * #timeHHMMSS "format as HH:MM:SS"
 * #stringFormat "string formats" "any sequence of characters"
   * ^designation[+].language = #de
@@ -1425,6 +1821,8 @@ Description: """
   * ^designation[=].value = "formats de chaîne"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tekenreeksformaten"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formatos de cadena"
 * #numericFormat "numeric format" "any sequence of numbers"
   * ^designation[+].language = #de
   * ^designation[=].value = "numerisches Format"
@@ -1432,6 +1830,8 @@ Description: """
   * ^designation[=].value = "format numérique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "numeriek formaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formato numérico"
 * #alphanumericFormat "alphanumeric format" "any sequence of printable characters"
   * ^designation[+].language = #de
   * ^designation[=].value = "alphanumerisches Format"
@@ -1439,6 +1839,8 @@ Description: """
   * ^designation[=].value = "format alphanumérique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "alfanumeriek formaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formato alfanumérico"
 
 
 // ======================= PROCEDURES ==========================================
@@ -1450,6 +1852,8 @@ Description: """
   * ^designation[=].value = "procédure"
   * ^designation[+].language = #nl
   * ^designation[=].value = "procedure"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "procedimiento"
 * #documenting "documenting"
   * ^designation[+].language = #de
   * ^designation[=].value = "Dokumentieren"
@@ -1457,6 +1861,8 @@ Description: """
   * ^designation[=].value = "documentation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "documenteren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "documentación"
 * #labeling "labeling" "creating and attaching a label"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kennzeichnen"
@@ -1464,6 +1870,8 @@ Description: """
   * ^designation[=].value = "étiquetage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "etikettering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "etiquetado"
 * #relabeling "relabeling" "attaching a new label (different from the original)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Umkennzeichnen"
@@ -1471,6 +1879,8 @@ Description: """
   * ^designation[=].value = "réétiquetage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "heretikettering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reetiquetado"
 * #formatting "formatting data"
   * ^designation[+].language = #de
   * ^designation[=].value = "Formatieren von Daten"
@@ -1478,6 +1888,8 @@ Description: """
   * ^designation[=].value = "formatage des données"
   * ^designation[+].language = #nl
   * ^designation[=].value = "opmaken van gegevens"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formateo de datos"
 * #storing "storing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Lagern"
@@ -1485,6 +1897,8 @@ Description: """
   * ^designation[=].value = "stockage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "opslaan"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "almacenamiento"
 * #storingAfterUse "storing after use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Lagern nach Gebrauch"
@@ -1492,6 +1906,8 @@ Description: """
   * ^designation[=].value = "stockage après utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "opslaan na gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "almacenamiento después del uso"
 * #preparing "preparing for use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Vorbereiten zur Verwendung"
@@ -1499,6 +1915,8 @@ Description: """
   * ^designation[=].value = "préparation à l'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "voorbereiden voor gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "preparación para el uso"
 * #assembling "assembling for use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zusammenbauen zur Verwendung"
@@ -1506,6 +1924,8 @@ Description: """
   * ^designation[=].value = "assemblage pour l'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "assembleren voor gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "montaje para el uso"
 * #calibrating "calibrating for use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kalibrieren zur Verwendung"
@@ -1513,6 +1933,8 @@ Description: """
   * ^designation[=].value = "étalonnage pour l'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "kalibreren voor gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "calibración para el uso"
 * #manufacturing "manufacturing" "manufacturing of the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Herstellen"
@@ -1520,6 +1942,8 @@ Description: """
   * ^designation[=].value = "fabrication"
   * ^designation[+].language = #nl
   * ^designation[=].value = "vervaardigen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fabricación"
 * #testing "testing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Prüfen"
@@ -1527,6 +1951,8 @@ Description: """
   * ^designation[=].value = "essai"
   * ^designation[+].language = #nl
   * ^designation[=].value = "testen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "ensayo"
 * #repairing "repairing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Reparieren"
@@ -1534,6 +1960,8 @@ Description: """
   * ^designation[=].value = "réparation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "repareren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reparación"
 * #packaging "packing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verpacken"
@@ -1541,6 +1969,8 @@ Description: """
   * ^designation[=].value = "emballage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verpakken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "embalaje"
 * #repackaging "re-packaging"
   * ^designation[+].language = #de
   * ^designation[=].value = "Umverpacken"
@@ -1548,6 +1978,8 @@ Description: """
   * ^designation[=].value = "reconditionnement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "herverpakken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reenvasado"
 * #sterilePackaging "sterile packaging" "packaing under sterile conditions"
   * ^designation[+].language = #de
   * ^designation[=].value = "Sterilverpackung"
@@ -1555,6 +1987,8 @@ Description: """
   * ^designation[=].value = "conditionnement stérile"
   * ^designation[+].language = #nl
   * ^designation[=].value = "steriel verpakken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "envase estéril"
 * #qualityControl "quality control"
   * ^designation[+].language = #de
   * ^designation[=].value = "Qualitätskontrolle"
@@ -1562,6 +1996,8 @@ Description: """
   * ^designation[=].value = "contrôle qualité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "kwaliteitscontrole"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "control de calidad"
 * #riskManagement "managing risks"
   * ^designation[+].language = #de
   * ^designation[=].value = "Risikomanagement"
@@ -1569,6 +2005,8 @@ Description: """
   * ^designation[=].value = "gestion des risques"
   * ^designation[+].language = #nl
   * ^designation[=].value = "risicobeheer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "gestión de riesgos"
 * #registering "registering" "registration of the MD in an official registry, eg the EUDAMED UDI and device registration module"
   * ^designation[+].language = #de
   * ^designation[=].value = "Registrieren"
@@ -1576,6 +2014,8 @@ Description: """
   * ^designation[=].value = "enregistrement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "registreren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "registro"
 * #transporting "transport" "transporting the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Transport"
@@ -1583,6 +2023,8 @@ Description: """
   * ^designation[=].value = "transport"
   * ^designation[+].language = #nl
   * ^designation[=].value = "transport"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "transporte"
 * #importing "importing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Importieren"
@@ -1590,6 +2032,8 @@ Description: """
   * ^designation[=].value = "importation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "importeren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "importación"
 * #distributing "distributing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Vertreiben"
@@ -1597,6 +2041,8 @@ Description: """
   * ^designation[=].value = "distribution"
   * ^designation[+].language = #nl
   * ^designation[=].value = "distribueren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "distribución"
 * #installing "installing" "installing the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Installieren"
@@ -1604,6 +2050,8 @@ Description: """
   * ^designation[=].value = "installation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "installeren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "instalación"
 * #sterilizing "sterilizing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Sterilisieren"
@@ -1611,6 +2059,8 @@ Description: """
   * ^designation[=].value = "stérilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "steriliseren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "esterilización"
 * #maintaining "maintaining"
   * ^designation[+].language = #de
   * ^designation[=].value = "Instandhalten"
@@ -1618,6 +2068,8 @@ Description: """
   * ^designation[=].value = "maintenance"
   * ^designation[+].language = #nl
   * ^designation[=].value = "onderhouden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "mantenimiento"
 * #using "using"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verwenden"
@@ -1625,6 +2077,8 @@ Description: """
   * ^designation[=].value = "utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gebruiken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "uso"
 * #reprocessing "reprocessing" "preparing for a second use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Aufbereiten"
@@ -1632,6 +2086,8 @@ Description: """
   * ^designation[=].value = "retraitement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "herverwerken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reprocesamiento"
 * #refurbishing "refurbishing" "preparing for a second use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Wiederaufbereiten"
@@ -1639,6 +2095,8 @@ Description: """
   * ^designation[=].value = "remise à neuf"
   * ^designation[+].language = #nl
   * ^designation[=].value = "opknappen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reacondicionamiento"
 * #training "training"
   * ^designation[+].language = #de
   * ^designation[=].value = "Schulung"
@@ -1646,6 +2104,8 @@ Description: """
   * ^designation[=].value = "formation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "training"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "formación"
 * #disposing "disposing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Entsorgen"
@@ -1653,6 +2113,8 @@ Description: """
   * ^designation[=].value = "élimination"
   * ^designation[+].language = #nl
   * ^designation[=].value = "afvoeren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "eliminación"
 * #measuring "measuring" "the device has a measuring function"
   * ^designation[+].language = #de
   * ^designation[=].value = "Messen"
@@ -1660,6 +2122,8 @@ Description: """
   * ^designation[=].value = "mesure"
   * ^designation[+].language = #nl
   * ^designation[=].value = "meten"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "medición"
 
 
 // ======================= PROPERTIES ==========================================
@@ -1671,6 +2135,8 @@ Description: """
   * ^designation[=].value = "valeurs de propriétés particulières"
   * ^designation[+].language = #nl
   * ^designation[=].value = "speciale eigenschapswaarden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "valores de propiedades especiales"
 * #uniqueNumber "the number or identifier is unique"
   * ^designation[+].language = #de
   * ^designation[=].value = "eindeutig"
@@ -1678,6 +2144,8 @@ Description: """
   * ^designation[=].value = "le numéro ou l'identifiant est unique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "het nummer of de identificatie is uniek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "el número o identificador es único"
 * #sterile "sterile"
   * ^designation[+].language = #de
   * ^designation[=].value = "steril"
@@ -1685,6 +2153,8 @@ Description: """
   * ^designation[=].value = "stérile"
   * ^designation[+].language = #nl
   * ^designation[=].value = "steriel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "estéril"
 * #nonSterile "non-sterile"
   * ^designation[+].language = #de
   * ^designation[=].value = "nicht steril"
@@ -1692,6 +2162,8 @@ Description: """
   * ^designation[=].value = "non stérile"
   * ^designation[+].language = #nl
   * ^designation[=].value = "niet steriel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "no estéril"
 * #sealed "sealed"
   * ^designation[+].language = #de
   * ^designation[=].value = "versiegelt"
@@ -1699,6 +2171,8 @@ Description: """
   * ^designation[=].value = "scellé"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verzegeld"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sellado"
 * #clinicalInvestigationOnly "for clinical investigation only"
   * ^designation[+].language = #de
   * ^designation[=].value = "nur für klinische Untersuchungen"
@@ -1706,6 +2180,8 @@ Description: """
   * ^designation[=].value = "uniquement pour investigation clinique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "uitsluitend voor klinisch onderzoek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "exclusivamente para investigación clínica"
 * #inVitroDiagnosticsUse "for in-vitro diagnostics use"
   * ^designation[+].language = #de
   * ^designation[=].value = "zur In-vitro-Diagnostik"
@@ -1713,6 +2189,8 @@ Description: """
   * ^designation[=].value = "pour usage diagnostique in vitro"
   * ^designation[+].language = #nl
   * ^designation[=].value = "voor in-vitrodiagnostisch gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "para uso de diagnóstico in vitro"
 * #calibrated "calibrated"
   * ^designation[+].language = #de
   * ^designation[=].value = "kalibriert"
@@ -1720,6 +2198,8 @@ Description: """
   * ^designation[=].value = "étalonné"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gekalibreerd"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "calibrado"
 * #detachable "detachable" "detachable or removable"
   * ^designation[+].language = #de
   * ^designation[=].value = "abnehmbar/entfernbar"
@@ -1727,6 +2207,8 @@ Description: """
   * ^designation[=].value = "amovible"
   * ^designation[+].language = #nl
   * ^designation[=].value = "afneembaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "desmontable"
 * #consumable "consumable"
   * ^designation[+].language = #de
   * ^designation[=].value = "verbrauchbar"
@@ -1734,6 +2216,8 @@ Description: """
   * ^designation[=].value = "consommable"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verbruikbaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "consumible"
 * #legible "legible"
   * ^designation[+].language = #de
   * ^designation[=].value = "lesbar"
@@ -1741,6 +2225,8 @@ Description: """
   * ^designation[=].value = "lisible"
   * ^designation[+].language = #nl
   * ^designation[=].value = "leesbaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "legible"
 * #packagingLayer "packaging layer"
   * ^designation[+].language = #de
   * ^designation[=].value = "Packungslagen"
@@ -1748,6 +2234,8 @@ Description: """
   * ^designation[=].value = "niveau d'emballage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verpakkingslaag"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nivel de embalaje"
 * #accuracy "accuracy"
   * ^designation[+].language = #de
   * ^designation[=].value = "Genauigkeit"
@@ -1755,6 +2243,8 @@ Description: """
   * ^designation[=].value = "exactitude"
   * ^designation[+].language = #nl
   * ^designation[=].value = "nauwkeurigheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "exactitud"
 * #frequencyOfResponse "frequency of response"
   * ^designation[+].language = #de
   * ^designation[=].value = "Antwortfrequenz"
@@ -1762,6 +2252,8 @@ Description: """
   * ^designation[=].value = "fréquence de réponse"
   * ^designation[+].language = #nl
   * ^designation[=].value = "responsfrequentie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "frecuencia de respuesta"
 * #reprocessingLimit "max number of reprocessing the device"
   * ^designation[+].language = #de
   * ^designation[=].value = "maximale Anzahl der Aufbereitungen"
@@ -1769,6 +2261,8 @@ Description: """
   * ^designation[=].value = "nombre maximal de retraitements"
   * ^designation[+].language = #nl
   * ^designation[=].value = "maximaal aantal herverwerkingen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número máximo de reprocesamientos"
 * #latency "latency"
   * ^designation[+].language = #de
   * ^designation[=].value = "Latenz"
@@ -1776,6 +2270,8 @@ Description: """
   * ^designation[=].value = "latence"
   * ^designation[+].language = #nl
   * ^designation[=].value = "latentie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "latencia"
 * #bandwidth "bandwidth"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bandbreite"
@@ -1783,6 +2279,8 @@ Description: """
   * ^designation[=].value = "bande passante"
   * ^designation[+].language = #nl
   * ^designation[=].value = "bandbreedte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "ancho de banda"
 * #dataRate "data rate"
   * ^designation[+].language = #de
   * ^designation[=].value = "Datenrate"
@@ -1790,6 +2288,8 @@ Description: """
   * ^designation[=].value = "débit de données"
   * ^designation[+].language = #nl
   * ^designation[=].value = "datasnelheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "velocidad de transmisión de datos"
 * #timeSynchronization "time synchronization"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zeitsynchronisation"
@@ -1797,6 +2297,8 @@ Description: """
   * ^designation[=].value = "synchronisation de l'heure"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tijdsynchronisatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sincronización horaria"
 * #color "color" "color (code)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Farbe"
@@ -1804,6 +2306,8 @@ Description: """
   * ^designation[=].value = "couleur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "kleur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "color"
 * #strength "strength"
   * ^designation[+].language = #de
   * ^designation[=].value = "Stärke"
@@ -1811,6 +2315,8 @@ Description: """
   * ^designation[=].value = "puissance"
   * ^designation[+].language = #nl
   * ^designation[=].value = "sterkte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "potencia"
 * #commercialProduct "commercial product"
   * ^designation[+].language = #de
   * ^designation[=].value = "kommerzielles Produkt"
@@ -1818,6 +2324,8 @@ Description: """
   * ^designation[=].value = "produit commercial"
   * ^designation[+].language = #nl
   * ^designation[=].value = "commercieel product"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "producto comercial"
 * #registered "registered"
   * ^designation[+].language = #de
   * ^designation[=].value = "registriert"
@@ -1825,6 +2333,8 @@ Description: """
   * ^designation[=].value = "enregistré"
   * ^designation[+].language = #nl
   * ^designation[=].value = "geregistreerd"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "registrado"
 
 // ======================= (FIXED) TEXTS ==========================================
 
@@ -1835,6 +2345,8 @@ Description: """
   * ^designation[=].value = "textes particuliers"
   * ^designation[+].language = #nl
   * ^designation[=].value = "speciale teksten"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "textos especiales"
 * #txtLotNumber "LOT NUMBER"
   * ^designation[+].language = #de
   * ^designation[=].value = "CHARGENBEZEICHNUNG"
@@ -1842,6 +2354,8 @@ Description: """
   * ^designation[=].value = "NUMÉRO DE LOT"
   * ^designation[+].language = #nl
   * ^designation[=].value = "PARTIJNUMMER"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "NÚMERO DE LOTE"
 * #txtSerialNumber "SERIAL NUMBER"
   * ^designation[+].language = #de
   * ^designation[=].value = "SERIENNUMMER"
@@ -1849,6 +2363,8 @@ Description: """
   * ^designation[=].value = "NUMÉRO DE SÉRIE"
   * ^designation[+].language = #nl
   * ^designation[=].value = "SERIENUMMER"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "NÚMERO DE SERIE"
 * #txtExclusively4ClinicalUse "exclusively for clinical use"
   * ^designation[+].language = #de
   * ^designation[=].value = "auschließlich für klinische Nutzung"
@@ -1856,6 +2372,8 @@ Description: """
   * ^designation[=].value = "exclusivement pour usage clinique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "uitsluitend voor klinisch gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "exclusivamente para uso clínico"
 * #txtExclusively4ClinicalInvestigation "exclusively for clinical investigation"
   * ^designation[+].language = #de
   * ^designation[=].value = "ausschließlich für klinische Prüfungen"
@@ -1863,6 +2381,8 @@ Description: """
   * ^designation[=].value = "exclusivement pour investigation clinique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "uitsluitend voor klinisch onderzoek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "exclusivamente para investigación clínica"
 	
 	
 // ======================= CODESYSTEMS + CODES ==========================================
@@ -1874,6 +2394,8 @@ Description: """
   * ^designation[=].value = "codes/valeurs particuliers"
   * ^designation[+].language = #nl
   * ^designation[=].value = "speciale codes/waarden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "códigos/valores especiales"
 * #hint "hint on error/warning"
   * ^designation[+].language = #de
   * ^designation[=].value = "Hinweis"
@@ -1881,6 +2403,8 @@ Description: """
   * ^designation[=].value = "indication d'erreur/d'avertissement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "aanwijzing bij fout/waarschuwing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "indicación de error/advertencia"
 * #error "error"
   * ^designation[+].language = #de
   * ^designation[=].value = "Fehler"
@@ -1888,6 +2412,8 @@ Description: """
   * ^designation[=].value = "erreur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "fout"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "error"
 * #warning "warning"
   * ^designation[+].language = #de
   * ^designation[=].value = "Warnung"
@@ -1895,6 +2421,8 @@ Description: """
   * ^designation[=].value = "avertissement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "waarschuwing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "advertencia"
 * #precaution "pre-caution"
   * ^designation[+].language = #de
   * ^designation[=].value = "Vorsichtsmaßnahme"
@@ -1902,6 +2430,8 @@ Description: """
   * ^designation[=].value = "précaution"
   * ^designation[+].language = #nl
   * ^designation[=].value = "voorzorgsmaatregel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "precaución"
 * #contraIndication "contraindication"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kontraindikation"
@@ -1909,6 +2439,8 @@ Description: """
   * ^designation[=].value = "contre-indication"
   * ^designation[+].language = #nl
   * ^designation[=].value = "contra-indicatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "contraindicación"
 * #purposeType "type of purpose"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zweck"
@@ -1916,6 +2448,8 @@ Description: """
   * ^designation[=].value = "type de finalité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "soort doel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tipo de finalidad"
 * #diagnostics "diagnostics"
   * ^designation[+].language = #de
   * ^designation[=].value = "diagnostisch"
@@ -1923,6 +2457,8 @@ Description: """
   * ^designation[=].value = "diagnostic"
   * ^designation[+].language = #nl
   * ^designation[=].value = "diagnostiek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "diagnóstico"
 * #monitoring "monitoring"
   * ^designation[+].language = #de
   * ^designation[=].value = "Überwachung"
@@ -1930,6 +2466,8 @@ Description: """
   * ^designation[=].value = "surveillance"
   * ^designation[+].language = #nl
   * ^designation[=].value = "monitoring"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "seguimiento"
 * #prevention "prevention"
   * ^designation[+].language = #de
   * ^designation[=].value = "Prävention"
@@ -1937,6 +2475,8 @@ Description: """
   * ^designation[=].value = "prévention"
   * ^designation[+].language = #nl
   * ^designation[=].value = "preventie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "prevención"
 * #treatment "treatment"
   * ^designation[+].language = #de
   * ^designation[=].value = "Behandlung"
@@ -1944,6 +2484,8 @@ Description: """
   * ^designation[=].value = "traitement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "behandeling"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tratamiento"
 * #alleviationOfDisease "alleviation of disease"
   * ^designation[+].language = #de
   * ^designation[=].value = "Linderung von Krankheiten"
@@ -1951,6 +2493,8 @@ Description: """
   * ^designation[=].value = "atténuation d'une maladie"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verlichting van ziekte"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "alivio de una enfermedad"
 * #compensationForInjury "compensation for injury"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kompensation von Verletzungen"
@@ -1958,6 +2502,8 @@ Description: """
   * ^designation[=].value = "compensation d'une blessure"
   * ^designation[+].language = #nl
   * ^designation[=].value = "compensatie van letsel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "compensación de una lesión"
 * #replacement "replacement"
   * ^designation[+].language = #de
   * ^designation[=].value = "Ersatz"
@@ -1965,6 +2511,8 @@ Description: """
   * ^designation[=].value = "remplacement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "vervanging"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sustitución"
 * #modification "modification"
   * ^designation[+].language = #de
   * ^designation[=].value = "Veränderung"
@@ -1972,6 +2520,8 @@ Description: """
   * ^designation[=].value = "modification"
   * ^designation[+].language = #nl
   * ^designation[=].value = "wijziging"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "modificación"
 * #desinfection "desinfection"
   * ^designation[+].language = #de
   * ^designation[=].value = "Desinfektion"
@@ -1979,6 +2529,8 @@ Description: """
   * ^designation[=].value = "désinfection"
   * ^designation[+].language = #nl
   * ^designation[=].value = "desinfectie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "desinfección"
 * #investigation "investigation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Untersuchung"
@@ -1986,6 +2538,8 @@ Description: """
   * ^designation[=].value = "investigation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "onderzoek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "investigación"
 * #providingInVitroData "providingInVitroData"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bereitstellung von In-vitro-Daten"
@@ -1993,6 +2547,8 @@ Description: """
   * ^designation[=].value = "fourniture de données in vitro"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verstrekken van in-vitrogegevens"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "suministro de datos in vitro"
 * #controlConception "controlConception"
   * ^designation[+].language = #de
   * ^designation[=].value = "Empfängnisregelung"
@@ -2000,6 +2556,8 @@ Description: """
   * ^designation[=].value = "maîtrise de la conception"
   * ^designation[+].language = #nl
   * ^designation[=].value = "beheersing van de bevruchting"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "control de la concepción"
 * #supportingLife "supporting of sustaining life"
   * ^designation[+].language = #de
   * ^designation[=].value = "Unterstützung oder Erhaltung des Lebens"
@@ -2007,6 +2565,8 @@ Description: """
   * ^designation[=].value = "soutien ou maintien de la vie"
   * ^designation[+].language = #nl
   * ^designation[=].value = "ondersteunen of in stand houden van het leven"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "soporte o mantenimiento de la vida"
 * #supportingAnatomy "supporting the anatomy"
   * ^designation[+].language = #de
   * ^designation[=].value = "Unterstützung der Anatomie"
@@ -2014,6 +2574,8 @@ Description: """
   * ^designation[=].value = "soutien de l'anatomie"
   * ^designation[+].language = #nl
   * ^designation[=].value = "ondersteunen van de anatomie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "soporte de la anatomía"
 * #supportingPhysiologicalProcess "supporting a physiological process"
   * ^designation[+].language = #de
   * ^designation[=].value = "Unterstützung eines physiologischen Vorgangs"
@@ -2021,6 +2583,8 @@ Description: """
   * ^designation[=].value = "soutien d'un processus physiologique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "ondersteunen van een fysiologisch proces"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "soporte de un proceso fisiológico"
 * #deviceFamily "device family"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktfamilie"
@@ -2028,6 +2592,8 @@ Description: """
   * ^designation[=].value = "famille de dispositifs"
   * ^designation[+].language = #nl
   * ^designation[=].value = "productfamilie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "familia de productos"
 * #deviceClass "class of device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktklasse"
@@ -2035,6 +2601,8 @@ Description: """
   * ^designation[=].value = "classe de dispositif"
   * ^designation[+].language = #nl
   * ^designation[=].value = "hulpmiddelklasse"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "clase de producto"
 * #deviceClass1 "class 1" "low risk"
   * ^designation[+].language = #de
   * ^designation[=].value = "Klasse I"
@@ -2042,6 +2610,8 @@ Description: """
   * ^designation[=].value = "classe I"
   * ^designation[+].language = #nl
   * ^designation[=].value = "klasse I"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "clase I"
 * #deviceClass2 "class 2"
   * ^designation[+].language = #de
   * ^designation[=].value = "Klasse II"
@@ -2049,6 +2619,8 @@ Description: """
   * ^designation[=].value = "classe II"
   * ^designation[+].language = #nl
   * ^designation[=].value = "klasse II"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "clase II"
 * #deviceClass2a "class 2a" "low-to-medium risk"
   * ^designation[+].language = #de
   * ^designation[=].value = "Klasse IIa"
@@ -2056,6 +2628,8 @@ Description: """
   * ^designation[=].value = "classe IIa"
   * ^designation[+].language = #nl
   * ^designation[=].value = "klasse IIa"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "clase IIa"
 * #deviceClass2b "class 2b" "medium-to-high risk"
   * ^designation[+].language = #de
   * ^designation[=].value = "Klasse IIb"
@@ -2063,6 +2637,8 @@ Description: """
   * ^designation[=].value = "classe IIb"
   * ^designation[+].language = #nl
   * ^designation[=].value = "klasse IIb"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "clase IIb"
 * #deviceClass3 "class 3" "high risk"
   * ^designation[+].language = #de
   * ^designation[=].value = "Klasse III"
@@ -2070,6 +2646,8 @@ Description: """
   * ^designation[=].value = "classe III"
   * ^designation[+].language = #nl
   * ^designation[=].value = "klasse III"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "clase III"
 * #deviceType "type of device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produkttyp"
@@ -2077,6 +2655,8 @@ Description: """
   * ^designation[=].value = "type de dispositif"
   * ^designation[+].language = #nl
   * ^designation[=].value = "type hulpmiddel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tipo de producto"
 * #implant "implant"
   * ^designation[+].language = #de
   * ^designation[=].value = "Implantat"
@@ -2084,6 +2664,8 @@ Description: """
   * ^designation[=].value = "implant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "implantaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "implante"
 * #ivd "IVD" "in-vitro device"
   * ^designation[+].language = #de
   * ^designation[=].value = "IVD"
@@ -2091,6 +2673,8 @@ Description: """
   * ^designation[=].value = "DIV"
   * ^designation[+].language = #nl
   * ^designation[=].value = "IVD"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "PSDIV"
 * #edocumentationCarrier "carrier of e-documentation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Träger der elektronischen Dokumentation"
@@ -2098,6 +2682,8 @@ Description: """
   * ^designation[=].value = "support de documentation électronique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "drager van elektronische documentatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "soporte de documentación electrónica"
 * #cdrom "CD-ROM"
   * ^designation[+].language = #de
   * ^designation[=].value = "CD-ROM"
@@ -2105,6 +2691,8 @@ Description: """
   * ^designation[=].value = "CD-ROM"
   * ^designation[+].language = #nl
   * ^designation[=].value = "cd-rom"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "CD-ROM"
 * #dvd "DVD"
   * ^designation[+].language = #de
   * ^designation[=].value = "DVD"
@@ -2112,6 +2700,8 @@ Description: """
   * ^designation[=].value = "DVD"
   * ^designation[+].language = #nl
   * ^designation[=].value = "dvd"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "DVD"
 * #usb "usb device"
   * ^designation[+].language = #de
   * ^designation[=].value = "USB-Gerät"
@@ -2119,6 +2709,8 @@ Description: """
   * ^designation[=].value = "périphérique USB"
   * ^designation[+].language = #nl
   * ^designation[=].value = "USB-apparaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "dispositivo USB"
 * #websiteCarrier "website (as carrier of information)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Webseite (als Informationsträger)"
@@ -2126,6 +2718,8 @@ Description: """
   * ^designation[=].value = "site web (comme support d'information)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "website (als informatiedrager)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sitio web (como soporte de información)"
 * #multipleUse "possible multiple use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Mehrfachverwendung möglich"
@@ -2133,6 +2727,8 @@ Description: """
   * ^designation[=].value = "utilisation multiple possible"
   * ^designation[+].language = #nl
   * ^designation[=].value = "meervoudig gebruik mogelijk"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "posible uso múltiple"
 * #multiplePatientMultipleUse "multiple patient, multiple use"
   * ^designation[+].language = #de
   * ^designation[=].value = "mehrere Patienten, Mehrfachverwendung"
@@ -2140,6 +2736,8 @@ Description: """
   * ^designation[=].value = "plusieurs patients, utilisation multiple"
   * ^designation[+].language = #nl
   * ^designation[=].value = "meerdere patiënten, meervoudig gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "varios pacientes, uso múltiple"
 * #singlePatientMultipleUse "single patient, multiple use"
   * ^designation[+].language = #de
   * ^designation[=].value = "ein Patient, Mehrfachverwendung"
@@ -2147,6 +2745,8 @@ Description: """
   * ^designation[=].value = "patient unique, utilisation multiple"
   * ^designation[+].language = #nl
   * ^designation[=].value = "één patiënt, meervoudig gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "un solo paciente, uso múltiple"
 * #singlePatientSingleUse "single patient, single use"
   * ^designation[+].language = #de
   * ^designation[=].value = "ein Patient, Einmalverwendung"
@@ -2154,6 +2754,8 @@ Description: """
   * ^designation[=].value = "patient unique, usage unique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "één patiënt, eenmalig gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "un solo paciente, un solo uso"
 * #singleUse "single use"
   * ^designation[+].language = #de
   * ^designation[=].value = "Einmalverwendung"
@@ -2161,6 +2763,8 @@ Description: """
   * ^designation[=].value = "usage unique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "eenmalig gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "un solo uso"
 * #noReuse "no re-use"
   * ^designation[+].language = #de
   * ^designation[=].value = "nicht wiederverwenden"
@@ -2168,6 +2772,8 @@ Description: """
   * ^designation[=].value = "ne pas réutiliser"
   * ^designation[+].language = #nl
   * ^designation[=].value = "niet hergebruiken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "no reutilizar"
 * #normalUse "normal use"
   * ^designation[+].language = #de
   * ^designation[=].value = "bestimmungsgemäße Verwendung"
@@ -2175,6 +2781,8 @@ Description: """
   * ^designation[=].value = "utilisation normale"
   * ^designation[+].language = #nl
   * ^designation[=].value = "normaal gebruik"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "uso normal"
 * #standBy "stand-by"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bereitschaft"
@@ -2182,6 +2790,8 @@ Description: """
   * ^designation[=].value = "veille"
   * ^designation[+].language = #nl
   * ^designation[=].value = "stand-by"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "modo de espera"
 * #routine "routine"
   * ^designation[+].language = #de
   * ^designation[=].value = "Routine"
@@ -2189,6 +2799,8 @@ Description: """
   * ^designation[=].value = "routine"
   * ^designation[+].language = #nl
   * ^designation[=].value = "routine"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "rutina"
 * #inspection "inspection"
   * ^designation[+].language = #de
   * ^designation[=].value = "Inspektion"
@@ -2196,6 +2808,8 @@ Description: """
   * ^designation[=].value = "inspection"
   * ^designation[+].language = #nl
   * ^designation[=].value = "inspectie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "inspección"
 * #useEnvironment "use environment"
   * ^designation[+].language = #de
   * ^designation[=].value = "Einsatzumgebung"
@@ -2203,6 +2817,8 @@ Description: """
   * ^designation[=].value = "environnement d'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gebruiksomgeving"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "entorno de uso"
 * #useAtHome "at home"
   * ^designation[+].language = #de
   * ^designation[=].value = "zu Hause"
@@ -2210,6 +2826,8 @@ Description: """
   * ^designation[=].value = "à domicile"
   * ^designation[+].language = #nl
   * ^designation[=].value = "thuis"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "en el domicilio"
 * #useInClinic "in clinic"
   * ^designation[+].language = #de
   * ^designation[=].value = "in der Klinik"
@@ -2217,6 +2835,8 @@ Description: """
   * ^designation[=].value = "en clinique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "in de kliniek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "en la clínica"
 * #useSpecification "use specification"
   * ^designation[+].language = #de
   * ^designation[=].value = "Gebrauchsspezifikation"
@@ -2224,6 +2844,8 @@ Description: """
   * ^designation[=].value = "spécification d'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gebruiksspecificatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "especificación de uso"
 * #subjectOfCare "subject of care" "subject of care, normally the patient itself"
   * ^designation[+].language = #de
   * ^designation[=].value = "betreute Person"
@@ -2231,6 +2853,8 @@ Description: """
   * ^designation[=].value = "sujet de soins"
   * ^designation[+].language = #nl
   * ^designation[=].value = "zorgontvanger"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sujeto de atención"
 * #subjectPerson "person (as subject)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Person (als Subjekt)"
@@ -2238,6 +2862,8 @@ Description: """
   * ^designation[=].value = "personne (en tant que sujet)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "persoon (als subject)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "persona (como sujeto)"
 * #patient "patient"
   * ^designation[+].language = #de
   * ^designation[=].value = "Patient"
@@ -2245,6 +2871,8 @@ Description: """
   * ^designation[=].value = "patient"
   * ^designation[+].language = #nl
   * ^designation[=].value = "patiënt"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "paciente"
 * #subjectAnimal "animal (as subject)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Tier (als Subjekt)"
@@ -2252,6 +2880,8 @@ Description: """
   * ^designation[=].value = "animal (en tant que sujet)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "dier (als subject)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "animal (como sujeto)"
 * #sizeLimit "size limit"
   * ^designation[+].language = #de
   * ^designation[=].value = "Größenbeschränkung"
@@ -2259,6 +2889,8 @@ Description: """
   * ^designation[=].value = "limite de taille"
   * ^designation[+].language = #nl
   * ^designation[=].value = "groottebeperking"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "límite de tamaño"
 * #smallSize "small size" "the item is (too) small in its size"
   * ^designation[+].language = #de
   * ^designation[=].value = "klein"
@@ -2266,6 +2898,8 @@ Description: """
   * ^designation[=].value = "petite taille"
   * ^designation[+].language = #nl
   * ^designation[=].value = "klein formaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tamaño pequeño"
 * #normalSize "normal size" "the item has normal size for use"
   * ^designation[+].language = #de
   * ^designation[=].value = "normale Größe"
@@ -2273,6 +2907,8 @@ Description: """
   * ^designation[=].value = "taille normale"
   * ^designation[+].language = #nl
   * ^designation[=].value = "normaal formaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tamaño normal"
 * #largeSize "large size" "the item is relatively big in its size"
   * ^designation[+].language = #de
   * ^designation[=].value = "groß"
@@ -2280,6 +2916,8 @@ Description: """
   * ^designation[=].value = "grande taille"
   * ^designation[+].language = #nl
   * ^designation[=].value = "groot formaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tamaño grande"
 * #timing "timing"
   * ^designation[+].language = #de
   * ^designation[=].value = "zeitlicher Ablauf"
@@ -2287,6 +2925,8 @@ Description: """
   * ^designation[=].value = "chronologie"
   * ^designation[+].language = #nl
   * ^designation[=].value = "timing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "temporización"
 * #absoluteTiming "absolute timing"
   * ^designation[+].language = #de
   * ^designation[=].value = "absoluter zeitlicher Ablauf"
@@ -2294,6 +2934,8 @@ Description: """
   * ^designation[=].value = "chronologie absolue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "absolute timing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "temporización absoluta"
 * #relativeTiming "absolute timing"
   * ^designation[+].language = #de
   * ^designation[=].value = "relativer zeitlicher Ablauf"
@@ -2301,6 +2943,8 @@ Description: """
   * ^designation[=].value = "chronologie relative"
   * ^designation[+].language = #nl
   * ^designation[=].value = "relatieve timing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "temporización relativa"
 * #maxCycleTiming "timing maximum cycles"
   * ^designation[+].language = #de
   * ^designation[=].value = "maximale Zyklenanzahl"
@@ -2308,6 +2952,8 @@ Description: """
   * ^designation[=].value = "nombre maximal de cycles"
   * ^designation[+].language = #nl
   * ^designation[=].value = "maximaal aantal cycli"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número máximo de ciclos"
 * #humanBehavior "human behavior"
   * ^designation[+].language = #de
   * ^designation[=].value = "menschliches Verhalten"
@@ -2315,6 +2961,8 @@ Description: """
   * ^designation[=].value = "comportement humain"
   * ^designation[+].language = #nl
   * ^designation[=].value = "menselijk gedrag"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "comportamiento humano"
 * #limitation "limitation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Limitierung"
@@ -2322,6 +2970,8 @@ Description: """
   * ^designation[=].value = "limitation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "beperking"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "limitación"
 * #ability "ability"
   * ^designation[+].language = #de
   * ^designation[=].value = "Fähigkeit"
@@ -2329,6 +2979,8 @@ Description: """
   * ^designation[=].value = "capacité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "vermogen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "capacidad"
 * #skill "skill"
   * ^designation[+].language = #de
   * ^designation[=].value = "Fertigkeit"
@@ -2336,6 +2988,8 @@ Description: """
   * ^designation[=].value = "compétence"
   * ^designation[+].language = #nl
   * ^designation[=].value = "vaardigheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "habilidad"
 * #knowledge "knowledge"
   * ^designation[+].language = #de
   * ^designation[=].value = "Wissen"
@@ -2343,6 +2997,8 @@ Description: """
   * ^designation[=].value = "connaissances"
   * ^designation[+].language = #nl
   * ^designation[=].value = "kennis"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "conocimientos"
 * #education "education"
   * ^designation[+].language = #de
   * ^designation[=].value = "Ausbildung"
@@ -2350,6 +3006,8 @@ Description: """
   * ^designation[=].value = "formation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "opleiding"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "educación"
 * #condition "condition" "condition(s) under which the medical devices can be operated"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bedingung"
@@ -2357,6 +3015,8 @@ Description: """
   * ^designation[=].value = "condition"
   * ^designation[+].language = #nl
   * ^designation[=].value = "voorwaarde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condición"
 * #transportCondition "transport condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Transport"
@@ -2364,6 +3024,8 @@ Description: """
   * ^designation[=].value = "conditions de transport"
   * ^designation[+].language = #nl
   * ^designation[=].value = "transportomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de transporte"
 * #handlingCondition "handling condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Handhabung"
@@ -2371,6 +3033,8 @@ Description: """
   * ^designation[=].value = "conditions de manipulation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "hanteringsomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de manipulación"
 * #storageCondition "storage condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Lagerung"
@@ -2378,6 +3042,8 @@ Description: """
   * ^designation[=].value = "conditions de stockage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "opslagomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de almacenamiento"
 * #environmentCondition "environmental condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Umgebung"
@@ -2385,6 +3051,8 @@ Description: """
   * ^designation[=].value = "conditions environnementales"
   * ^designation[+].language = #nl
   * ^designation[=].value = "omgevingsomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones ambientales"
 * #hygienicCondition "hygienic condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Hygiene"
@@ -2392,6 +3060,8 @@ Description: """
   * ^designation[=].value = "conditions d'hygiène"
   * ^designation[+].language = #nl
   * ^designation[=].value = "hygiënische omstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones higiénicas"
 * #frequencyOfUseCondition "frequency of use condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bedingung Nutzungshäufigkeit"
@@ -2399,6 +3069,8 @@ Description: """
   * ^designation[=].value = "conditions de fréquence d'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "omstandigheden gebruiksfrequentie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de frecuencia de uso"
 * #locationCondition "location condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Örtlichkeit"
@@ -2406,6 +3078,8 @@ Description: """
   * ^designation[=].value = "conditions de lieu"
   * ^designation[+].language = #nl
   * ^designation[=].value = "locatieomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de ubicación"
 * #cleanRoomCondition "clean room condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Reinraum"
@@ -2413,6 +3087,8 @@ Description: """
   * ^designation[=].value = "conditions de salle blanche"
   * ^designation[+].language = #nl
   * ^designation[=].value = "cleanroomomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de sala limpia"
 * #magneticFieldCondition "magnetic field condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Magnetfeldbedingung"
@@ -2420,6 +3096,8 @@ Description: """
   * ^designation[=].value = "conditions de champ magnétique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "magnetisch-veldomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de campo magnético"
 * #lightningCondition "lightning condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Beleuchtung"
@@ -2427,6 +3105,8 @@ Description: """
   * ^designation[=].value = "conditions d'éclairage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verlichtingsomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de iluminación"
 * #radiationCondition "radiation condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Strahlung"
@@ -2434,6 +3114,8 @@ Description: """
   * ^designation[=].value = "conditions de rayonnement"
   * ^designation[+].language = #nl
   * ^designation[=].value = "stralingsomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de radiación"
 * #electricCondition "electric condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "elektrische Bedingung"
@@ -2441,6 +3123,8 @@ Description: """
   * ^designation[=].value = "conditions électriques"
   * ^designation[+].language = #nl
   * ^designation[=].value = "elektrische omstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones eléctricas"
 * #electricDischargeCondition "electric discharge condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bedingung elektrische Entladung"
@@ -2448,6 +3132,8 @@ Description: """
   * ^designation[=].value = "conditions de décharge électrique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "omstandigheden elektrische ontlading"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de descarga eléctrica"
 * #noiseCondition "noise condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Geräuschbedingung"
@@ -2455,6 +3141,8 @@ Description: """
   * ^designation[=].value = "conditions de bruit"
   * ^designation[+].language = #nl
   * ^designation[=].value = "geluidsomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de ruido"
 * #pressureCondition "pressure condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Druckbedingung"
@@ -2462,6 +3150,8 @@ Description: """
   * ^designation[=].value = "conditions de pression"
   * ^designation[+].language = #nl
   * ^designation[=].value = "drukomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de presión"
 * #temperatureCondition "temperature condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Temperaturbedingung"
@@ -2469,6 +3159,8 @@ Description: """
   * ^designation[=].value = "conditions de température"
   * ^designation[+].language = #nl
   * ^designation[=].value = "temperatuuromstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de temperatura"
 * #humidityCondition "humidity condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Feuchtigkeitsbedingung"
@@ -2476,6 +3168,8 @@ Description: """
   * ^designation[=].value = "conditions d'humidité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "vochtigheidsomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de humedad"
 * #sterileCondition "sterile condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Sterilbedingung"
@@ -2483,6 +3177,8 @@ Description: """
   * ^designation[=].value = "conditions stériles"
   * ^designation[+].language = #nl
   * ^designation[=].value = "steriele omstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones estériles"
 * #mobilityCondition "mobility condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Mobilitätsbedingung"
@@ -2490,6 +3186,8 @@ Description: """
   * ^designation[=].value = "conditions de mobilité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "mobiliteitsomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de movilidad"
 * #degreeOfInternantionalizationCondition "degree of internationalization condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bedingung Internationalisierungsgrad"
@@ -2497,6 +3195,8 @@ Description: """
   * ^designation[=].value = "conditions de degré d'internationalisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "omstandigheden mate van internationalisering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de grado de internacionalización"
 * #exclusiveCondition "exclusive condition" "restrictions on combinations with other devices or equipment"
   * ^designation[+].language = #de
   * ^designation[=].value = "Ausschlussbedingung"
@@ -2504,6 +3204,8 @@ Description: """
   * ^designation[=].value = "condition d'exclusivité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "uitsluitingsvoorwaarde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condición de exclusividad"
 * #socialCondition "social condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "soziale Bedingung"
@@ -2511,6 +3213,8 @@ Description: """
   * ^designation[=].value = "conditions sociales"
   * ^designation[+].language = #nl
   * ^designation[=].value = "sociale omstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones sociales"
 * #teamCondition "team condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Teambedingung"
@@ -2518,6 +3222,8 @@ Description: """
   * ^designation[=].value = "conditions d'équipe"
   * ^designation[+].language = #nl
   * ^designation[=].value = "teamomstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de equipo"
 * #individudalCondition "individual condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "individuelle Bedingung"
@@ -2525,6 +3231,8 @@ Description: """
   * ^designation[=].value = "conditions individuelles"
   * ^designation[+].language = #nl
   * ^designation[=].value = "individuele omstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones individuales"
 * #chaoticCondition "chaotic condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "chaotische Bedingung"
@@ -2532,6 +3240,8 @@ Description: """
   * ^designation[=].value = "conditions chaotiques"
   * ^designation[+].language = #nl
   * ^designation[=].value = "chaotische omstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones caóticas"
 * #calmCondition "calm condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "ruhige Bedingung"
@@ -2539,6 +3249,8 @@ Description: """
   * ^designation[=].value = "conditions calmes"
   * ^designation[+].language = #nl
   * ^designation[=].value = "rustige omstandigheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones tranquilas"
 * #stressLevelCondition "stress level condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bedingung Stressniveau"
@@ -2546,6 +3258,8 @@ Description: """
   * ^designation[=].value = "conditions de niveau de stress"
   * ^designation[+].language = #nl
   * ^designation[=].value = "omstandigheden stressniveau"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de nivel de estrés"
 * #stressLengthCondition "stress length condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bedingung Stressdauer"
@@ -2553,6 +3267,8 @@ Description: """
   * ^designation[=].value = "conditions de durée du stress"
   * ^designation[+].language = #nl
   * ^designation[=].value = "omstandigheden stressduur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condiciones de duración del estrés"
 * #stability "stability of the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Stabilität"
@@ -2560,6 +3276,8 @@ Description: """
   * ^designation[=].value = "stabilité du produit"
   * ^designation[+].language = #nl
   * ^designation[=].value = "stabiliteit van het product"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "estabilidad del producto"
 * #countryCode "country code" "ISO 3166 country codes"
   * ^designation[+].language = #de
   * ^designation[=].value = "Ländercodes"
@@ -2567,6 +3285,8 @@ Description: """
   * ^designation[=].value = "code pays"
   * ^designation[+].language = #nl
   * ^designation[=].value = "landcode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código de país"
 * #languageCode "language code" "ISO 639 language codes"
   * ^designation[+].language = #de
   * ^designation[=].value = "Sprachcodes"
@@ -2574,6 +3294,8 @@ Description: """
   * ^designation[=].value = "code langue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "taalcode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código de idioma"
 * #methodOfSterilization "method of sterilization"
   * ^designation[+].language = #de
   * ^designation[=].value = "Sterilisationsverfahren"
@@ -2581,6 +3303,8 @@ Description: """
   * ^designation[=].value = "méthode de stérilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "sterilisatiemethode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "método de esterilización"
 * #methodOfRiskElimination "method of risk elimination"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verfahren zur Risikobeseitigung"
@@ -2588,6 +3312,8 @@ Description: """
   * ^designation[=].value = "méthode d'élimination des risques"
   * ^designation[+].language = #nl
   * ^designation[=].value = "methode voor risico-eliminatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "método de eliminación de riesgos"
 * #methodOfRadiationProtection "protective measure against radiation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Strahlenschutzmaßnahme"
@@ -2595,6 +3321,8 @@ Description: """
   * ^designation[=].value = "mesure de protection contre les rayonnements"
   * ^designation[+].language = #nl
   * ^designation[=].value = "beschermingsmaatregel tegen straling"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "medida de protección contra la radiación"
 * #origin "origin" "origin"
   * ^designation[+].language = #de
   * ^designation[=].value = "Ursprung"
@@ -2602,6 +3330,8 @@ Description: """
   * ^designation[=].value = "origine"
   * ^designation[+].language = #nl
   * ^designation[=].value = "oorsprong"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "origen"
 * #biologicalOrigin "biological origin" "material has biological origin"
   * ^designation[+].language = #de
   * ^designation[=].value = "biolog. Ursprung"
@@ -2609,6 +3339,8 @@ Description: """
   * ^designation[=].value = "origine biologique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "biologische oorsprong"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "origen biológico"
 * #humanOrigin "human origin" "the material has a human origin"
   * ^designation[+].language = #de
   * ^designation[=].value = "menschl. Ursprung"
@@ -2616,6 +3348,8 @@ Description: """
   * ^designation[=].value = "origine humaine"
   * ^designation[+].language = #nl
   * ^designation[=].value = "menselijke oorsprong"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "origen humano"
 * #animalOrigin "animal origin" "the material comes from an animal"
   * ^designation[+].language = #de
   * ^designation[=].value = "tier. Ursprung"
@@ -2623,6 +3357,8 @@ Description: """
   * ^designation[=].value = "origine animale"
   * ^designation[+].language = #nl
   * ^designation[=].value = "dierlijke oorsprong"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "origen animal"
 * #containment "contains ..."
   * ^designation[+].language = #de
   * ^designation[=].value = "Inhalt"
@@ -2630,6 +3366,8 @@ Description: """
   * ^designation[=].value = "contient ..."
   * ^designation[+].language = #nl
   * ^designation[=].value = "bevat ..."
+  * ^designation[+].language = #es
+  * ^designation[=].value = "contiene ..."
 * #containsMedicalSubstance "contains medical substance"
   * ^designation[+].language = #de
   * ^designation[=].value = "enthält Arzneimittel"
@@ -2637,6 +3375,8 @@ Description: """
   * ^designation[=].value = "contient une substance médicamenteuse"
   * ^designation[+].language = #nl
   * ^designation[=].value = "bevat een geneesmiddel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "contiene una sustancia medicinal"
 * #containsNanoParticle "contains nano particles"
   * ^designation[+].language = #de
   * ^designation[=].value = "enthält Nanopartikel"
@@ -2644,6 +3384,8 @@ Description: """
   * ^designation[=].value = "contient des nanoparticules"
   * ^designation[+].language = #nl
   * ^designation[=].value = "bevat nanodeeltjes"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "contiene nanopartículas"
 * #containsHazardousSubstance "contains hazardous substance"
   * ^designation[+].language = #de
   * ^designation[=].value = "enthält gefährliche Stoffe"
@@ -2651,6 +3393,8 @@ Description: """
   * ^designation[=].value = "contient des substances dangereuses"
   * ^designation[+].language = #nl
   * ^designation[=].value = "bevat gevaarlijke stoffen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "contiene sustancias peligrosas"
 * #multipleLanguages "necessity of multiple languages"
   * ^designation[+].language = #de
   * ^designation[=].value = "Mehrsprachigkeit erforderlich"
@@ -2658,6 +3402,8 @@ Description: """
   * ^designation[=].value = "nécessité de plusieurs langues"
   * ^designation[+].language = #nl
   * ^designation[=].value = "noodzaak van meerdere talen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "necesidad de varios idiomas"
 * #multipleLanguageNeeded "multiple language needed"
   * ^designation[+].language = #de
   * ^designation[=].value = "mehrere Sprachen erforderlich"
@@ -2665,6 +3411,8 @@ Description: """
   * ^designation[=].value = "plusieurs langues nécessaires"
   * ^designation[+].language = #nl
   * ^designation[=].value = "meerdere talen nodig"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "se necesitan varios idiomas"
 * #multipleLanguageNotNeeded "multiple language not needed"
   * ^designation[+].language = #de
   * ^designation[=].value = "mehrere Sprachen nicht erforderlich"
@@ -2672,6 +3420,8 @@ Description: """
   * ^designation[=].value = "plusieurs langues non nécessaires"
   * ^designation[+].language = #nl
   * ^designation[=].value = "meerdere talen niet nodig"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "no se necesitan varios idiomas"
 * #symbol "symbols"
   * ^designation[+].language = #de
   * ^designation[=].value = "Symbole"
@@ -2679,6 +3429,8 @@ Description: """
   * ^designation[=].value = "symboles"
   * ^designation[+].language = #nl
   * ^designation[=].value = "symbolen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "símbolos"
 * #symbolOnPackage "symbols on package"
   * ^designation[+].language = #de
   * ^designation[=].value = "Symbol auf der Verpackung"
@@ -2686,6 +3438,8 @@ Description: """
   * ^designation[=].value = "symboles sur l'emballage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "symbolen op de verpakking"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "símbolos en el embalaje"
 * #symbolIso7000 "iso 7000 symbols"
   * ^designation[+].language = #de
   * ^designation[=].value = "ISO-7000-Symbole"
@@ -2693,12 +3447,16 @@ Description: """
   * ^designation[=].value = "symboles ISO 7000"
   * ^designation[+].language = #nl
   * ^designation[=].value = "ISO 7000-symbolen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "símbolos ISO 7000"
 * #symbolIso7000-1051 "1051" "symbol ISO 7000: 1051 (do not re-use)"
   * ^designation[+].language = #de
   * ^designation[=].value = "1051"
   * ^designation[+].language = #fr
   * ^designation[=].value = "1051"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "1051"
+  * ^designation[+].language = #es
   * ^designation[=].value = "1051"
 * #symbolIso7000-1641 "1641" "symbol ISO 7000: 1641"
   * ^designation[+].language = #de
@@ -2707,12 +3465,16 @@ Description: """
   * ^designation[=].value = "1641"
   * ^designation[+].language = #nl
   * ^designation[=].value = "1641"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "1641"
 * #symbolIso7000-2492 "2492" "symbol ISO 7000: 2492"
   * ^designation[+].language = #de
   * ^designation[=].value = "2492"
   * ^designation[+].language = #fr
   * ^designation[=].value = "2492"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "2492"
+  * ^designation[+].language = #es
   * ^designation[=].value = "2492"
 * #symbolIso7000-2493 "2493" "symbol ISO 7000: 2493"
   * ^designation[+].language = #de
@@ -2721,12 +3483,16 @@ Description: """
   * ^designation[=].value = "2493"
   * ^designation[+].language = #nl
   * ^designation[=].value = "2493"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "2493"
 * #symbolIso7000-2497 "2497" "symbol ISO 7000: 2497"
   * ^designation[+].language = #de
   * ^designation[=].value = "2497"
   * ^designation[+].language = #fr
   * ^designation[=].value = "2497"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "2497"
+  * ^designation[+].language = #es
   * ^designation[=].value = "2497"
 * #symbolIso7000-2499 "2499" "symbol ISO 7000: 2499"
   * ^designation[+].language = #de
@@ -2735,12 +3501,16 @@ Description: """
   * ^designation[=].value = "2499"
   * ^designation[+].language = #nl
   * ^designation[=].value = "2499"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "2499"
 * #symbolIso7000-2500 "2500" "symbol ISO 7000: 2500"
   * ^designation[+].language = #de
   * ^designation[=].value = "2500"
   * ^designation[+].language = #fr
   * ^designation[=].value = "2500"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "2500"
+  * ^designation[+].language = #es
   * ^designation[=].value = "2500"
 * #symbolIso7000-2501 "2501" "symbol ISO 7000: 2501"
   * ^designation[+].language = #de
@@ -2749,12 +3519,16 @@ Description: """
   * ^designation[=].value = "2501"
   * ^designation[+].language = #nl
   * ^designation[=].value = "2501"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "2501"
 * #symbolIso7000-2502 "2502" "symbol ISO 7000: 2502"
   * ^designation[+].language = #de
   * ^designation[=].value = "2502"
   * ^designation[+].language = #fr
   * ^designation[=].value = "2502"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "2502"
+  * ^designation[+].language = #es
   * ^designation[=].value = "2502"
 * #symbolIso7000-2503 "2503" "symbol ISO 7000: 2503"
   * ^designation[+].language = #de
@@ -2763,12 +3537,16 @@ Description: """
   * ^designation[=].value = "2503"
   * ^designation[+].language = #nl
   * ^designation[=].value = "2503"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "2503"
 * #symbolIso7000-2607 "2607" "symbol ISO 7000: 2607"
   * ^designation[+].language = #de
   * ^designation[=].value = "2607"
   * ^designation[+].language = #fr
   * ^designation[=].value = "2607"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "2607"
+  * ^designation[+].language = #es
   * ^designation[=].value = "2607"
 * #symbolIso7000-2725 "2725" "symbol ISO 7000: 2725 (hazardous substance, eg latex)"
   * ^designation[+].language = #de
@@ -2777,12 +3555,16 @@ Description: """
   * ^designation[=].value = "2725"
   * ^designation[+].language = #nl
   * ^designation[=].value = "2725"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "2725"
 * #symbolIso7000-3082 "3082" "symbol ISO 7000: 3082"
   * ^designation[+].language = #de
   * ^designation[=].value = "3082"
   * ^designation[+].language = #fr
   * ^designation[=].value = "3082"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "3082"
+  * ^designation[+].language = #es
   * ^designation[=].value = "3082"
 * #symbolIso7000-3699 "3699" "symbol ISO 7000: 3699"
   * ^designation[+].language = #de
@@ -2791,12 +3573,16 @@ Description: """
   * ^designation[=].value = "3699"
   * ^designation[+].language = #nl
   * ^designation[=].value = "3699"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "3699"
 * #symbolIso7000-3700 "3700" "symbol ISO 7000: 3700"
   * ^designation[+].language = #de
   * ^designation[=].value = "3700"
   * ^designation[+].language = #fr
   * ^designation[=].value = "3700"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "3700"
+  * ^designation[+].language = #es
   * ^designation[=].value = "3700"
 * #symbolIso7000-3701 "3701" "symbol ISO 7000: 3701"
   * ^designation[+].language = #de
@@ -2805,12 +3591,16 @@ Description: """
   * ^designation[=].value = "3701"
   * ^designation[+].language = #nl
   * ^designation[=].value = "3701"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "3701"
 * #symbolIso7000-3702 "3702" "symbol ISO 7000: 3702"
   * ^designation[+].language = #de
   * ^designation[=].value = "3702"
   * ^designation[+].language = #fr
   * ^designation[=].value = "3702"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "3702"
+  * ^designation[+].language = #es
   * ^designation[=].value = "3702"
 * #symbolIso7000-3703 "3703" "symbol ISO 7000: 3703"
   * ^designation[+].language = #de
@@ -2819,12 +3609,16 @@ Description: """
   * ^designation[=].value = "3703"
   * ^designation[+].language = #nl
   * ^designation[=].value = "3703"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "3703"
 * #symbolIso7000-3706 "3706" "symbol ISO 7000: 3706 (single patient multiple use)"
   * ^designation[+].language = #de
   * ^designation[=].value = "3706"
   * ^designation[+].language = #fr
   * ^designation[=].value = "3706"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "3706"
+  * ^designation[+].language = #es
   * ^designation[=].value = "3706"
 * #symbolIso7000-3723 "3723" "symbol ISO 7000: 3723 (endocrine disrupting, carcinogenic, mutagenic or toxic ror reproduction substances)"
   * ^designation[+].language = #de
@@ -2833,12 +3627,16 @@ Description: """
   * ^designation[=].value = "3723"
   * ^designation[+].language = #nl
   * ^designation[=].value = "3723"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "3723"
 * #symbolIso7000-6041 "6041" "symbol ISO 7000: 6041 (instructions for use)"
   * ^designation[+].language = #de
   * ^designation[=].value = "6041"
   * ^designation[+].language = #fr
   * ^designation[=].value = "6041"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "6041"
+  * ^designation[+].language = #es
   * ^designation[=].value = "6041"
 * #symbolIso7010 "iso 7010 safety signs"
   * ^designation[+].language = #de
@@ -2847,12 +3645,16 @@ Description: """
   * ^designation[=].value = "signaux de sécurité ISO 7010"
   * ^designation[+].language = #nl
   * ^designation[=].value = "ISO 7010-veiligheidstekens"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "señales de seguridad ISO 7010"
 * #symbolIso7010-M001 "M001" "safety sign ISO 7010: M001"
   * ^designation[+].language = #de
   * ^designation[=].value = "M001"
   * ^designation[+].language = #fr
   * ^designation[=].value = "M001"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "M001"
+  * ^designation[+].language = #es
   * ^designation[=].value = "M001"
 * #symbolIso7010-M002 "M002" "safety sign ISO 7010: M002"
   * ^designation[+].language = #de
@@ -2861,12 +3663,16 @@ Description: """
   * ^designation[=].value = "M002"
   * ^designation[+].language = #nl
   * ^designation[=].value = "M002"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "M002"
 * #symbolIso7010-P001 "P001" "safety sign ISO 7010: P001"
   * ^designation[+].language = #de
   * ^designation[=].value = "P001"
   * ^designation[+].language = #fr
   * ^designation[=].value = "P001"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "P001"
+  * ^designation[+].language = #es
   * ^designation[=].value = "P001"
 * #symbolIso7010-W001 "W001" "safety sign ISO 7010: W001"
   * ^designation[+].language = #de
@@ -2875,12 +3681,16 @@ Description: """
   * ^designation[=].value = "W001"
   * ^designation[+].language = #nl
   * ^designation[=].value = "W001"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "W001"
 * #symbolIso15223 "iso 15223"
   * ^designation[+].language = #de
   * ^designation[=].value = "ISO 15223"
   * ^designation[+].language = #fr
   * ^designation[=].value = "ISO 15223"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "ISO 15223"
+  * ^designation[+].language = #es
   * ^designation[=].value = "ISO 15223"
 * #symbolIso15223-5.1.1 "5.1.1: manufacturer" "symbol 5.1.1 from ISO 15223: manufacturer"
   * ^designation[+].language = #de
@@ -2889,6 +3699,8 @@ Description: """
   * ^designation[=].value = "5.1.1 : fabricant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.1.1: fabrikant"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.1: fabricante"
 * #symbolIso15223-5.1.3 "5.1.3: date of manufacture" "symbol 5.1.3 from ISO 15223: date of manufacture"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.1.3: Herstellungsdatum"
@@ -2896,6 +3708,8 @@ Description: """
   * ^designation[=].value = "5.1.3 : date de fabrication"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.1.3: productiedatum"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.3: fecha de fabricación"
 * #symbolIso15223-5.1.4 "5.1.4: date safe to use" "symbol 5.1.4 from ISO 15223: date safe to use"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.1.4: Verwendbar bis"
@@ -2903,6 +3717,8 @@ Description: """
   * ^designation[=].value = "5.1.4 : date limite d'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.1.4: uiterste gebruiksdatum"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.4: fecha de caducidad"
 * #symbolIso15223-5.1.5 "5.1.5: lot number" "symbol 5.1.5 from ISO 15223: lot number"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.1.5: Chargenbezeichnung"
@@ -2910,6 +3726,8 @@ Description: """
   * ^designation[=].value = "5.1.5 : code de lot"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.1.5: partijcode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.5: código de lote"
 * #symbolIso15223-5.1.6 "5.1.6: catalog number" "symbol 5.1.6 from ISO 15223: catalog number"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.1.6: Artikelnummer"
@@ -2917,6 +3735,8 @@ Description: """
   * ^designation[=].value = "5.1.6 : référence catalogue"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.1.6: catalogusnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.6: número de catálogo"
 * #symbolIso15223-5.1.7 "5.1.7: serial number" "symbol 5.1.7 from ISO 15223: serial number"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.1.7: Seriennummer"
@@ -2924,6 +3744,8 @@ Description: """
   * ^designation[=].value = "5.1.7 : numéro de série"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.1.7: serienummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.7: número de serie"
 * #symbolIso15223-5.1.12 "5.1.12: authorized representative" "symbol 5.1.12 from ISO 15223: authorized representative"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.1.12: Bevollmächtigter"
@@ -2931,12 +3753,16 @@ Description: """
   * ^designation[=].value = "5.1.12 : mandataire"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.1.12: gemachtigde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.12: representante autorizado"
 * #symbolIso15223-5.2.1 "5.2.1" "symbol 5.2.1 from ISO 15223"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.2.1"
   * ^designation[+].language = #fr
   * ^designation[=].value = "5.2.1"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "5.2.1"
+  * ^designation[+].language = #es
   * ^designation[=].value = "5.2.1"
 * #symbolIso15223-5.2.2 "5.2.2" "symbol 5.2.2 from ISO 15223"
   * ^designation[+].language = #de
@@ -2945,12 +3771,16 @@ Description: """
   * ^designation[=].value = "5.2.2"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.2.2"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.2.2"
 * #symbolIso15223-5.2.3 "5.2.3" "symbol 5.2.3 from ISO 15223"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.2.3"
   * ^designation[+].language = #fr
   * ^designation[=].value = "5.2.3"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "5.2.3"
+  * ^designation[+].language = #es
   * ^designation[=].value = "5.2.3"
 * #symbolIso15223-5.2.4 "5.2.4" "symbol 5.2.4 from ISO 15223"
   * ^designation[+].language = #de
@@ -2959,12 +3789,16 @@ Description: """
   * ^designation[=].value = "5.2.4"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.2.4"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.2.4"
 * #symbolIso15223-5.2.5 "5.2.5" "symbol 5.2.5 from ISO 15223"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.2.5"
   * ^designation[+].language = #fr
   * ^designation[=].value = "5.2.5"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "5.2.5"
+  * ^designation[+].language = #es
   * ^designation[=].value = "5.2.5"
 * #symbolIso15223-5.2.10 "5.2.10" "symbol 5.2.10 from ISO 15223"
   * ^designation[+].language = #de
@@ -2973,6 +3807,8 @@ Description: """
   * ^designation[=].value = "5.2.10"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.2.10"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.2.10"
 * #symbolIso15223-5.4.2 "5.4.2: do not re-use" "symbol 5.4.2 from ISO 15223: do not re-use"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.2: nicht wiederverwenden"
@@ -2980,6 +3816,8 @@ Description: """
   * ^designation[=].value = "5.4.2 : ne pas réutiliser"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.4.2: niet hergebruiken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.4.2: no reutilizar"
 * #symbolIso15223-5.4.3 "5.4.3: instructions for use" "symbol 5.4.3 from ISO 15223: instructions for use"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.3: Gebrauchsanweisung beachten"
@@ -2987,6 +3825,8 @@ Description: """
   * ^designation[=].value = "5.4.3 : consulter la notice d'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.4.3: raadpleeg de gebruiksaanwijzing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.4.3: consultar las instrucciones de uso"
 * #symbolIso15223-5.4.5 "5.4.5: latex" "symbol 5.4.5 from ISO 15223: latex"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.5: Latex"
@@ -2994,12 +3834,16 @@ Description: """
   * ^designation[=].value = "5.4.5 : latex"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.4.5: latex"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.4.5: látex"
 * #symbolIso15223-5.4.6 "5.4.6" "symbol 5.4.6 from ISO 15223: contains human blood or plasma derivatives"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.6"
   * ^designation[+].language = #fr
   * ^designation[=].value = "5.4.6"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "5.4.6"
+  * ^designation[+].language = #es
   * ^designation[=].value = "5.4.6"
 * #symbolIso15223-5.4.7 "5.4.7" "symbol 5.4.7 from ISO 15223: contains medicinal substances"
   * ^designation[+].language = #de
@@ -3008,12 +3852,16 @@ Description: """
   * ^designation[=].value = "5.4.7"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.4.7"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.4.7"
 * #symbolIso15223-5.4.8 "5.4.8" "symbol 5.4.8 from ISO 15223: contains biological material of animal origin"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.8"
   * ^designation[+].language = #fr
   * ^designation[=].value = "5.4.8"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "5.4.8"
+  * ^designation[+].language = #es
   * ^designation[=].value = "5.4.8"
 * #symbolIso15223-5.4.9 "5.4.9" "symbol 5.4.9 from ISO 15223"
   * ^designation[+].language = #de
@@ -3022,12 +3870,16 @@ Description: """
   * ^designation[=].value = "5.4.9"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.4.9"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.4.9"
 * #symbolIso15223-5.4.10 "5.4.10" "symbol 5.4.10 from ISO 15223: endocrine disrupting, carcinogenic, mutagenic or toxic to reproduction substances"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.10"
   * ^designation[+].language = #fr
   * ^designation[=].value = "5.4.10"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "5.4.10"
+  * ^designation[+].language = #es
   * ^designation[=].value = "5.4.10"
 * #symbolIso15223-5.4.11 "5.4.11" "symbol 5.4.11 from ISO 15223: contains nanotech materials"
   * ^designation[+].language = #de
@@ -3036,12 +3888,16 @@ Description: """
   * ^designation[=].value = "5.4.11"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.4.11"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.4.11"
 * #symbolIso15223-5.4.12 "5.4.12" "symbol 5.4.12 from ISO 15223: single patient multiple use"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.12"
   * ^designation[+].language = #fr
   * ^designation[=].value = "5.4.12"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "5.4.12"
+  * ^designation[+].language = #es
   * ^designation[=].value = "5.4.12"
 * #symbolIso15223-5.7.10 "5.7.10" "symbol 5.7.10 from ISO 15223: UDI carrier"
   * ^designation[+].language = #de
@@ -3050,12 +3906,16 @@ Description: """
   * ^designation[=].value = "5.7.10"
   * ^designation[+].language = #nl
   * ^designation[=].value = "5.7.10"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.7.10"
 * #symbolIec60417 "iec 60417"
   * ^designation[+].language = #de
   * ^designation[=].value = "IEC 60417"
   * ^designation[+].language = #fr
   * ^designation[=].value = "IEC 60417"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "IEC 60417"
+  * ^designation[+].language = #es
   * ^designation[=].value = "IEC 60417"
 * #symbolIec60417-6050 "6050" "symbol 6050 from IEC 60417"
   * ^designation[+].language = #de
@@ -3064,12 +3924,16 @@ Description: """
   * ^designation[=].value = "6050"
   * ^designation[+].language = #nl
   * ^designation[=].value = "6050"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "6050"
 * #symbolEn15986 "en 15986"
   * ^designation[+].language = #de
   * ^designation[=].value = "EN 15986"
   * ^designation[+].language = #fr
   * ^designation[=].value = "EN 15986"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "EN 15986"
+  * ^designation[+].language = #es
   * ^designation[=].value = "EN 15986"
 * #symbolEn15986-xxx "xxx" "symbol ???? from EN 15986 (phthalates)"
   * ^designation[+].language = #de
@@ -3078,6 +3942,8 @@ Description: """
   * ^designation[=].value = "xxx"
   * ^designation[+].language = #nl
   * ^designation[=].value = "xxx"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "xxx"
 * #instructionCommand "instructon (command)" "instructions to be used as a command"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anweisung (Befehl)"
@@ -3085,6 +3951,8 @@ Description: """
   * ^designation[=].value = "instruction (commande)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "instructie (opdracht)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "instrucción (orden)"
 * #doNotUse "do not use"
   * ^designation[+].language = #de
   * ^designation[=].value = "nicht verwenden"
@@ -3092,6 +3960,8 @@ Description: """
   * ^designation[=].value = "ne pas utiliser"
   * ^designation[+].language = #nl
   * ^designation[=].value = "niet gebruiken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "no utilizar"
 * #doNotReuse "do not re-use"
   * ^designation[+].language = #de
   * ^designation[=].value = "nicht wiederverwenden"
@@ -3099,6 +3969,8 @@ Description: """
   * ^designation[=].value = "ne pas réutiliser"
   * ^designation[+].language = #nl
   * ^designation[=].value = "niet hergebruiken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "no reutilizar"
 * #doNotOpen "do not open"
   * ^designation[+].language = #de
   * ^designation[=].value = "nicht öffnen"
@@ -3106,6 +3978,8 @@ Description: """
   * ^designation[=].value = "ne pas ouvrir"
   * ^designation[+].language = #nl
   * ^designation[=].value = "niet openen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "no abrir"
 * #doNotDrop "do not drop"
   * ^designation[+].language = #de
   * ^designation[=].value = "nicht fallen lassen"
@@ -3113,6 +3987,8 @@ Description: """
   * ^designation[=].value = "ne pas laisser tomber"
   * ^designation[+].language = #nl
   * ^designation[=].value = "niet laten vallen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "no dejar caer"
 * #wearGlove "wear glove"
   * ^designation[+].language = #de
   * ^designation[=].value = "Handschuhe tragen"
@@ -3120,6 +3996,8 @@ Description: """
   * ^designation[=].value = "porter des gants"
   * ^designation[+].language = #nl
   * ^designation[=].value = "handschoenen dragen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "usar guantes"
 * #keepAwayFrom "keep away from ..."
   * ^designation[+].language = #de
   * ^designation[=].value = "fernhalten von ..."
@@ -3127,6 +4005,8 @@ Description: """
   * ^designation[=].value = "tenir à l'écart de ..."
   * ^designation[+].language = #nl
   * ^designation[=].value = "uit de buurt houden van ..."
+  * ^designation[+].language = #es
+  * ^designation[=].value = "mantener alejado de ..."
 * #scrubBeforeEntering "scrub before entering"
   * ^designation[+].language = #de
   * ^designation[=].value = "vor dem Betreten desinfizieren"
@@ -3134,6 +4014,8 @@ Description: """
   * ^designation[=].value = "se désinfecter avant d'entrer"
   * ^designation[+].language = #nl
   * ^designation[=].value = "desinfecteren voor het betreden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "lavarse antes de entrar"
 * #userType "type of user"
   * ^designation[+].language = #de
   * ^designation[=].value = "Benutzertyp"
@@ -3141,6 +4023,8 @@ Description: """
   * ^designation[=].value = "type d'utilisateur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "type gebruiker"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tipo de usuario"
 * #professional "professional"
   * ^designation[+].language = #de
   * ^designation[=].value = "Fachkraft"
@@ -3148,6 +4032,8 @@ Description: """
   * ^designation[=].value = "professionnel"
   * ^designation[+].language = #nl
   * ^designation[=].value = "professional"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "profesional"
 * #healthProfessional "health professional" "any health professional"
   * ^designation[+].language = #de
   * ^designation[=].value = "Angehöriger eines Gesundheitsberufs"
@@ -3155,6 +4041,8 @@ Description: """
   * ^designation[=].value = "professionnel de santé"
   * ^designation[+].language = #nl
   * ^designation[=].value = "zorgprofessional"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "profesional sanitario"
 * #physician "physician"
   * ^designation[+].language = #de
   * ^designation[=].value = "Arzt"
@@ -3162,6 +4050,8 @@ Description: """
   * ^designation[=].value = "médecin"
   * ^designation[+].language = #nl
   * ^designation[=].value = "arts"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "médico"
 * #assistant "(medical/technical) assistant"
   * ^designation[+].language = #de
   * ^designation[=].value = "(medizinischer/technischer) Assistent"
@@ -3169,6 +4059,8 @@ Description: """
   * ^designation[=].value = "assistant (médical/technique)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "(medisch/technisch) assistent"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "asistente (médico/técnico)"
 * #servicePersonnel "service personnel"
   * ^designation[+].language = #de
   * ^designation[=].value = "Servicepersonal"
@@ -3176,6 +4068,8 @@ Description: """
   * ^designation[=].value = "personnel de service"
   * ^designation[+].language = #nl
   * ^designation[=].value = "servicepersoneel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "personal de servicio"
 * #informedPatient "informed patient"
   * ^designation[+].language = #de
   * ^designation[=].value = "informierter Patient"
@@ -3183,6 +4077,8 @@ Description: """
   * ^designation[=].value = "patient informé"
   * ^designation[+].language = #nl
   * ^designation[=].value = "geïnformeerde patiënt"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "paciente informado"
 * #caregiver "caregiver"
   * ^designation[+].language = #de
   * ^designation[=].value = "Pflegeperson"
@@ -3190,6 +4086,8 @@ Description: """
   * ^designation[=].value = "aidant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "mantelzorger"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "cuidador"
 * #layUser "lay user"
   * ^designation[+].language = #de
   * ^designation[=].value = "Laie"
@@ -3197,6 +4095,8 @@ Description: """
   * ^designation[=].value = "utilisateur profane"
   * ^designation[+].language = #nl
   * ^designation[=].value = "leek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "usuario profano"
 * #processor "processor"
   * ^designation[+].language = #de
   * ^designation[=].value = "Aufbereiter"
@@ -3204,6 +4104,8 @@ Description: """
   * ^designation[=].value = "retraiteur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verwerker"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reprocesador"
 * #maintenanceType "type of maintenance"
   * ^designation[+].language = #de
   * ^designation[=].value = "Wartungsart"
@@ -3211,6 +4113,8 @@ Description: """
   * ^designation[=].value = "type de maintenance"
   * ^designation[+].language = #nl
   * ^designation[=].value = "soort onderhoud"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tipo de mantenimiento"
 * #regular "regular maintenance"
   * ^designation[+].language = #de
   * ^designation[=].value = "regelmäßige Wartung"
@@ -3218,6 +4122,8 @@ Description: """
   * ^designation[=].value = "maintenance régulière"
   * ^designation[+].language = #nl
   * ^designation[=].value = "regelmatig onderhoud"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "mantenimiento periódico"
 * #preventive "preventive maintenance"
   * ^designation[+].language = #de
   * ^designation[=].value = "vorbeugende Wartung"
@@ -3225,6 +4131,8 @@ Description: """
   * ^designation[=].value = "maintenance préventive"
   * ^designation[+].language = #nl
   * ^designation[=].value = "preventief onderhoud"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "mantenimiento preventivo"
 * #powering "powering of device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Stromversorgung des Geräts"
@@ -3232,6 +4140,8 @@ Description: """
   * ^designation[=].value = "alimentation du dispositif"
   * ^designation[+].language = #nl
   * ^designation[=].value = "voeding van het hulpmiddel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "alimentación del producto"
 * #batteryPowered "powered by batteries"
   * ^designation[+].language = #de
   * ^designation[=].value = "batteriebetrieben"
@@ -3239,6 +4149,8 @@ Description: """
   * ^designation[=].value = "alimenté par batterie"
   * ^designation[+].language = #nl
   * ^designation[=].value = "op batterijen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "alimentado por baterías"
 * #powerGrid "attached to normal power grid"
   * ^designation[+].language = #de
   * ^designation[=].value = "am normalen Stromnetz angeschlossen"
@@ -3246,6 +4158,8 @@ Description: """
   * ^designation[=].value = "raccordé au réseau électrique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "aangesloten op het normale stroomnet"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "conectado a la red eléctrica"
 * #durabilityOfMarking "durability of markings"
   * ^designation[+].language = #de
   * ^designation[=].value = "Haltbarkeit der Kennzeichnung"
@@ -3253,6 +4167,8 @@ Description: """
   * ^designation[=].value = "durabilité du marquage"
   * ^designation[+].language = #nl
   * ^designation[=].value = "duurzaamheid van de markering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "durabilidad del marcado"
 * #waterResistant "water resistant"
   * ^designation[+].language = #de
   * ^designation[=].value = "wasserbeständig"
@@ -3260,6 +4176,8 @@ Description: """
   * ^designation[=].value = "résistant à l'eau"
   * ^designation[+].language = #nl
   * ^designation[=].value = "waterbestendig"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "resistente al agua"
 * #uvResistant "UV resistant"
   * ^designation[+].language = #de
   * ^designation[=].value = "UV-beständig"
@@ -3267,6 +4185,8 @@ Description: """
   * ^designation[=].value = "résistant aux UV"
   * ^designation[+].language = #nl
   * ^designation[=].value = "UV-bestendig"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "resistente a los rayos UV"
 * #durableThruLifetime "durable through normal/declared lifetime"
   * ^designation[+].language = #de
   * ^designation[=].value = "haltbar über die normale/angegebene Lebensdauer"
@@ -3274,6 +4194,8 @@ Description: """
   * ^designation[=].value = "durable pendant la durée de vie normale/déclarée"
   * ^designation[+].language = #nl
   * ^designation[=].value = "duurzaam gedurende de normale/opgegeven levensduur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "duradero durante la vida útil normal/declarada"
 * #durableThruShelfLife "durable through shelf-life"
   * ^designation[+].language = #de
   * ^designation[=].value = "haltbar über die Lagerfähigkeit"
@@ -3281,6 +4203,8 @@ Description: """
   * ^designation[=].value = "durable pendant la durée de conservation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "duurzaam gedurende de houdbaarheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "duradero durante la vida útil en almacenamiento"
 * #usability "usability"
   * ^designation[+].language = #de
   * ^designation[=].value = "Gebrauchstauglichkeit"
@@ -3288,6 +4212,8 @@ Description: """
   * ^designation[=].value = "aptitude à l'utilisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "bruikbaarheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "usabilidad"
 * #efficiency "efficency"
   * ^designation[+].language = #de
   * ^designation[=].value = "Effizienz"
@@ -3295,6 +4221,8 @@ Description: """
   * ^designation[=].value = "efficience"
   * ^designation[+].language = #nl
   * ^designation[=].value = "efficiëntie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "eficiencia"
 * #satisfaction "satisfaction"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zufriedenheit"
@@ -3302,6 +4230,8 @@ Description: """
   * ^designation[=].value = "satisfaction"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tevredenheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "satisfacción"
 * #readability "readability of label"
   * ^designation[+].language = #de
   * ^designation[=].value = "Lesbarkeit des Etiketts"
@@ -3309,6 +4239,8 @@ Description: """
   * ^designation[=].value = "lisibilité de l'étiquette"
   * ^designation[+].language = #nl
   * ^designation[=].value = "leesbaarheid van het etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "legibilidad de la etiqueta"
 * #humanReadable "normal readability by humans"
   * ^designation[+].language = #de
   * ^designation[=].value = "normale Lesbarkeit durch Menschen"
@@ -3316,6 +4248,8 @@ Description: """
   * ^designation[=].value = "lisibilité normale par l'homme"
   * ^designation[+].language = #nl
   * ^designation[=].value = "normale leesbaarheid door mensen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "legibilidad normal por personas"
 * #machineReadable "readability by a machine"
   * ^designation[+].language = #de
   * ^designation[=].value = "maschinenlesbar"
@@ -3323,12 +4257,16 @@ Description: """
   * ^designation[=].value = "lisibilité par machine"
   * ^designation[+].language = #nl
   * ^designation[=].value = "machineleesbaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "legibilidad por máquina"
 * #braille "braille" "raadable by blind"
   * ^designation[+].language = #de
   * ^designation[=].value = "Brailleschrift"
   * ^designation[+].language = #fr
   * ^designation[=].value = "braille"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "braille"
+  * ^designation[+].language = #es
   * ^designation[=].value = "braille"
 * #authorityLevel "level of authorization"
   * ^designation[+].language = #de
@@ -3337,6 +4275,8 @@ Description: """
   * ^designation[=].value = "niveau d'autorisation"
   * ^designation[+].language = #nl
   * ^designation[=].value = "autorisatieniveau"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nivel de autorización"
 * #responsible "responsible"
   * ^designation[+].language = #de
   * ^designation[=].value = "verantwortlich"
@@ -3344,6 +4284,8 @@ Description: """
   * ^designation[=].value = "responsable"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verantwoordelijk"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "responsable"
 * #havingJurisdiction "authority having jurisdiction"
   * ^designation[+].language = #de
   * ^designation[=].value = "zuständige Behörde"
@@ -3351,6 +4293,8 @@ Description: """
   * ^designation[=].value = "autorité compétente"
   * ^designation[+].language = #nl
   * ^designation[=].value = "bevoegde autoriteit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "autoridad competente"
 * #informationForm "form of information"
   * ^designation[+].language = #de
   * ^designation[=].value = "Form der Information"
@@ -3358,6 +4302,8 @@ Description: """
   * ^designation[=].value = "forme de l'information"
   * ^designation[+].language = #nl
   * ^designation[=].value = "vorm van de informatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "forma de la información"
 * #auditory "auditory"
   * ^designation[+].language = #de
   * ^designation[=].value = "akustisch"
@@ -3365,6 +4311,8 @@ Description: """
   * ^designation[=].value = "auditif"
   * ^designation[+].language = #nl
   * ^designation[=].value = "auditief"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "auditivo"
 * #electronic "electronic"
   * ^designation[+].language = #de
   * ^designation[=].value = "elektronisch"
@@ -3372,12 +4320,16 @@ Description: """
   * ^designation[=].value = "électronique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "elektronisch"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "electrónico"
 * #rfid "rfid"
   * ^designation[+].language = #de
   * ^designation[=].value = "RFID"
   * ^designation[+].language = #fr
   * ^designation[=].value = "RFID"
   * ^designation[+].language = #nl
+  * ^designation[=].value = "RFID"
+  * ^designation[+].language = #es
   * ^designation[=].value = "RFID"
 * #multimedia "multi-media"
   * ^designation[+].language = #de
@@ -3386,6 +4338,8 @@ Description: """
   * ^designation[=].value = "multimédia"
   * ^designation[+].language = #nl
   * ^designation[=].value = "multimedia"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "multimedia"
 * #printed "printed" "printed/written"
   * ^designation[+].language = #de
   * ^designation[=].value = "gedruckt"
@@ -3393,6 +4347,8 @@ Description: """
   * ^designation[=].value = "imprimé"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gedrukt"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "impreso"
 * #barcode "barcode" "barcode"
   * ^designation[+].language = #de
   * ^designation[=].value = "Barcode"
@@ -3400,6 +4356,8 @@ Description: """
   * ^designation[=].value = "code-barres"
   * ^designation[+].language = #nl
   * ^designation[=].value = "streepjescode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código de barras"
 * #qrcode "QR code" "QR code"
   * ^designation[+].language = #de
   * ^designation[=].value = "QR-Code"
@@ -3407,6 +4365,8 @@ Description: """
   * ^designation[=].value = "code QR"
   * ^designation[+].language = #nl
   * ^designation[=].value = "QR-code"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código QR"
 * #linearbarcode "linear barcode" "linear barcode"
   * ^designation[+].language = #de
   * ^designation[=].value = "linearer Barcode"
@@ -3414,6 +4374,8 @@ Description: """
   * ^designation[=].value = "code-barres linéaire"
   * ^designation[+].language = #nl
   * ^designation[=].value = "lineaire streepjescode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código de barras lineal"
 * #matrixcode "matrix barcode" "matrix barcode"
   * ^designation[+].language = #de
   * ^designation[=].value = "Matrixcode"
@@ -3421,6 +4383,8 @@ Description: """
   * ^designation[=].value = "code matriciel"
   * ^designation[+].language = #nl
   * ^designation[=].value = "matrixcode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "código matricial"
 * #tactile "tactile"
   * ^designation[+].language = #de
   * ^designation[=].value = "taktil"
@@ -3428,6 +4392,8 @@ Description: """
   * ^designation[=].value = "tactile"
   * ^designation[+].language = #nl
   * ^designation[=].value = "tactiel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "táctil"
 
 
 // ======================= ACTORS ==========================================
@@ -3439,6 +4405,8 @@ Description: """
   * ^designation[=].value = "acteurs"
   * ^designation[+].language = #nl
   * ^designation[=].value = "actoren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "actores"
 * #manufacturer "manufacturer" "organization that produces the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Hersteller"
@@ -3446,6 +4414,8 @@ Description: """
   * ^designation[=].value = "fabricant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "fabrikant"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fabricante"
 * #distributor "distributor" "who distributes the product?"
   * ^designation[+].language = #de
   * ^designation[=].value = "Händler"
@@ -3453,6 +4423,8 @@ Description: """
   * ^designation[=].value = "distributeur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "distributeur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "distribuidor"
 * #importer "importer" "organization who imports a product that was manufactured in one locale into another locale for the purposes of marketing"
   * ^designation[+].language = #de
   * ^designation[=].value = "Importeur"
@@ -3460,6 +4432,8 @@ Description: """
   * ^designation[=].value = "importateur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "importeur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "importador"
 * #packagingProducer "packaging producer"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verpacker"
@@ -3467,6 +4441,8 @@ Description: """
   * ^designation[=].value = "conditionneur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "verpakker"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "envasador"
 
   
 // ======================= PRECOORDINATED CONCEPTS ==========================================
@@ -3478,6 +4454,8 @@ Description: """
   * ^designation[=].value = "concepts précoordonnés"
   * ^designation[+].language = #nl
   * ^designation[=].value = "voorgecoördineerde concepten"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "conceptos precoordinados"
 * #manufacturerInformation "manufacturer information" "information provided by manufacturer"
   * ^designation[+].language = #de
   * ^designation[=].value = "Herstellerinformationen"
@@ -3485,6 +4463,8 @@ Description: """
   * ^designation[=].value = "informations du fabricant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "informatie van de fabrikant"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información del fabricante"
 * #manufacturerAddress "manufacturer address" "address of manufacturer"
   * ^designation[+].language = #de
   * ^designation[=].value = "Adresse des Herstellers"
@@ -3492,6 +4472,8 @@ Description: """
   * ^designation[=].value = "adresse du fabricant"
   * ^designation[+].language = #nl
   * ^designation[=].value = "adres van de fabrikant"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "dirección del fabricante"
 * #electronicInstruction "electronic instruction"
   * ^designation[+].language = #de
   * ^designation[=].value = "elektronische Anweisung"
@@ -3499,6 +4481,8 @@ Description: """
   * ^designation[=].value = "instruction électronique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "elektronische instructie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "instrucción electrónica"
 * #electronicInterface "electronic interface"
   * ^designation[+].language = #de
   * ^designation[=].value = "elektronische Schnittstelle"
@@ -3506,6 +4490,8 @@ Description: """
   * ^designation[=].value = "interface électronique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "elektronische interface"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "interfaz electrónica"
 * #edocumentation "e-documentation" "form of electronically accessible information supplied by the manufacturer"
   * ^designation[+].language = #de
   * ^designation[=].value = "elektronische Dokumentation"
@@ -3513,6 +4499,8 @@ Description: """
   * ^designation[=].value = "documentation électronique"
   * ^designation[+].language = #nl
   * ^designation[=].value = "elektronische documentatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "documentación electrónica"
 * #authorityHavingJurisdiction "authority having jurisdiction" "governmental agency or office assigned to oversee the regulation of a regulated product within a country, jurisdiction or assigned territory"
   * ^designation[+].language = #de
   * ^designation[=].value = "zuständige Behörde"
@@ -3520,6 +4508,8 @@ Description: """
   * ^designation[=].value = "autorité compétente"
   * ^designation[+].language = #nl
   * ^designation[=].value = "bevoegde autoriteit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "autoridad competente"
 * #authorizedRepresentative "authorized representative" "organization established within a country or jurisdiction who has received a written mandate from the manufacturer to act on their behalf for specified tasks regarding the latter’s obligations under that country or jurisdiction’s legislation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bevollmächtigter"
@@ -3527,6 +4517,8 @@ Description: """
   * ^designation[=].value = "mandataire"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gemachtigde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "representante autorizado"
 * #countryOfOrigin "country of origin"
   * ^designation[+].language = #de
   * ^designation[=].value = "Ursprungsland"
@@ -3534,6 +4526,8 @@ Description: """
   * ^designation[=].value = "pays d'origine"
   * ^designation[+].language = #nl
   * ^designation[=].value = "land van oorsprong"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "país de origen"
 * #labelModelNumber "model number on label" "model number on a label"
   * ^designation[+].language = #de
   * ^designation[=].value = "Modellnummer auf dem Etikett"
@@ -3541,6 +4535,8 @@ Description: """
   * ^designation[=].value = "numéro de modèle sur l'étiquette"
   * ^designation[+].language = #nl
   * ^designation[=].value = "modelnummer op het etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de modelo en la etiqueta"
 * #hybridLabel "hybrid Label" "label in printed and digital format"
   * ^designation[+].language = #de
   * ^designation[=].value = "hybrides Label"
@@ -3548,6 +4544,8 @@ Description: """
   * ^designation[=].value = "étiquette hybride"
   * ^designation[+].language = #nl
   * ^designation[=].value = "hybride etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "etiqueta híbrida"
 * #registeredPlaceOfBusiness "registered place of business" "what is the manufacturer registered address"
   * ^designation[+].language = #de
   * ^designation[=].value = "registrierte Geschäftsadresse"
@@ -3555,6 +4553,8 @@ Description: """
   * ^designation[=].value = "siège social enregistré"
   * ^designation[+].language = #nl
   * ^designation[=].value = "geregistreerde vestigingsplaats"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "domicilio social registrado"
 * #assemblerName "name of assembler" "name of person that assembles the device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Name des Monteurs"
@@ -3562,6 +4562,8 @@ Description: """
   * ^designation[=].value = "nom de l'assembleur"
   * ^designation[+].language = #nl
   * ^designation[=].value = "naam van de assembleur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre del ensamblador"
 * #conformityAssessmentOrg "organization performing the conformity assessment"
   * ^designation[+].language = #de
   * ^designation[=].value = "Konformitätsbewertungsstelle"
@@ -3569,6 +4571,8 @@ Description: """
   * ^designation[=].value = "organisme d'évaluation de la conformité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "conformiteitsbeoordelingsinstantie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "organismo de evaluación de la conformidad"
 * #conformityAssessmentOrgID "ID of organization performing the conformity assessment"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kennnummer der Konformitätsbewertungsstelle"
@@ -3576,6 +4580,8 @@ Description: """
   * ^designation[=].value = "identifiant de l'organisme d'évaluation de la conformité"
   * ^designation[+].language = #nl
   * ^designation[=].value = "identificatienummer van de conformiteitsbeoordelingsinstantie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "identificador del organismo de evaluación de la conformidad"
 * #humanBlood "human blood"
   * ^designation[+].language = #de
   * ^designation[=].value = "menschliches Blut"
@@ -3583,6 +4589,8 @@ Description: """
   * ^designation[=].value = "sang humain"
   * ^designation[+].language = #nl
   * ^designation[=].value = "menselijk bloed"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sangre humana"
 * #plasmaDerivative "plasma derivative"
   * ^designation[+].language = #de
   * ^designation[=].value = "Plasmaderivat"
@@ -3590,6 +4598,8 @@ Description: """
   * ^designation[=].value = "dérivé du plasma"
   * ^designation[+].language = #nl
   * ^designation[=].value = "plasmaderivaat"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "derivado del plasma"
 * #tissue "tissue"
   * ^designation[+].language = #de
   * ^designation[=].value = "Gewebe"
@@ -3597,6 +4607,8 @@ Description: """
   * ^designation[=].value = "tissu"
   * ^designation[+].language = #nl
   * ^designation[=].value = "weefsel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tejido"
 * #humanCell "human cell"
   * ^designation[+].language = #de
   * ^designation[=].value = "menschliche Zelle"
@@ -3604,6 +4616,8 @@ Description: """
   * ^designation[=].value = "cellule humaine"
   * ^designation[+].language = #nl
   * ^designation[=].value = "menselijke cel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "célula humana"
 * #animalCell "animal cell"
   * ^designation[+].language = #de
   * ^designation[=].value = "tierische Zelle"
@@ -3611,6 +4625,8 @@ Description: """
   * ^designation[=].value = "cellule animale"
   * ^designation[+].language = #nl
   * ^designation[=].value = "dierlijke cel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "célula animal"
 * #eudamed "European Database on Medical Devices (EUDAMED)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Europäische Datenbank für Medizinprodukte (EUDAMED)"
@@ -3618,6 +4634,8 @@ Description: """
   * ^designation[=].value = "base de données européenne sur les dispositifs médicaux (EUDAMED)"
   * ^designation[+].language = #nl
   * ^designation[=].value = "Europese databank voor medische hulpmiddelen (EUDAMED)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "base de datos europea sobre productos sanitarios (EUDAMED)"
 * #AIsystem "AI system"
   * ^designation[+].language = #de
   * ^designation[=].value = "KI-System"
@@ -3625,6 +4643,8 @@ Description: """
   * ^designation[=].value = "système d'IA"
   * ^designation[+].language = #nl
   * ^designation[=].value = "AI-systeem"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sistema de IA"
 * #generativeAIsystem "generative AI system"
   * ^designation[+].language = #de
   * ^designation[=].value = "generatives KI-System"
@@ -3632,6 +4652,8 @@ Description: """
   * ^designation[=].value = "système d'IA générative"
   * ^designation[+].language = #nl
   * ^designation[=].value = "generatief AI-systeem"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sistema de IA generativa"
 
 
 // ======================= SUPPLEMENTAL CONCEPTS ==========================================
@@ -3643,6 +4665,8 @@ Description: """
   * ^designation[=].value = "concepts complémentaires"
   * ^designation[+].language = #nl
   * ^designation[=].value = "aanvullende concepten"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "conceptos complementarios"
 * #use "use" "use"
   * ^designation[+].language = #de
   * ^designation[=].value = "benutzt"
@@ -3650,6 +4674,8 @@ Description: """
   * ^designation[=].value = "utilisé"
   * ^designation[+].language = #nl
   * ^designation[=].value = "gebruikt"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "utilizado"
 * #ignore "ignore" "ignore element"
   * ^designation[+].language = #de
   * ^designation[=].value = "ignorieren"
@@ -3657,6 +4683,8 @@ Description: """
   * ^designation[=].value = "ignorer"
   * ^designation[+].language = #nl
   * ^designation[=].value = "negeren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "ignorar"
 * #dleType "dleType" "dleType"
   * ^designation[+].language = #de
   * ^designation[=].value = "DLE Typ"
@@ -3664,6 +4692,8 @@ Description: """
   * ^designation[=].value = "type DLE"
   * ^designation[+].language = #nl
   * ^designation[=].value = "DLE-type"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tipo DLE"
 * #model "model" "model"
   * ^designation[+].language = #de
   * ^designation[=].value = "gehört zum Modell"
@@ -3671,6 +4701,8 @@ Description: """
   * ^designation[=].value = "appartient au modèle"
   * ^designation[+].language = #nl
   * ^designation[=].value = "behoort tot het model"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "pertenece al modelo"
 * #legal "legal" "legal"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anforderung aus der Gesetzgebung"
@@ -3678,6 +4710,8 @@ Description: """
   * ^designation[=].value = "exigence légale"
   * ^designation[+].language = #nl
   * ^designation[=].value = "wettelijke eis"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "requisito legal"
 * #synonym "synonym" "synonym"
   * ^designation[+].language = #de
   * ^designation[=].value = "Synonym"
@@ -3685,3 +4719,5 @@ Description: """
   * ^designation[=].value = "synonyme"
   * ^designation[+].language = #nl
   * ^designation[=].value = "synoniem"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sinónimo"

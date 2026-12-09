@@ -57,6 +57,9 @@ Description: "**Property** for Element Library"
   * #reference "reference" "interesting or relevant reference/link to more information"
   * #origin "origin" "origin of material"
   * #purpose "purpose" "what is this symbol used for?"
+  * #emdnCategory "EMDN category" "EMDN category (single character code) a term belongs to"
+  * #emdnLevel "EMDN level" "hierarchical level of a term within EMDN"
+  * #emdnTerminal "EMDN terminal level" "is the term a terminal level (leaf) within EMDN?"
 
 
 
