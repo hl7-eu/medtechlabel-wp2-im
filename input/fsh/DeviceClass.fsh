@@ -39,6 +39,8 @@ Regulatory bodies, such as the FDA in the US and authorities under the EU MDR.
   * ^designation.value = "Klasse III"
 
 
+
+
 //ValueSet
 
 ValueSet: DeviceClassVS
@@ -59,4 +61,3 @@ Regulatory bodies, such as the FDA in the US and authorities under the EU MDR.
 * insert HeaderDetailRules
 
 * include codes from system DeviceClass
-

@@ -36,3 +36,9 @@ Content includes:
 * Implant model list
 
 Note: additional EU MDR legal reference for supporting Patient Information Leaflet - EU MDR Annex 1, Chapter III, 23.4 (aa)
+
+
+### Information Model
+
+> tbd
+
