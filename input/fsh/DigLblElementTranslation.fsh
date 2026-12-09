@@ -288,7 +288,7 @@ Description: """
   * ^designation[=].value = "afvoerinformatie"
   * ^designation[+].language = #es
   * ^designation[=].value = "información de eliminación"
-* #passport "passport" "any kind of passport, that collects or accomponies information"
+* #passport "passport" "any kind of passport, that collects or accompanies information"
   * ^designation[+].language = #de
   * ^designation[=].value = "Pass"
   * ^designation[+].language = #fr
@@ -325,6 +325,24 @@ Description: """
   * ^designation[=].value = "batterijpaspoort"
   * ^designation[+].language = #es
   * ^designation[=].value = "pasaporte de batería"
+* #patientInformationLeaflet "patient information leaflet" "information about the implanted device to be provided to the patient (EU MDR Article 18 (1) (b-d))"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Patienteninformation"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "notice d'information du patient"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "patiënteninformatiefolder"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "folleto de información para el paciente"
+* #implantCardRequirement "implant card requirements" "requirements for the implant card and the patient information leaflet according to EU MDR 2017/745 Article 18"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Anforderungen an den Implantatausweis"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "exigences relatives à la carte d'implant"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "eisen voor de implantaatkaart"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "requisitos de la tarjeta de implante"
 * #specification "specification" "specification"
   * ^designation[+].language = #de
   * ^designation[=].value = "Spezifikation"
@@ -649,6 +667,69 @@ Description: """
   * ^designation[=].value = "markering"
   * ^designation[+].language = #es
   * ^designation[=].value = "marcado"
+* #clinicalBenefit "clinical benefit" "expected clinical benefit of the device for the patient"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "klinischer Nutzen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "bénéfice clinique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "klinisch voordeel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "beneficio clínico"
+* #performanceCharacteristics "performance characteristics" "performance characteristics of the device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Leistungsmerkmale"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "caractéristiques de performance"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "prestatiekenmerken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "características de funcionamiento"
+* #indication "indication" "indications for the use of the device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Indikation"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "indication"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "indicatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "indicación"
+* #materialComposition "material composition" "qualitative and quantitative information on the materials and substances to which patients can be exposed"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Materialzusammensetzung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "composition des matériaux"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "materiaalsamenstelling"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "composición de los materiales"
+* #cmrSubstanceInfo "CMR / endocrine disrupting substance information" "information on carcinogenic, mutagenic or toxic to reproduction (CMR) category 1A/1B or endocrine disrupting substances"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Information zu CMR- / endokrin wirksamen Stoffen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "informations sur les substances CMR / perturbatrices endocriniennes"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "informatie over CMR- / hormoonontregelende stoffen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información sobre sustancias CMR / alteradoras endocrinas"
+* #mrSafetyInfo "magnetic resonance safety information" "information on the safety of the device in a magnetic resonance environment"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "MR-Sicherheitsinformation"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "informations de sécurité IRM"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "MRI-veiligheidsinformatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información de seguridad en RM"
+* #implantModelList "implant model list" "list of the implant models covered by the information"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Liste der Implantatmodelle"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "liste des modèles d'implant"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "lijst van implantaatmodellen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "lista de modelos de implante"
 * #instruction "instruction" "any kind of instruction for someone"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anweisung"
@@ -811,7 +892,7 @@ Description: """
     * ^designation[=].value = "giftig voor de voortplanting"
     * ^designation[+].language = #es
     * ^designation[=].value = "tóxico para la reproducción"
-* #endocrineDisruptingHazard "endcorine disrupting" "endcorine disrupting hazard"
+* #endocrineDisruptingHazard "endocrine disrupting" "endocrine disrupting hazard"
   * ^designation[+].language = #de
   * ^designation[=].value = "endokrin wirksam"
   * ^designation[+].language = #fr
@@ -928,7 +1009,7 @@ Description: """
   * ^designation[=].value = "patiënt (rol)"
   * ^designation[+].language = #es
   * ^designation[=].value = "paciente (rol)"
-* #roleManufracturer "manufacturer (role)"
+* #roleManufacturer "manufacturer (role)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Hersteller (Rolle)"
   * ^designation[+].language = #fr
@@ -1033,7 +1114,7 @@ Description: """
   * ^designation[=].value = "código de producto"
 * #lotNumber "lot number" "lot number"
   * ^designation[+].language = #de
-  * ^designation[=].value = "????"
+  * ^designation[=].value = "Losnummer"
   * ^designation[+].language = #fr
   * ^designation[=].value = "numéro de lot"
   * ^designation[+].language = #nl
@@ -1400,6 +1481,15 @@ Description: """
   * ^designation[=].value = "revisiedatum"
   * ^designation[+].language = #es
   * ^designation[=].value = "fecha de revisión"
+* #implantationDate "date of implantation" "date on which the device was implanted, entered by the health institution"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Implantationsdatum"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "date d'implantation"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "implantatiedatum"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fecha de implantación"
 * #size "size" "size information for this device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Größe"
@@ -1562,7 +1652,7 @@ Description: """
   * ^designation[=].value = "website"
   * ^designation[+].language = #es
   * ^designation[=].value = "sitio web"
-* #dataCarrier "data carier"
+* #dataCarrier "data carrier"
   * ^designation[+].language = #de
   * ^designation[=].value = "Datenträger"
   * ^designation[+].language = #fr
@@ -1728,7 +1818,7 @@ Description: """
   * ^designation[=].value = "hoeveelheid"
   * ^designation[+].language = #es
   * ^designation[=].value = "cantidad"
-* #DTlength "lentgh" "length (value + unit)"
+* #DTlength "length" "length (value + unit)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Länge"
   * ^designation[+].language = #fr
@@ -1746,6 +1836,15 @@ Description: """
   * ^designation[=].value = "volume"
   * ^designation[+].language = #es
   * ^designation[=].value = "volumen"
+* #DTvoltage "voltage" "electric voltage (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Spannung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "tension"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "spanning"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tensión"
 * #DTportion "portion"
   * ^designation[+].language = #de
   * ^designation[=].value = "Portion"
@@ -2335,6 +2434,15 @@ Description: """
   * ^designation[=].value = "geregistreerd"
   * ^designation[+].language = #es
   * ^designation[=].value = "registrado"
+* #inputVoltage "input voltage" "input voltage"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Eingangsspannung"
+* #inputVoltageMin "min input voltage" "min input voltage"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "min. Eingangsspannung"
+* #inputVoltageMax "max input voltage" "max input voltage"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "max. Eingangsspannung"
 
 // ======================= (FIXED) TEXTS ==========================================
 
@@ -3800,6 +3908,15 @@ Description: """
   * ^designation[=].value = "5.2.5"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.2.5"
+* #symbolIso15223-5.2.6 "5.2.6: do not resterilize" "symbol 5.2.6 from ISO 15223: do not resterilize"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.2.6: nicht erneut sterilisieren"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.2.6 : ne pas restériliser"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.2.6: niet opnieuw steriliseren"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.2.6: no reesterilizar"
 * #symbolIso15223-5.2.10 "5.2.10" "symbol 5.2.10 from ISO 15223"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.2.10"
@@ -3809,6 +3926,24 @@ Description: """
   * ^designation[=].value = "5.2.10"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.2.10"
+* #symbolIso15223-5.3.4 "5.3.4: keep dry" "symbol 5.3.4 from ISO 15223: keep dry"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.3.4: trocken aufbewahren"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.3.4 : conserver au sec"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.3.4: droog houden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.3.4: mantener seco"
+* #symbolIso15223-5.3.6 "5.3.6: upper limit of temperature" "symbol 5.3.6 from ISO 15223: upper limit of temperature"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.3.6: obere Temperaturgrenze"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.3.6 : limite supérieure de température"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.3.6: bovengrens temperatuur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.3.6: límite superior de temperatura"
 * #symbolIso15223-5.4.2 "5.4.2: do not re-use" "symbol 5.4.2 from ISO 15223: do not re-use"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.2: nicht wiederverwenden"
@@ -3827,6 +3962,15 @@ Description: """
   * ^designation[=].value = "5.4.3: raadpleeg de gebruiksaanwijzing"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.4.3: consultar las instrucciones de uso"
+* #symbolIso15223-5.4.4 "5.4.4: caution" "symbol 5.4.4 from ISO 15223: caution"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.4.4: Achtung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.4.4 : attention"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.4.4: let op"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.4.4: precaución"
 * #symbolIso15223-5.4.5 "5.4.5: latex" "symbol 5.4.5 from ISO 15223: latex"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.5: Latex"
@@ -3908,6 +4052,15 @@ Description: """
   * ^designation[=].value = "5.7.10"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.7.10"
+* #symbolIso15223-5.7.7 "5.7.7: medical device" "symbol 5.7.7 from ISO 15223: medical device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.7.7: Medizinprodukt"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.7.7 : dispositif médical"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.7.7: medisch hulpmiddel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.7.7: producto sanitario"
 * #symbolIec60417 "iec 60417"
   * ^designation[+].language = #de
   * ^designation[=].value = "IEC 60417"
@@ -3944,7 +4097,7 @@ Description: """
   * ^designation[=].value = "xxx"
   * ^designation[+].language = #es
   * ^designation[=].value = "xxx"
-* #instructionCommand "instructon (command)" "instructions to be used as a command"
+* #instructionCommand "instruction (command)" "instructions to be used as a command"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anweisung (Befehl)"
   * ^designation[+].language = #fr
@@ -4160,6 +4313,87 @@ Description: """
   * ^designation[=].value = "aangesloten op het normale stroomnet"
   * ^designation[+].language = #es
   * ^designation[=].value = "conectado a la red eléctrica"
+* #voltage "voltage" "nominal voltage of the power supply"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Spannung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "tension"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "spanning"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tensión"
+* #100V "100 V" "nominal voltage of 100 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "100 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "100 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "100 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "100 V"
+* #120V "120 V" "nominal voltage of 120 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "120 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "120 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "120 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "120 V"
+* #200V "200 V" "nominal voltage of 200 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "200 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "200 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "200 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "200 V"
+* #240V "240 V" "nominal voltage of 240 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "240 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "240 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "240 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "240 V"
+* #mrSafetyStatus "MR safety status" "safety of the device in a magnetic resonance environment (ASTM F2503)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "MR-Sicherheitsstatus"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "statut de sécurité IRM"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "MRI-veiligheidsstatus"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "estado de seguridad en RM"
+* #mrSafe "MR safe" "device poses no known hazards in all MR environments"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "MR-sicher"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "compatible IRM"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "MR-veilig"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "seguro para RM"
+* #mrConditional "MR conditional" "device is safe in a specified MR environment under specified conditions"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "bedingt MR-sicher"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "compatible IRM sous conditions"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "MR-voorwaardelijk"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condicional para RM"
+* #mrUnsafe "MR unsafe" "device poses unacceptable risks in all MR environments"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "nicht MR-sicher"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "incompatible IRM"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "MR-onveilig"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "no seguro para RM"
 * #durabilityOfMarking "durability of markings"
   * ^designation[+].language = #de
   * ^designation[=].value = "Haltbarkeit der Kennzeichnung"
@@ -4214,7 +4448,7 @@ Description: """
   * ^designation[=].value = "bruikbaarheid"
   * ^designation[+].language = #es
   * ^designation[=].value = "usabilidad"
-* #efficiency "efficency"
+* #efficiency "efficiency"
   * ^designation[+].language = #de
   * ^designation[=].value = "Effizienz"
   * ^designation[+].language = #fr
@@ -4654,6 +4888,33 @@ Description: """
   * ^designation[=].value = "generatief AI-systeem"
   * ^designation[+].language = #es
   * ^designation[=].value = "sistema de IA generativa"
+* #implantCardPatientIdentification "patient identification on implant card" "name or ID of the patient, entered on the implant card by the health institution"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Patientenidentifikation auf dem Implantatausweis"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "identification du patient sur la carte d'implant"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "patiëntidentificatie op de implantaatkaart"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "identificación del paciente en la tarjeta de implante"
+* #healthInstitution "health institution" "health institution that carried out the implantation (name and address)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Gesundheitseinrichtung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "établissement de santé"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "zorginstelling"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "institución sanitaria"
+* #deviceModelName "device model (simplified term)" "device model name according to MDCG 2021-11"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Gerätemodell (vereinfachte Bezeichnung)"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "modèle du dispositif (terme simplifié)"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "apparaatmodel (vereenvoudigde term)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "modelo del producto (término simplificado)"
 
 
 // ======================= SUPPLEMENTAL CONCEPTS ==========================================

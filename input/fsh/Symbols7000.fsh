@@ -19,21 +19,21 @@ Description: """
 * ^identifier.value = "urn:oid:1.2.3.4.5.6.7.8.9.8" // Ersetzen Sie dies durch Ihre reale OID
 
 //* ^property[+].code = #origin
-//* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#origin"
+//* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#origin"
 //* ^property[=].description = "what is the associated component to this element?"
 //* ^property[=].type = #code
 //* ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 //* ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #purpose
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#purpose"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#purpose"
 * ^property[=].description = "what is the purpose of this element with regard to the associated procedure from the data element libary?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #chapter
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#chapter"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#chapter"
 * ^property[=].description = "what is the associated component to this element?"
 * ^property[=].type = #string
 //* ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"

@@ -13,19 +13,19 @@ Description: "**EMDN** - complete European Medical Device Nomenclature, organise
 * ^hierarchyMeaning = #is-a
 
 * ^property[+].code = #emdnCategory
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#emdnCategory"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#emdnCategory"
 * ^property[=].description = "EMDN category (single character code) this term belongs to"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/EMDNCategory"
 
 * ^property[+].code = #emdnLevel
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#emdnLevel"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#emdnLevel"
 * ^property[=].description = "hierarchical level of the term within EMDN (1 = category)"
 * ^property[=].type = #integer
 
 * ^property[+].code = #emdnTerminal
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#emdnTerminal"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#emdnTerminal"
 * ^property[=].description = "is this term a terminal level (leaf) within EMDN?"
 * ^property[=].type = #boolean
 

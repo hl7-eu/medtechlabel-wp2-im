@@ -22,35 +22,35 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * ^property[=].type = #code
 
 * ^property[+].code = #hasComponent
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#hasComponent"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasComponent"
 * ^property[=].description = "what is the associated component to this element? This helps to create the information model."
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #mentions
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#mentions"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#mentions"
 * ^property[=].description = "Where is this information item mentioned?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #defines
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#defines"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#defines"
 * ^property[=].description = "What does this information item define?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #identifiedBy
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#identifiedBy"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#identifiedBy"
 * ^property[=].description = "How is this element identified?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #relatedTo
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#relatedTo"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#relatedTo"
 * ^property[=].description = "to which element is this item related? This helps to create the information model."
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
@@ -66,69 +66,69 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #hasValue
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#hasValue"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasValue"
 * ^property[=].description = "what is the specific value to use? This helps to create the information model."
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #hasFormat
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#hasFormat"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasFormat"
 * ^property[=].description = "what is the specific value to use? This helps to create the information model."
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #hasDataType
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#hasDataType"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasDataType"
 * ^property[=].description = "what is the specific value to use? This helps to create the information model."
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #hasText
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#hasText"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasText"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #implies
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#implies"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#implies"
 * ^property[=].description = "what other element is implied by this one?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #appliesTo
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#appliesTo"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#appliesTo"
 * ^property[=].description = "which other element does this one apply to?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #equivalentTo
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#equivalentTo"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#equivalentTo"
 * ^property[=].description = "which other element is this one equivalent to?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #identifies
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#identifies"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#identifies"
 * ^property[=].description = "which other element does this one identify?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #constrains
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#constrains"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#constrains"
 * ^property[=].description = "which other element does this one constrain further?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
 * ^property[+].code = #provides
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#provides"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#provides"
 * ^property[=].description = "what other information is provided by this element? (comment: can we replace this information by other details or relationships?)"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
@@ -335,7 +335,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #accompanyingInfo
 * #protocol "protocol" "protocol of electronic interface"
 * #disposeInformation "dispose information" "information for disposing a medical device"
-* #passport "passport" "any kind of passport, that collects or accomponies information"
+* #passport "passport" "any kind of passport, that collects or accompanies information"
 * #implantCard "implant card" "information about an implanted medical device"
 * #digitalImplantCard "digital implant card" "information about an implanted medical device"
 * #batteryPassport "battery passport"
@@ -708,7 +708,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #mutagenicHazard "mutagenic" "mutagenic hazard"
 * #toxicHazard "toxic" "toxic hazard"
 * #toxicToReproductionHazard "toxic to reproduction" "toxic to reproduction hazard"
-* #endocrineDisruptingHazard "endcorine disrupting" "endcorine disrupting hazard"
+* #endocrineDisruptingHazard "endocrine disrupting" "endocrine disrupting hazard"
 * #riskControlMeasure "risk control measure" "risk control measure"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #riskManagement
@@ -746,7 +746,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #roleUser "user (role)"
 * #roleLayUser "lay user (role)"
 * #rolePatient "patient (role)"
-* #roleManufracturer "manufacturer (role)"
+* #roleManufacturer "manufacturer (role)"
 * #roleProducer "producer (role)"
 * #jurisdiction "jurisdiction" "jurisdiction"
   * ^property[+].code = #hasValue
@@ -1020,7 +1020,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #hasDataType
   * ^property[=].valueCode = #DTstring
 * #website "website" "(url of) website"
-* #dataCarrier "data carier"
+* #dataCarrier "data carrier"
 * #language "language"
   * ^property[+].code = #hasDataType
   * ^property[=].valueCode = #DTcode
@@ -1049,7 +1049,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #DTdateTime "time" "a point in time"
 * #DTcode "code" "coded information (code + codesystem + codesystemversion)"
 * #DTquantity "quantity" "physical quantity (value + unit)"
-* #DTlength "lentgh" "length (value + unit)"
+* #DTlength "length" "length (value + unit)"
 * #DTvolume "volume" "volume (value + unit)"
 * #DTportion "portion"
 
@@ -1147,6 +1147,9 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #strength "strength"
 * #commercialProduct "commercial product"
 * #registered "registered"
+* #inputVoltage "input voltage" "input voltage"
+* #inputVoltageMin "min input voltage" "min input voltage"
+* #inputVoltageMax "max input voltage" "max input voltage"
 
 // ======================= (FIXED) TEXTS ==========================================
 
@@ -1405,7 +1408,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #symbolIec60417-6050 "6050" "symbol 6050 from IEC 60417"
 * #symbolEn15986 "en 15986"
 * #symbolEn15986-xxx "xxx" "symbol ???? from EN 15986 (phthalates)"
-* #instructionCommand "instructon (command)" "instructions to be used as a command"
+* #instructionCommand "instruction (command)" "instructions to be used as a command"
 * #doNotUse "do not use"
 * #doNotReuse "do not re-use"
 * #doNotOpen "do not open"
@@ -1454,7 +1457,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #durableThruLifetime "durable through normal/declared lifetime"
 * #durableThruShelfLife "durable through shelf-life"
 * #usability "usability"
-* #efficiency "efficency"
+* #efficiency "efficiency"
 * #satisfaction "satisfaction"
 * #readability "readability of label"
   * ^property[+].code = #appliesTo
@@ -1645,6 +1648,44 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #model "model" "model"
 * #legal "legal" "legal"
 * #synonym "synonym" "synonym"
+
+// ======================= IMPLANT CARD (EU MDR Article 18) ==========================================
+
+* #implantationDate "date of implantation"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
+* #implantCardPatientIdentification "patient identification on implant card"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
+* #healthInstitution "health institution"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
+* #deviceModelName "device model (simplified term)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
+* #mrSafetyInfo "magnetic resonance safety information"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+* #clinicalBenefit "clinical benefit"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+* #performanceCharacteristics "performance characteristics"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+* #indication "indication"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+* #materialComposition "material composition"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+* #cmrSubstanceInfo "CMR / endocrine disrupting substance information"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+* #implantModelList "implant model list"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
 
 
 //ValueSet

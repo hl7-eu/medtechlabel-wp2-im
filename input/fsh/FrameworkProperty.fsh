@@ -1,18 +1,28 @@
 //CodeSystem
 
-CodeSystem: TablePropertyCS
-Id: TableProperty
-Title: "Table Property (CS)"
-Description: "**Property** for Element Library"
+CodeSystem: FrameworkPropertyCS
+Id: FrameworkProperty
+Title: "Framework Property (CS)"
+Description: """
+**Properties** used throughout the MedTechLabel framework.
 
-* ^url = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty"
+This code system defines the property codes that the other code systems of this guide declare and use to describe their concepts:
+
+* **basic** properties specify the digital label element library (e.g. element type, origin/requirement, role category, chapter),
+* **ontology** properties express the relationships between digital label elements (e.g. *has value*, *has format*, *identified by*, *related to*),
+* **other** properties are used by the supporting code systems (e.g. sign category and origin for ISO 7010 safety signs, category, level and terminal flag for EMDN).
+
+Each `CodeSystem.property.uri` in these code systems points to a code in this code system (e.g. `.../CodeSystem/FrameworkProperty#dleType`), so the meaning of every property is defined in one place.
+"""
+
+* ^url = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty"
 * ^version = "4.0.0"
 
 * insert HeaderDetailRules
 
 * ^language = #en
 * ^caseSensitive = true
-* ^valueSet = "http://www.hl7europe.org/medtechlabel/ValueSet/TableProperty"
+* ^valueSet = "http://www.hl7europe.org/medtechlabel/ValueSet/FrameworkProperty"
 * ^hierarchyMeaning = #is-a
 * ^compositional = false
 * ^versionNeeded = false
@@ -36,6 +46,7 @@ Description: "**Property** for Element Library"
   * #hasFormat "has format" "the element must have a specific representation format"
   * #hasText "has text" "the element has a specific text as visual representation"
   * #hasDataType "has datatype" "the element uses a specific data type"
+  * #hasUnit "has unit" "the element is expressed in a specific unit of measurement (UCUM)"
   * #relatedTo "related to" "related to another concept, w/o specifying how"
   * #mentions "mentions" "the element mentions another element"
   * #implies "implies" "this element implies something else"
@@ -65,12 +76,12 @@ Description: "**Property** for Element Library"
 
 //ValueSet
 
-ValueSet: TablePropertyVS
-Id: TableProperty
-Title: "Table Property (VS)"
-Description: "**Property** for Data Element Library"
+ValueSet: FrameworkPropertyVS
+Id: FrameworkProperty
+Title: "Framework Property (VS)"
+Description: "all **properties** used throughout the MedTechLabel framework to describe the concepts of its code systems (see the Framework Property code system)"
 
-* ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/TableProperty"
+* ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/FrameworkProperty"
 * ^version = "4.0.0"
 
 * ^identifier.system = "urn:ietf:rfc:3986"
@@ -78,5 +89,5 @@ Description: "**Property** for Data Element Library"
 
 * insert HeaderDetailRules
 
-* include codes from system TableProperty
+* include codes from system FrameworkProperty
 

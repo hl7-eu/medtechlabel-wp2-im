@@ -1,0 +1,114 @@
+@startuml
+
+' for edits place into comment
+' to be included for rendering
+skinparam svgDimensionStyle false
+
+title Information Model: Implant Card (EU MDR Article 18)
+
+' ---------------- implant card ----------------
+
+abstract class "Implant Card" as ic #dfd {
+    language: code [1..*]
+}
+
+class "printed \nImplant Card" as pic #dfd
+
+class "digital \nImplant Card" as dic #dfd {
+    url: URL
+}
+
+ic <|-left- pic
+ic <|-right- dic
+
+' ---------------- device side (manufacturer) ----------------
+
+class "Implant \n(Medical Device)" as dev #dfd {
+    description: text
+    {field} deviceModel: string (MDCG 2021-11)
+    catalogNumber: code
+    size
+    material
+    cementedOrUncemented: code
+}
+
+class "UDI" as udi #dfd {
+    udiDI: GTIN
+    udiPI: lotNumber
+    udiPI: serialNumber
+    udiPI: expiryDate
+    aidc: GS1 DataMatrix
+    humanReadable: string
+}
+
+class "Manufacturer" as manu #dfd {
+    name: Name
+    address: Address
+    website: URL
+}
+
+class "Symbol \n(EN ISO 15223-1)" as sym #dfd {
+    code: code
+    image: SVG/PNG
+}
+
+class "Safety Information" as safety #dfd {
+    warnings: text
+    precautions: text
+    mrSafety: code
+    mrConditions: text
+}
+
+class "Patient \nInformation Leaflet" as pil #dfd {
+    intendedUse: text
+    materialComposition: text
+    indications: text
+    contraindications: text
+    clinicalBenefit: text
+    performanceCharacteristics: text
+    cmrSubstances: text
+    implantModelList: text
+}
+
+' ---------------- patient side (health institution) ----------------
+
+class "Patient" as pat #fdd {
+    name: Name
+    identifier: Identifier
+}
+
+class "Healthcare \nInstitution" as hci #fdd {
+    name: Name
+    address: Address
+    contactInfo
+}
+
+class "Implantation" as impl #fdd {
+    date: Date
+}
+
+' ---------------- relationships ----------------
+
+ic "1" -- "1" dev : describes >
+ic -- udi : shows >
+ic -- "0..*" sym : shows >
+ic -- safety : contains >
+ic "0..*" -- "0..1" pat : issued to >
+ic -- "0..1" impl : records >
+
+dev "1" *-- "1" udi : identified by >
+manu "1" -- "0..*" dev : produces >
+dev -- "0..1" pil : accompanied by >
+dev -- safety : has >
+pil -- safety : contains >
+
+impl "0..*" -- "1" pat : of >
+impl "0..*" -- "1" dev : implants >
+impl "0..*" -- "1" hci : performed at >
+
+legend
+<font color=green>green: provided by the manufacturer (Art. 18 (1))</font>
+<font color=red>red: added by the health institution (Art. 18 (2))</font>
+end legend
+
+@enduml

@@ -9,8 +9,8 @@ name: MedTechLabel
 title: MedTechLabel WP2 T2.2 Information Model
 description: WP2 T2.2 Information Model for Device Labeling (D2.2, M13)
 status: draft # draft | active | retired | unknown
-version: 0.5.5
-date: 2026-12-08
+version: 0.5.6
+date: 2026-12-09
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2026+
 releaseLabel: ci-build
@@ -52,6 +52,8 @@ pages:
     title: MedTechLabel
   framework.md:
     title: Framework
+  cooperation.md:
+    title: WP Cooperation
   model.md:
     title: Model
     mindmap.md:
@@ -78,8 +80,6 @@ pages:
     title: Implant Card
   glossary.md:
     title: Glossary of Terms
-  cooperation.md:
-    title: WP Cooperation
   terms.md:
     title: Terms
   installation.md:
@@ -124,8 +124,8 @@ pages:
 menu:
   Home: index.html
   Framework: framework.html
+  WP Cooperation: cooperation.html
   Model:
-    WP Cooperation: cooperation.html
     Mindmap: mindmap.html
     Taxonomy + Abstract Model: taxonomy.html
     Information Model: informationmodel.html

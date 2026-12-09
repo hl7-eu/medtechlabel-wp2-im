@@ -15,14 +15,14 @@ Description: "**ISO 7010** - Safety colours and safety signs"
 * ^identifier.value = "urn:oid:1.2.3.4.5.6.7.8.9.12" // Ersetzen Sie dies durch Ihre reale OID
 
 * ^property[+].code = #origin
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#origin"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#origin"
 * ^property[=].description = "what is the associated component to this element?"
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 * ^property[=].type = #code
 
 * ^property[+].code = #signCategory
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#signCategory"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#signCategory"
 * ^property[=].description = "what is the category of this sign?"
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/SafetySign7010Category"
@@ -30,7 +30,7 @@ Description: "**ISO 7010** - Safety colours and safety signs"
 
 //TODO: this property code is used in a different way then with the library
 * ^property[+].code = #requirement
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/TableProperty#requirement"
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#requirement"
 * ^property[=].description = "what is the associated requirement for this sign?"
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/SafetySign7010Category"

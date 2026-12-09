@@ -1,0 +1,122 @@
+@startuml
+
+' for edits place into comment
+' to be included for rendering
+skinparam svgDimensionStyle false
+
+title Information Model: Label
+
+' ---------------- label types ----------------
+
+abstract class "Label" as label #ffa {
+    language: code [1..*]
+    durabilityOfMarking: code
+}
+
+class "printed Label" as plabel #ffa {
+    medium: text
+}
+
+class "electronic Label \n(digital Label)" as elabel #ffa {
+    url: URL
+    informationForm: code
+}
+
+class "hybrid Label" as hlabel #ffa
+
+class "2nd Label" as slabel #ffa
+
+label <|-- plabel
+label <|-- elabel
+plabel <|-- hlabel
+elabel <|-- hlabel
+label <|-- slabel
+
+' ---------------- labelled objects ----------------
+
+abstract class "physical Object" as physObj {
+}
+
+class "Device" as dev
+class "Package" as pkg {
+    packagingSize
+}
+class "Container" as cont
+
+physObj <|-- dev
+physObj <|-- pkg
+physObj <|-- cont
+
+label "0..*" -up- "1" physObj : attached to >
+
+' ---------------- label content ----------------
+
+class "Product Identification" as prodid #dfd {
+    tradeName: string
+    description: text
+    deviceModel: string
+    catalogNumber: code
+    size
+}
+
+class "UDI" as udi #dfd {
+    udiDI: Identifier
+    udiPI: lotNumber
+    udiPI: serialNumber
+    udiPI: expiryDate
+    {field} humanReadable: string (HRI)
+}
+
+class "Data Carrier (AIDC)" as dc #dfd {
+    {field} type: code (linear barcode | matrix code | RFID)
+    content: string
+}
+
+class "Symbol" as sym #dfd {
+    {field} code: code (ISO 15223-1, ISO 7010, ...)
+    image: SVG/PNG
+}
+
+class "Responsible Organization" as org #dfd {
+    {field} role: code (manufacturer | authorized representative | importer)
+    name: Name
+    address: Address
+}
+
+class "Safety and Handling \nInformation" as safety #dfd {
+    warnings: text
+    precautions: text
+    storageCondition: text
+    sterility: code
+    {field} use: code (single use | multiple use)
+    mrSafetyStatus: code
+}
+
+class "Conformity Marking" as conf #dfd {
+    ceMark: boolean
+    notifiedBodyId: Identifier
+}
+
+class "eIFU Reference" as eifu #dfd {
+    url: URL
+}
+
+label "1" *-- "1" prodid : contains >
+label "1" *-- "0..1" udi : contains >
+label "1" *-- "0..*" sym : shows >
+label "1" *-- "1..*" org : names >
+label "1" *-- "0..1" safety : contains >
+label "1" *-- "0..1" conf : shows >
+label "1" *-- "0..1" eifu : refers to >
+
+udi "1" -- "0..*" dc : encoded in >
+sym "0..*" -- "0..*" safety : represents >
+sym "0..*" -- "0..1" udi : identifies >
+
+legend
+<font color=olive>yellow: label types</font>
+<font color=green>green: information shown on the label</font>
+grey: labelled (physical) objects
+end legend
+
+@enduml
