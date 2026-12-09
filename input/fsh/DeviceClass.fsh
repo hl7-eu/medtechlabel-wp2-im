@@ -50,7 +50,7 @@ invasiveness, and duration of contact with the body.
 Regulatory bodies, such as the FDA in the US and authorities under the EU MDR.
 """
 
-* ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/DevcieClass"
+* ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/DeviceClass"
 * ^version = "0.1.0"
 
 * ^identifier.system = "urn:ietf:rfc:3986"
