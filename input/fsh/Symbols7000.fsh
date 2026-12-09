@@ -13,6 +13,8 @@ Description: """
 * ^compositional = false
 * ^content = #fragment
 
+* ^valueSet = "http://www.hl7europe.org/medtechlabel/ValueSet/Symbols7000"
+
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.3.4.5.6.7.8.9.8" // Ersetzen Sie dies durch Ihre reale OID
 

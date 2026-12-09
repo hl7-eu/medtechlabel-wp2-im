@@ -51,6 +51,7 @@ Description: "**OID**s used in this IG"
 
 //Value Sets
 * #1.2.3.4.5.6.7.8.10.8 "symbols: ISO 7000"  "??"
+* #1.2.3.4.5.6.7.8.10.9 "device class"  "??"
 * #1.2.3.4.5.6.7.8.10.10 "digital label elements"  "??"
 * #1.2.3.4.5.6.7.8.10.12 "symbols: SafetySigns ISO 7010" "??"
 * #1.2.3.4.5.6.7.8.10.16 "OIDs"  "??"
