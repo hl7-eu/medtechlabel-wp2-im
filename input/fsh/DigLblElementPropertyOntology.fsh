@@ -41,6 +41,13 @@ defines the ontology for properties.
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
+* ^property[+].code = #hasValue
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasValue"
+* ^property[=].description = "fixed value (text or numeric value) that can be used for this property"
+* ^property[=].type = #code
+* ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
+* ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
+
 * ^property[+].code = #hasUnit
 * ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasUnit"
 * ^property[=].description = "unit of measurement (UCUM) to be used for this element"
@@ -124,44 +131,11 @@ defines the ontology for properties.
   * ^property[+].code = #hasDataType
   * ^property[=].valueCode = #DTboolean
 * #inputVoltage "input voltage" "input voltage"
-  * ^property[+].code = #hasDataType
-  * ^property[=].valueCode = #DTvoltage
-  * ^property[+].code = #hasUnit
-  * ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
-  * ^property[+].code = #hasFormat
-  * ^property[=].valueCode = #numericFormat
-  * ^property[+].code = #codesystem
-  * ^property[=].valueCode = #voltage
+  * insert InputVoltageProperties
 * #inputVoltageMin "min input voltage" "min input voltage"
-  * ^property[+].code = #hasDataType
-  * ^property[=].valueCode = #DTvoltage
-  * ^property[+].code = #hasUnit
-  * ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
-  * ^property[+].code = #hasFormat
-  * ^property[=].valueCode = #numericFormat
-  * ^property[+].code = #codesystem
-  * ^property[=].valueCode = #voltage
+  * insert InputVoltageProperties    // inherited from #inputVoltage
 * #inputVoltageMax "max input voltage" "max input voltage"
-  * ^property[+].code = #hasDataType
-  * ^property[=].valueCode = #DTvoltage
-  * ^property[+].code = #hasUnit
-  * ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
-  * ^property[+].code = #hasFormat
-  * ^property[=].valueCode = #numericFormat
-  * ^property[+].code = #codesystem
-  * ^property[=].valueCode = #voltage
-* #100V "100 V" "nominal voltage of 100 volts"
-  * ^property[+].code = #hasUnit
-  * ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
-* #120V "120 V" "nominal voltage of 120 volts"
-  * ^property[+].code = #hasUnit
-  * ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
-* #200V "200 V" "nominal voltage of 200 volts"
-  * ^property[+].code = #hasUnit
-  * ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
-* #240V "240 V" "nominal voltage of 240 volts"
-  * ^property[+].code = #hasUnit
-  * ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
+  * insert InputVoltageProperties    // inherited from #inputVoltage
 
 
 
@@ -185,3 +159,25 @@ Description: "Ontology for **properties** that supplements the **Digital Label E
 * insert HeaderDetailRules
 
 * include codes from system DigitalLabelElement
+
+
+
+// ======================= RULESETS ==========================================
+// common properties of a concept, inserted into the concept and into all its sub-concepts
+// (properties are inherited along the is-a hierarchy, see "Notation")
+
+RuleSet: InputVoltageProperties
+* ^property[+].code = #hasDataType
+* ^property[=].valueCode = #DTvoltage
+* ^property[+].code = #hasUnit
+* ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
+* ^property[+].code = #hasFormat
+* ^property[=].valueCode = #numericFormat
+* ^property[+].code = #hasValue
+* ^property[=].valueCode = #voltage100V
+* ^property[+].code = #hasValue
+* ^property[=].valueCode = #voltage120V
+* ^property[+].code = #hasValue
+* ^property[=].valueCode = #voltage200V
+* ^property[+].code = #hasValue
+* ^property[=].valueCode = #voltage240V

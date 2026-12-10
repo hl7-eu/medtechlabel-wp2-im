@@ -35,6 +35,7 @@ Each `CodeSystem.property.uri` in these code systems points to a code in this co
 * #basic "basic property" "property that is used for specifying the data element library"
   * #component "component" "what are the associated components? (to be replaced by hasComponent)"
   * #dleType "DLE type" "what is the type of this item, i.e. is it relevant for information modelling?"
+  * #numericValue "numeric value" "numeric value of a fixed value concept (to be combined with hasUnit)"
   * #chapter "chapter" "chapter where defined in standard"
   * #requirement "legal or standard" "where is the origin of this element? (Default is ISO 20417.)"
   * #roleCategory "role category" "data element category"

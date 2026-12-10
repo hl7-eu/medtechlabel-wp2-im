@@ -2446,7 +2446,16 @@ Description: """
 
 // ======================= (FIXED) TEXTS ==========================================
 
-* #text "special texts" "special textual strings or wordings to be used"
+* #value "values" "fixed values (texts and numeric values) to be used for properties or on labels"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Werte"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "valeurs"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "waarden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "valores"
+* #textValue "special texts" "special textual strings or wordings to be used"
   * ^designation[+].language = #de
   * ^designation[=].value = "spezieller Text"
   * ^designation[+].language = #fr
@@ -2491,6 +2500,60 @@ Description: """
   * ^designation[=].value = "uitsluitend voor klinisch onderzoek"
   * ^designation[+].language = #es
   * ^designation[=].value = "exclusivamente para investigación clínica"
+* #quantityValue "numeric values" "fixed numeric values (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "numerische Werte"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "valeurs numériques"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "numerieke waarden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "valores numéricos"
+* #nominalVoltage "nominal voltage" "nominal voltages of the power supply"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Nennspannung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "tension nominale"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "nominale spanning"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tensión nominal"
+* #voltage100V "100 V" "nominal voltage of 100 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "100 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "100 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "100 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "100 V"
+* #voltage120V "120 V" "nominal voltage of 120 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "120 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "120 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "120 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "120 V"
+* #voltage200V "200 V" "nominal voltage of 200 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "200 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "200 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "200 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "200 V"
+* #voltage240V "240 V" "nominal voltage of 240 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "240 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "240 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "240 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "240 V"
 	
 	
 // ======================= CODESYSTEMS + CODES ==========================================
@@ -4313,51 +4376,6 @@ Description: """
   * ^designation[=].value = "aangesloten op het normale stroomnet"
   * ^designation[+].language = #es
   * ^designation[=].value = "conectado a la red eléctrica"
-* #voltage "voltage" "nominal voltage of the power supply"
-  * ^designation[+].language = #de
-  * ^designation[=].value = "Spannung"
-  * ^designation[+].language = #fr
-  * ^designation[=].value = "tension"
-  * ^designation[+].language = #nl
-  * ^designation[=].value = "spanning"
-  * ^designation[+].language = #es
-  * ^designation[=].value = "tensión"
-* #100V "100 V" "nominal voltage of 100 volts"
-  * ^designation[+].language = #de
-  * ^designation[=].value = "100 V"
-  * ^designation[+].language = #fr
-  * ^designation[=].value = "100 V"
-  * ^designation[+].language = #nl
-  * ^designation[=].value = "100 V"
-  * ^designation[+].language = #es
-  * ^designation[=].value = "100 V"
-* #120V "120 V" "nominal voltage of 120 volts"
-  * ^designation[+].language = #de
-  * ^designation[=].value = "120 V"
-  * ^designation[+].language = #fr
-  * ^designation[=].value = "120 V"
-  * ^designation[+].language = #nl
-  * ^designation[=].value = "120 V"
-  * ^designation[+].language = #es
-  * ^designation[=].value = "120 V"
-* #200V "200 V" "nominal voltage of 200 volts"
-  * ^designation[+].language = #de
-  * ^designation[=].value = "200 V"
-  * ^designation[+].language = #fr
-  * ^designation[=].value = "200 V"
-  * ^designation[+].language = #nl
-  * ^designation[=].value = "200 V"
-  * ^designation[+].language = #es
-  * ^designation[=].value = "200 V"
-* #240V "240 V" "nominal voltage of 240 volts"
-  * ^designation[+].language = #de
-  * ^designation[=].value = "240 V"
-  * ^designation[+].language = #fr
-  * ^designation[=].value = "240 V"
-  * ^designation[+].language = #nl
-  * ^designation[=].value = "240 V"
-  * ^designation[+].language = #es
-  * ^designation[=].value = "240 V"
 * #mrSafetyStatus "MR safety status" "safety of the device in a magnetic resonance environment (ASTM F2503)"
   * ^designation[+].language = #de
   * ^designation[=].value = "MR-Sicherheitsstatus"

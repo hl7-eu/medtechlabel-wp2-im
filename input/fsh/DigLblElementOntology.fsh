@@ -642,6 +642,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #label
 
 * #safetyInfo "safety information" "safety information"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
   * ^property[+].code = #implies
   * ^property[=].valueCode = #riskManagement
 
@@ -714,6 +716,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #riskManagement
 * #intendedUse "intended use" "description of the intended use (normally in combination with any risk)"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #packagingInfo
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #instructionForUse
@@ -774,6 +778,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #digitalLabel
 * #catalogNumber "catalog number" "number in a catalog"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #stringFormat
 
@@ -800,7 +806,11 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #accompanyingInfo
 * #productIdentifier "product identifier" "product identifier"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
 * #productionControlIdentifier "production control identifier" "production control identifier"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
   * ^property[+].code = #equivalentTo
   * ^property[=].valueCode = #donorIdentifier
   * ^property[+].code = #equivalentTo
@@ -811,6 +821,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #label
 * #productCode "product code"
 * #lotNumber "lot number" "lot number"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #stringFormat
 
@@ -827,6 +839,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #lot
 * #batchNumber "batch number" "batch number"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
 * #modelNumber "model number" "model number"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #catalogNumber
@@ -863,6 +877,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #medicalDevice
 * #donorIdentifier "donor identifier" "identifier for the donor"
 * #udi "UDI" "unique device identifier"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #barcode
 * #symbolToIdentify "symbol to identify on a label" "what is the symbol used on a label to identify this product?"
@@ -947,6 +963,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #label
 * #description "description" "a long description"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #accompanyingInfo
@@ -987,6 +1005,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #symbolIso7000
 * #manufacturingDate "production date" "date when this specific device has been produced"
 * #dateSafeForUse "date until safe for use" "date until this device is safe for use"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
   * ^property[+].code = #identifiedBy
   * ^property[=].valueCode = #symbolIso7000
   * ^property[+].code = #partOf
@@ -1153,7 +1173,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
 // ======================= (FIXED) TEXTS ==========================================
 
-* #text "special texts" "special textual strings or wordings to be used"
+* #textValue "special texts" "special textual strings or wordings to be used"
 * #txtLotNumber "LOT NUMBER"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
@@ -1171,6 +1191,10 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #error "error"
 * #warning "warning"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #instructionForUse
@@ -1178,10 +1202,14 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #residualRisk
 * #precaution "pre-caution"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #residualRisk
 * #contraIndication "contraindication"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #instructionForUse
   * ^property[+].code = #partOf
@@ -1341,6 +1369,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #multipleLanguageNeeded "multiple language needed"
 * #multipleLanguageNotNeeded "multiple language not needed"
 * #symbol "symbols"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #symbolIso7010
 * #symbolOnPackage "symbols on package"
@@ -1402,6 +1432,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #symbolIso15223-5.4.11 "5.4.11" "symbol 5.4.11 from ISO 15223: contains nanotech materials"
 * #symbolIso15223-5.4.12 "5.4.12" "symbol 5.4.12 from ISO 15223: single patient multiple use"
 * #symbolIso15223-5.7.10 "5.7.10" "symbol 5.7.10 from ISO 15223: UDI carrier"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
 * #symbolIec60417 "iec 60417"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
@@ -1466,6 +1498,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #appliesTo
   * ^property[=].valueCode = #person
 * #humanReadable "normal readability by humans"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
 * #machineReadable "readability by a machine"
 * #braille "braille" "raadable by blind"
 * #authorityLevel "level of authorization"
@@ -1483,6 +1517,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #qrcode "QR code" "QR code"
 * #linearbarcode "linear barcode" "linear barcode"
 * #matrixcode "matrix barcode" "matrix barcode"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
 * #tactile "tactile"
 
 
@@ -1684,6 +1720,15 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
 * #implantModelList "implant model list"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
+* #patientInformationLeaflet "patient information leaflet"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #accompanyingInfo
+* #symbolIso15223-5.7.7 "5.7.7: medical device"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #implantCard
+* #mrSafetyStatus "MR safety status"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
 

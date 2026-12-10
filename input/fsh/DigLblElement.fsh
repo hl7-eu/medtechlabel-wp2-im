@@ -62,6 +62,16 @@ This list is also referred to as *digital label element library*.
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/ElementRoleCategory"
 
+* ^property[+].code = #hasUnit
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasUnit"
+* ^property[=].description = "unit of measurement (UCUM) of a numeric value"
+* ^property[=].type = #Coding
+
+* ^property[+].code = #numericValue
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#numericValue"
+* ^property[=].description = "numeric value of a fixed value concept (to be combined with hasUnit)"
+* ^property[=].type = #decimal
+
 
 // ======================= OBJECTS ==========================================
 
@@ -1362,33 +1372,50 @@ This list is also referred to as *digital label element library*.
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #kpiTable
 
-// ======================= (FIXED) TEXTS ==========================================
+// ======================= VALUES (TEXTS + NUMERIC VALUES) ==========================================
 
-* #text "special texts" "special textual strings or wordings to be used"
-  * ^property[+].code = #inactive
-  * ^property[=].valueBoolean = true
+* #value "values" "fixed values (texts and numeric values) to be used for properties or on labels"
   * ^property[+].code = #dleType
   * ^property[=].valueCode = #abstract
-  * #txtLotNumber "LOT NUMBER"
+  * #textValue "special texts" "special textual strings or wordings to be used"
+    * ^property[+].code = #inactive
+    * ^property[=].valueBoolean = true
     * ^property[+].code = #dleType
-    * ^property[=].valueCode = #text
-    * ^property[+].code = #requirement
-    * ^property[=].valueCode = #iso20417
-  * #txtSerialNumber "SERIAL NUMBER"
+    * ^property[=].valueCode = #abstract
+    * #txtLotNumber "LOT NUMBER"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #text
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso20417
+    * #txtSerialNumber "SERIAL NUMBER"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #text
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso20417
+    * #txtExclusively4ClinicalUse "exclusively for clinical use"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #text
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso20417
+    * #txtExclusively4ClinicalInvestigation "exclusively for clinical investigation"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #text
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso20417
+  * #quantityValue "numeric values" "fixed numeric values (value + unit)"
     * ^property[+].code = #dleType
-    * ^property[=].valueCode = #text
-    * ^property[+].code = #requirement
-    * ^property[=].valueCode = #iso20417
-  * #txtExclusively4ClinicalUse "exclusively for clinical use"
-    * ^property[+].code = #dleType
-    * ^property[=].valueCode = #text
-    * ^property[+].code = #requirement
-    * ^property[=].valueCode = #iso20417
-  * #txtExclusively4ClinicalInvestigation "exclusively for clinical investigation"
-    * ^property[+].code = #dleType
-    * ^property[=].valueCode = #text
-    * ^property[+].code = #requirement
-    * ^property[=].valueCode = #iso20417
+    * ^property[=].valueCode = #abstract
+    * #nominalVoltage "nominal voltage" "nominal voltages of the power supply"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #abstract
+      * #voltage100V "100 V" "nominal voltage of 100 volts"
+      * #voltage100V insert NominalVoltageValue(100)
+      * #voltage120V "120 V" "nominal voltage of 120 volts"
+      * #voltage120V insert NominalVoltageValue(120)
+      * #voltage200V "200 V" "nominal voltage of 200 volts"
+      * #voltage200V insert NominalVoltageValue(200)
+      * #voltage240V "240 V" "nominal voltage of 240 volts"
+      * #voltage240V insert NominalVoltageValue(240)
 	
 	
 // ======================= CODESYSTEMS + CODES ==========================================
@@ -2401,31 +2428,6 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
-  * #voltage "voltage" "nominal voltage of the power supply"
-    * ^property[+].code = #dleType
-    * ^property[=].valueCode = #codesystem
-    * ^property[+].code = #requirement
-    * ^property[=].valueCode = #kpiTable
-    * #100V "100 V" "nominal voltage of 100 volts"
-      * ^property[+].code = #dleType
-      * ^property[=].valueCode = #code
-      * ^property[+].code = #requirement
-      * ^property[=].valueCode = #kpiTable
-    * #120V "120 V" "nominal voltage of 120 volts"
-      * ^property[+].code = #dleType
-      * ^property[=].valueCode = #code
-      * ^property[+].code = #requirement
-      * ^property[=].valueCode = #kpiTable
-    * #200V "200 V" "nominal voltage of 200 volts"
-      * ^property[+].code = #dleType
-      * ^property[=].valueCode = #code
-      * ^property[+].code = #requirement
-      * ^property[=].valueCode = #kpiTable
-    * #240V "240 V" "nominal voltage of 240 volts"
-      * ^property[+].code = #dleType
-      * ^property[=].valueCode = #code
-      * ^property[+].code = #requirement
-      * ^property[=].valueCode = #kpiTable
   * #mrSafetyStatus "MR safety status" "safety of the device in a magnetic resonance environment (ASTM F2503)"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
@@ -2859,3 +2861,18 @@ Description: "standards used with **Digital Label Element**s"
 
 * include codes from system DigitalLabelElement where concept is-a #standard
 	
+
+
+
+// ======================= RULESETS ==========================================
+// common properties of the nominal voltage values (value concepts)
+
+RuleSet: NominalVoltageValue(value)
+* ^property[+].code = #dleType
+* ^property[=].valueCode = #value
+* ^property[+].code = #numericValue
+* ^property[=].valueDecimal = {value}
+* ^property[+].code = #hasUnit
+* ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
+* ^property[+].code = #requirement
+* ^property[=].valueCode = #kpiTable
