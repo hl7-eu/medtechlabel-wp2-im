@@ -1,7 +1,7 @@
 CodeSystem: Symbols15223CS
 Id: Symbols15223
-Title: "ISO 15223: Medical devices — Symbols to be used with information to be supplied by the manufacturer"
-Description: "**ISO 15223** - Medical devices — Symbols to be used with information to be supplied by the manufacturer"
+Title: "ISO 15223: Medical devices - Symbols to be used with information to be supplied by the manufacturer"
+Description: "**ISO 15223** - Medical devices - Symbols to be used with information to be supplied by the manufacturer"
 
 * ^version = "0.1.0"
 * ^status = #active

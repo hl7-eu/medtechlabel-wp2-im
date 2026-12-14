@@ -130,6 +130,12 @@ defines the ontology for properties.
 * #registered "registered"
   * ^property[+].code = #hasDataType
   * ^property[=].valueCode = #DTboolean
+* #cemented "cemented" "the implant is intended to be fixed with bone cement (true) or without bone cement (false)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTboolean
+* #prescriptionOnly "prescription only device" "the device may only be supplied or used on prescription (true) or without prescription (false)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTboolean
 * #inputVoltage "input voltage" "input voltage"
   * insert InputVoltageProperties
 * #inputVoltageMin "min input voltage" "min input voltage"

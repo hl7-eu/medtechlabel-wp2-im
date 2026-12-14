@@ -12,14 +12,15 @@ Independent of its format, a label is composed of the same kinds of information:
 
 The following information model shows the label, its types and the information it contains. It is an extract of the complete [Information Model](informationmodel.html) that only contains the details relevant for labels.
 
+<div width="500px">
 {% include label.svg %}
-<br clear="all"/>
+</div>
 
 ### Label Explanation
 
 The following table explains the elements of an example implant label. The item numbers refer to the callouts in the figure; the last column links to the corresponding concepts of the [Digital Label Element](CodeSystem-DigitalLabelElement.html) library.
 
-<img src="label_explanation.png" width="800px">
+<img src="label_explanation.png" width="600px">
 <br clear="all"/>
 
 | Item | Description | Conformity Source (Regulation and SDO Standard with clause reference) | Digital Label Element |
@@ -32,9 +33,9 @@ The following table explains the elements of an example implant label. The item 
 | 6 | Unique Device Identifier | EU MDR 2017/745 Annex 1 Chapter III, 23.2 (h), EU MDR Article 27 (4), ISO 20417 (6.1.4 f), EN ISO 15223-1 (5.7.10) | [`udi`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-udi), [`symbolIso15223-5.7.10`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-symbolIso15223-5.467.4610) |
 | 7 | Medical Device (Graphical Symbol) | EU MDR 2017/745 Annex 1 Chapter III, 23.1 (h), EU MDR 2017/745 Annex 1 Chapter III, 23.2 (q), ISO 20417 (6.5.1 j), EN ISO 15223-1 (5.7.7) | [`symbolIso15223-5.7.7`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-symbolIso15223-5.467.467) |
 | 8 | European Conformity | EU MDR 2017/745 Article 20 (3), ISO 20417 (7.5.1) (3) | [`markCE`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-markCE) |
-| 9 | Prescription only device | Implementing Regulation (EU) 2021/2226 Article (3) (b) | – |
+| 9 | Prescription only device | Implementing Regulation (EU) 2021/2226 Article (3) (b) | [`prescriptionOnly`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-prescriptionOnly) |
 | 10 | Manufacturer & Address | EU MDR 2017/745 Annex 1 Chapter III, 23.2 (c), ISO 20417 (5.5), EN ISO 15223-1 (5.1.1) | [`manufacturerAddress`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-manufacturerAddress), [`symbolIso15223-5.1.1`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-symbolIso15223-5.461.461) |
-| 11 | Cemented or Uncemented | ISO 21534 (11.8) | – |
+| 11 | Cemented or Uncemented | ISO 21534 (11.8) | [`cemented`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-cemented) |
 | 12 | Implant Material | EU MDR 2017/745 Annex 1, Chapter III, 23.2 (b), EN ISO 14630 (11.3) (c), ASTM F 1378, ASTM F 2943, IEC 60878-2793 | [`materialComposition`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-materialComposition) |
 | 13 | Lot / Batch number | EU MDR 2017/745 Annex 1 Chapter III, 23.2 (g), EN ISO 11607-1 (7.1), EN ISO 14630 (11.3) (c), ISO 20417, ASTM F 2943, EN ISO 15223-1 (5.1.5) | [`lotNumber`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-lotNumber), [`batchNumber`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-batchNumber), [`symbolIso15223-5.1.5`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-symbolIso15223-5.461.465) |
 | 14 | Packaged Quantity | EU MDR 2017/745 Annex 1 Chapter III, 23.2 (b), ISO 20417 (6.5.2) (o), ASTM F 2943 | [`packagingSize`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-packagingSize) |
@@ -50,4 +51,4 @@ The following table explains the elements of an example implant label. The item 
 | 24 | MR Conditional (Graphical Symbol) | EU MDR 2017/745 Annex 1, Chapter III, 23.2 (m), EN ISO 14630 (11.4) (s), 11.6 (f), ASTM F 2503 | [`mrConditional`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-mrConditional) |
 | 25 | EU Representative Address | EU MDR 2017/745 Annex 1 Chapter III, 23.2 (d), ISO 20417 (6.5.1) (b 2), EN ISO 15223-1 (5.1.2) | [`authorizedRepresentative`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-authorizedRepresentative) |
 
-Items marked with "–" are not yet represented in the Digital Label Element library.
+

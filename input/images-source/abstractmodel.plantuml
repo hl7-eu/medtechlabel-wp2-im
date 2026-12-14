@@ -19,11 +19,11 @@ obj *-- "0..*" prop
 
 class "Data Type" as dt #dfd
 class "Format" as format #fd9
-class "Text" as text #ffd
+class "Value" as value #ffd
 
 de -- dt : has >
 de -- format : uses >
-de -- text : has >
+de -- value : has >
 
 class "Code" as code #dfd
 

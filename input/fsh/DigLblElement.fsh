@@ -90,6 +90,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #C
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
       * #medicalDevice "medical device" "instrument, apparatus, implement, machine, appliance, implant, reagent for in vitro use, software, material or other similar or related article, intended by the manufacturer to be used, alone or in combination, for patients (3.29), for one or more of the specific medical purpose(s)"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #model
@@ -112,6 +114,13 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #model
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #en50419
+        * #cover "cover" "removable or openable part of the product, behind which the marking may be placed"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #en50419
         * #detachableComponent "detachable component" "detachable component of the medical device"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #model
@@ -161,6 +170,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
     * #electronicLabel "electronic Label" "label in electronic format"
       * ^property[+].code = #synonym
       * ^property[=].valueCode = #digitalLabel
@@ -180,6 +191,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
     * #secondaryLabel "2nd Label" "any other label provided for medicinal product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
@@ -188,6 +201,11 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * #warranty "warranty"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
     * #shippingDocument "shipping document" "document that is shipped with the product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -233,6 +251,8 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #model
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #eumdr18
         * #digitalImplantCard "digital implant card" "information about an implanted medical device"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #model
@@ -247,7 +267,17 @@ This list is also referred to as *digital label element library*.
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
+      * #digitalPatientInformationLeaflet "digital patient information leaflet" "patient information leaflet provided in digital form"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #eumdr18
+    * #sscp "summary of safety and clinical performance (SSCP)" "publicly available summary of the safety and clinical performance of an implantable or class III device (EU MDR Article 32)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
     * #specification "specification" "specification"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
@@ -318,6 +348,9 @@ This list is also referred to as *digital label element library*.
           * ^property[=].valueCode = #standard
           * ^property[+].code = #comment
           * ^property[=].valueString = "PRI-01"
+        * #iso21534 "ISO 21534" "ISO 21534: Non-active surgical implants - Joint replacement implants - Particular requirements"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #standard
         * #iso23903 "ISO 23903" "ISO 23903:2021: Semantic integration"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #standard
@@ -342,6 +375,9 @@ This list is also referred to as *digital label element library*.
           * ^property[=].valueCode = #standard
           * ^property[+].code = #comment
           * ^property[=].valueString = "PRI-03"
+        * #en50419 "EN 50419" "EN 50419: Marking of electrical and electronic equipment (EEE) with respect to separate collection of waste EEE (WEEE)"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #standard
       * #implementationGuide "IG" "implementation guide"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
@@ -351,7 +387,10 @@ This list is also referred to as *digital label element library*.
       * #kpiTable "KPI table"	"KPI table developed in WP1"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
-      * #implantCardRequirement "implant card requirements" "requirements for the implant card and the patient information leaflet according to EU MDR 2017/745 Article 18"
+      * #eumdr18 "implant card requirements" "requirements for the implant card and the patient information leaflet according to EU MDR 2017/745 Article 18"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+      * #eumdr32 "sscp requirements" "requirements for the Summary of safety and clinical performance according to EU MDR 2017/745 Article 32"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
   * #purpose "purpose" "purpose of use"
@@ -408,37 +447,84 @@ This list is also referred to as *digital label element library*.
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
     * #performanceCharacteristics "performance characteristics" "performance characteristics of the device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
     * #indication "indication" "indications for the use of the device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
     * #materialComposition "material composition" "qualitative and quantitative information on the materials and substances to which patients can be exposed"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
     * #cmrSubstanceInfo "CMR / endocrine disrupting substance information" "information on carcinogenic, mutagenic or toxic to reproduction (CMR) category 1A/1B or endocrine disrupting substances"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
     * #mrSafetyInfo "magnetic resonance safety information" "information on the safety of the device in a magnetic resonance environment"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
+    * #followUp "follow-up" "information on any necessary follow-up of the patient after the implantation"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr18
     * #implantModelList "implant model list" "list of the implant models covered by the information"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
+    * #targetPopulation "target population" "patient population for which the device is intended"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "please verify!"
+    * #previousGeneration "previous generations or variants" "reference to previous generations or variants of the device, including a description of the differences"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "please verify!"
+    * #therapeuticAlternative "diagnostic or therapeutic alternatives" "possible diagnostic or therapeutic alternatives to the use of the device"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "please verify!"
+    * #clinicalEvaluationSummary "summary of clinical evaluation" "summary of the clinical evaluation of the device"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "please verify!"
+    * #postMarketClinicalFollowUp "post-market clinical follow-up (PMCF)" "relevant information on the post-market clinical follow-up"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "please verify!"
+    * #undesirableEffect "undesirable effects" "undesirable side-effects related to the use of the device"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "please verify!"
   * #instruction "instruction" "any kind of instruction for someone"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -454,6 +540,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
     * #requirement "requirement" "any kind of requirement in combination with this device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -644,6 +732,30 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #basicUdiDi "Basic UDI-DI" "primary identifier of a device model (device group) in the EUDAMED database"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "please verify!"
+    * #singleRegistrationNumber "single registration number (SRN)" "number issued to an economic operator, e.g. the manufacturer, upon registration in EUDAMED"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #eumdr32
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "please verify!"
+    * #producerIdentification "producer identification" "information placed on the electrical and electronic equipment that uniquely identifies its producer"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
+    * #companyRegistrationNumber "company registration number" "number assigned to a company used to identify it officially"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
     * #symbolToIdentify "symbol to identify on a label" "what is the symbol used on a label to identify this product?"
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
@@ -685,11 +797,15 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
     * #tradeMark "trade mark" "trade mark for the product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #legal
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
   * #address "address" "address and parts thereof"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -800,6 +916,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
     * #dateSafeForUse "date until safe for use" "date until this device is safe for use"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -814,23 +932,31 @@ This list is also referred to as *digital label element library*.
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
   * #size "size" "size information for this device"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
     * #physicalSize "physical size" "physical size of the medical device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
       * #height "height" "height"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #en50419
       * #width "width" "width"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #en50419
       * #depth "depth" "depth"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
@@ -844,6 +970,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
     * #markCE "CE mark" "mark with CE symbol"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -947,6 +1075,25 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueString = "handled via datatype"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
+      * #unitLength "units of length" "units for measuring a length"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * #unitMM "mm" "millimeter"
+        * #unitMM insert UnitConcept(mm, millimeter, iso20417)
+        * #unitCM "cm" "centimeter"
+        * #unitCM insert UnitConcept(cm, centimeter, iso20417)
+      * #unitVolume "units of volume" "units for measuring a volume"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * #unitML "mL" "milliliter"
+        * #unitML insert UnitConcept(mL, milliliter, iso20417)
+        * #unitL "L" "liter"
+        * #unitL insert UnitConcept(L, liter, iso20417)
+      * #unitVoltage "units of voltage" "units for measuring an electric voltage"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * #unitV "V" "volt"
+        * #unitV insert UnitConcept(V, volt, kpiTable)
   
 // ======================= DATA TYPES ==========================================
 
@@ -975,7 +1122,7 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #datatype
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
-  * #DTdateTime "time" "a point in time"
+  * #DTdateTime "date time" "a point in time"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #datatype
     * ^property[+].code = #requirement
@@ -1030,6 +1177,11 @@ This list is also referred to as *digital label element library*.
   * ^property[+].code = #dleType
   * ^property[=].valueCode = #abstract
   * #dateTimeFormat "date/time formats"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #format
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso20417
+  * #dateFormat "date formats" "formats for a date of any precision"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #format
     * ^property[+].code = #requirement
@@ -1169,6 +1321,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #procedure
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #legal
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
   * #transporting "transport" "transporting the product"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #procedure
@@ -1294,6 +1448,13 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #property
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
+    * #visible "visible"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #property
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
   * #packagingLayer "packaging layer"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #property
@@ -1356,6 +1517,22 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #property
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
+  * #cemented "cemented" "the implant is intended to be fixed with bone cement (true) or without bone cement (false)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso21534
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "ISO 21534 (11.8)"
+  * #prescriptionOnly "prescription only device" "the device may only be supplied or used on prescription (true) or without prescription (false)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #legal
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "Implementing Regulation (EU) 2021/2226 Article 3 (b)"
   * #inputVoltage "input voltage" "input voltage"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #property
@@ -1700,6 +1877,8 @@ This list is also referred to as *digital label element library*.
   * #sizeLimit "size limit"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
     * #smallSize "small size" "the item is (too) small in its size"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
@@ -1994,11 +2173,15 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #codesystem
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
     * #symbolOnPackage "symbols on package"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
       * ^property[+].code = #comment
       * ^property[=].valueString = "what is meant by this?"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
     * #symbolIso7000 "iso 7000 symbols"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #codesystem
@@ -2308,6 +2491,30 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+    * #symbolEn50419 "en 50419" "symbols from EN 50419"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #codesystem
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
+      * #symbolEn50419-bin "crossed-out wheeled bin" "symbol from EN 50419: crossed-out wheeled bin (Figure 1)"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #en50419
+      * #symbolEn50419-bar "additional bar" "symbol from EN 50419: solid bar placed under the crossed-out wheeled bin; it is the additional marking referred to in 4.1.2(b) and contains no text or other information"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #en50419
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "height h = the greater of 0.3a or 1 mm; width = 1.2a"
+      * #symbolEn50419-integrated "integrated marking" "symbol from EN 50419: crossed-out wheeled bin with the bar under it, meeting the requirements of 4.1.2(b) and 4.1.3 in one marking"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #en50419
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "minimum height 7 mm (a = 3.33 mm)"
   * #instructionCommand "instruction (command)" "instructions to be used as a command"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
@@ -2432,32 +2639,46 @@ This list is also referred to as *digital label element library*.
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
     * ^property[+].code = #requirement
-    * ^property[=].valueCode = #implantCardRequirement
+    * ^property[=].valueCode = #eumdr18
     * #mrSafe "MR safe" "device poses no known hazards in all MR environments"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
     * #mrConditional "MR conditional" "device is safe in a specified MR environment under specified conditions"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
     * #mrUnsafe "MR unsafe" "device poses unacceptable risks in all MR environments"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
-      * ^property[=].valueCode = #implantCardRequirement
+      * ^property[=].valueCode = #eumdr18
   * #durabilityOfMarking "durability of markings"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
     * #waterResistant "water resistant"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
+    * #indelible "indelible"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
+    * #solventResistant "resistant to solvents"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
     * #uvResistant "UV resistant"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
@@ -2606,6 +2827,11 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #actor
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+  * #producer "producer" "any person or company that places electrical and electronic equipment (EEE) on the market of a Member State under its own name or trademark, whether by manufacturing it, reselling it, importing it, or selling it at a distance from another country"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #actor
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #en50419
   * #packagingProducer "packaging producer"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #legal
@@ -2688,13 +2914,13 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #legal
   * #implantCardPatientIdentification "patient identification on implant card" "name or ID of the patient, entered on the implant card by the health institution"
     * ^property[+].code = #requirement
-    * ^property[=].valueCode = #implantCardRequirement
+    * ^property[=].valueCode = #eumdr18
   * #healthInstitution "health institution" "health institution that carried out the implantation (name and address)"
     * ^property[+].code = #requirement
-    * ^property[=].valueCode = #implantCardRequirement
+    * ^property[=].valueCode = #eumdr18
   * #deviceModelName "device model (simplified term)" "device model name according to MDCG 2021-11"
     * ^property[+].code = #requirement
-    * ^property[=].valueCode = #implantCardRequirement
+    * ^property[=].valueCode = #eumdr18
 
 
 // ======================= SUPPLEMENTAL CONCEPTS ==========================================
@@ -2865,6 +3091,16 @@ Description: "standards used with **Digital Label Element**s"
 
 
 // ======================= RULESETS ==========================================
+// common properties of the unit concepts (UCUM)
+
+RuleSet: UnitConcept(ucum, display, requirement)
+* ^property[+].code = #dleType
+* ^property[=].valueCode = #code
+* ^property[+].code = #hasUnit
+* ^property[=].valueCoding = http://unitsofmeasure.org#{ucum} "{display}"
+* ^property[+].code = #requirement
+* ^property[=].valueCode = #{requirement}
+
 // common properties of the nominal voltage values (value concepts)
 
 RuleSet: NominalVoltageValue(value)

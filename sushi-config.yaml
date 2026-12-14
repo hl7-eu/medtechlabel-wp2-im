@@ -9,8 +9,8 @@ name: MedTechLabel
 title: MedTechLabel WP2 T2.2 Information Model
 description: WP2 T2.2 Information Model for Device Labeling (D2.2, M13)
 status: draft # draft | active | retired | unknown
-version: 0.5.7
-date: 2026-12-10
+version: 0.5.8
+date: 2026-12-14
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2026+
 releaseLabel: ci-build
@@ -78,6 +78,10 @@ pages:
     title: Label
   implantcard.md:
     title: Implant Card
+  implantleaflet.md:
+    title: Implantation Leaflet
+  sscp.md:
+    title: Summary of Safety and Clinical Performance
   glossary.md:
     title: Glossary of Terms
   terms.md:
@@ -134,6 +138,8 @@ menu:
     Use Cases: usecases.html
     Label: label.html
     Implant Card: implantcard.html
+    Implantation Leaflet: implantleaflet.html
+    Summary of Safety and Clinical Performance: sscp.html
   Glossary: glossary.html
   Artifacts: artifacts.html
   Other:
@@ -225,6 +231,7 @@ groups:
     resources:
     - CodeSystem/DigitalLabelElementOntology
     - CodeSystem/DigitalLabelElementPropertyOntology
+    - CodeSystem/DigitalLabelElementDataTypeOntology
     - CodeSystem/DigitalLabelElementTranslation
   GroupD:
     name: (ISO) Standards

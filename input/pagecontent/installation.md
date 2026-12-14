@@ -1,4 +1,4 @@
-This "website" is created by running a script (_buidl.bat) that converts 
+This "website" is created by running a script (_build.bat) that converts 
 the different input files into this website.
 Therefor, a tool called **IG-publisher** is used.
 In the following it is described what is necessary as a precondition
@@ -72,16 +72,20 @@ _build.sh
 ```
 
 To generate the site, option **2** must be selected.
-Afterwards, the website is available in the **output** directory.
+Afterwards, the website is available in the `output` directory.
+
+> Please note that the scripts are no longer part of the project.
+> When initializing a new project via SUsHI it will be provided
+> so that it can be copied into the directory.
 
 ### Results of generation
 
-The result is placed in a subdirectory **output**. 
+The result is placed in a subdirectory `output`. 
 All previous content will be replaced.
 
-A file called ''full_IG.zip'' contains the complete website. 
+A file called [`full-ig.zip`](../full-ig.zip) contains the complete website. 
 It can be extracted into a new (empty) directory. 
-The file ''index.html'' should be opened to read the content.
+The file `index.html` should be opened to read the content.
 
 ### Helpful Links
 

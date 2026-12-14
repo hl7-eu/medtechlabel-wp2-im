@@ -1,0 +1,108 @@
+@startuml
+
+' for edits place into comment
+' to be included for rendering
+skinparam svgDimensionStyle false
+
+title Information Model: Summary of Safety and Clinical Performance (EU MDR Article 32)
+
+' ---------------- summary ----------------
+
+class "Summary of Safety and \nClinical Performance (SSCP)" as sscp #dfd {
+    identifier: string
+    version: string
+    revisionDate: Date
+    language: code [1..*]
+}
+
+' ---------------- content of the summary ----------------
+
+class "Use Information (b)" as use #dfd {
+    intendedPurpose: text
+    indications: text [0..*]
+    contraindications: text [0..*]
+    targetPopulation: text [1..*]
+}
+
+class "Device Description (c)" as desc #dfd {
+    description: text
+    previousGenerations: text [0..*]
+    differences: text [0..1]
+    accessories: text [0..*]
+    combinedProducts: text [0..*]
+}
+
+class "Alternatives (d)" as alt #dfd {
+    diagnosticOrTherapeutic: text
+}
+
+class "Standard / Common \nSpecification (e)" as std #dfd {
+    code: code
+    version: string
+}
+
+class "Clinical Evaluation (f)" as clin #dfd {
+    clinicalEvaluation: text
+    clinicalBenefit: text
+    performance: text
+    {field} pmcf: text (post-market clinical follow-up)
+}
+
+class "User Profile \nand Training (g)" as user #dfd {
+    userType: code [1..*]
+    training: text
+}
+
+class "Risk Information (h)" as risk #dfd {
+    residualRisks: text [0..*]
+    undesirableEffects: text [0..*]
+    warnings: text [0..*]
+    precautions: text [0..*]
+}
+
+' ---------------- context ----------------
+
+class "Medical Device (a)\n(class III or implantable)" as dev #dfd {
+    name: string
+    basicUdiDI: string
+    deviceClass: code
+}
+
+class "Manufacturer (a)" as manu #dfd {
+    name: Name
+    address: Address
+    {field} srn: string (if issued)
+}
+
+class "Label / \nInstructions for Use" as ifu #dfd
+
+class "Notified Body" as nb #ddf {
+    name: Name
+    identifier: string
+}
+
+class "EUDAMED" as eud #ddf
+
+' ---------------- relationships ----------------
+
+manu "1" -- "0..*" sscp : draws up and updates >
+manu "1" -- "0..*" dev : produces >
+sscp "0..1" -right- "1..*" dev : summarises >
+ifu -- "0..1" sscp : states where available >
+nb "1" -- "0..*" sscp : validates and uploads >
+eud "1" -- "0..*" sscp : publishes >
+
+sscp *-- "1" use
+sscp *-- "1" desc
+sscp *-- "1" alt
+sscp "0..*" -- "0..*" std : refers to >
+sscp *-- "1" clin
+sscp *-- "1" user
+sscp *-- "1" risk
+
+legend
+<font color=green>green: provided by the manufacturer (Art. 32 (1) and (2) (a-h))</font>
+<font color=blue>blue: validation and publication (Art. 32 (1))</font>
+end legend
+
+@enduml

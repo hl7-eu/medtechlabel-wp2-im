@@ -39,6 +39,29 @@ It should help to read and understand the models, especially the class diagrams:
 * Classes can be grouped together to help with reading.
 * the "related to relationship" class is a set of information the belongs to the relationship between the two associated classes
 
+### Relationships between concepts: *part of* and *has component*
+
+The relationships between the concepts are expressed as properties in the ontology supplements (e.g. [Digital Label Element Ontology](CodeSystem-DigitalLabelElementOntology.html)). All relationships that can be used for this purpose are listed in the value set [Framework Property: Ontology Relationships](ValueSet-FrameworkPropertyOntology.html).
+
+Many relationships can be read in two directions. *part of* and *has component* describe the same link between a whole and one of its parts, just seen from opposite ends:
+
+| direction | statement | recorded at |
+| --- | --- | --- |
+| part → whole | *lot number* **part of** *implant card* | the part (*lot number*) |
+| whole → part | *implant card* **has component** *lot number* | the whole (*implant card*) |
+{:.grid}
+
+To avoid maintaining the same link twice (and the inconsistencies that result from it), the framework records such a link in **one direction only**:
+
+* the ontology uses **part of** (`partOf`, defined by FHIR), stated at the part and pointing to the whole,
+* **has component** (`hasComponent`) is the reverse of *part of*; it is set *inactive* and no longer used in the code systems,
+* the components of a whole are derived by collecting all concepts that are *part of* it,
+* a concept may be *part of* several wholes (e.g. *warning* is part of the *implant card* and of the *patient information leaflet*).
+
+The property *reverse relationship* in the [Framework Property](CodeSystem-FrameworkProperty.html) code system documents the reverse of each relationship (e.g. *part of* ↔ *has component*, *identifies* ↔ *identified by*, *broader than* ↔ *narrower than*). Symmetric relationships (e.g. *equivalent to*, *related to*) are their own reverse.
+
+When describing requirements (see below), a relationship may still be phrased from the whole (e.g. *label has component packaging information*); in the ontology it is recorded as its reverse (*packaging information part of label*).
+
 ### Inheritance of properties in the code systems
 
 The concepts of the [Digital Label Element](CodeSystem-DigitalLabelElement.html) library and its supplements are organised in an *is-a* hierarchy: a sub-concept is a specialisation of its parent concept (e.g. *min input voltage* is an *input voltage*).

@@ -1,0 +1,109 @@
+@startuml
+
+' for edits place into comment
+' to be included for rendering
+skinparam svgDimensionStyle false
+
+title Information Model: Implantation Leaflet (EU MDR Article 18 (1) (b-d))
+
+' ---------------- leaflet ----------------
+
+abstract class "Implantation Leaflet \n(Patient Information Leaflet)" as pil #dfd {
+    language: code [1..*]
+    revisionDate: Date
+}
+
+class "printed \nImplantation Leaflet" as ppil #dfd
+
+class "digital \nImplantation Leaflet" as dpil #dfd {
+    url: URL
+}
+
+pil <|-up- ppil
+pil <|-up- dpil
+
+' ---------------- content of the leaflet ----------------
+
+class "Use Information" as use #dfd {
+    intendedUse: text
+    indications: text [0..*]
+    contraindications: text [0..*]
+}
+
+class "Benefit and Performance" as perf #dfd {
+    clinicalBenefit: text
+    performanceCharacteristics: text
+}
+
+class "Lifetime and Follow-up" as life #dfd {
+    expectedLifetime: Duration
+    followUp: text
+}
+
+class "Safety Information" as safety #dfd {
+    warnings: text [0..*]
+    precautions: text [0..*]
+}
+
+class "MR Safety Information" as mr #dfd {
+    mrSafetyStatus: code
+    mrConditions: text
+}
+
+class "Material Composition" as mat #dfd {
+    material: code
+    {field} amount: Quantity (qualitative/quantitative)
+}
+
+class "CMR / ED \nSubstance Information" as cmr #dfd {
+    substance: code
+    {field} category: code (CMR 1A/1B, ED)
+}
+
+' ---------------- context ----------------
+
+class "Implant Model" as dev #dfd {
+    {field} deviceModel: string (MDCG 2021-11)
+    catalogNumber: code
+    udiDI: GTIN
+}
+
+class "Manufacturer" as manu #dfd {
+    name: Name
+    address: Address
+    website: URL
+}
+
+class "Implant Card" as ic #dfd
+
+class "Healthcare \nInstitution" as hci #fdd {
+    name: Name
+    address: Address
+}
+
+class "Patient" as pat #fdd
+
+' ---------------- relationships ----------------
+
+manu "1" -- "0..*" pil : provides and updates >
+manu "1" -- "0..*" dev : produces >
+pil "0..1" -right- "1..*" dev : covers (implant model list) >
+ic "0..*" -- "1" dev : describes >
+hci -- "0..*" pil : makes available >
+pil "0..*" -- "0..*" pat : informs >
+ic "0..*" -- "0..1" pat : issued to >
+
+pil *-- "1" use
+pil *-- "1" perf
+pil *-- "0..1" life
+pil *-- "1" safety
+pil *-- "1" mat
+safety *-- "0..1" mr
+mat *-- "0..*" cmr
+
+legend
+<font color=green>green: provided by the manufacturer (Art. 18 (1))</font>
+<font color=red>red: health institution and patient (Art. 18 (2))</font>
+end legend
+
+@enduml

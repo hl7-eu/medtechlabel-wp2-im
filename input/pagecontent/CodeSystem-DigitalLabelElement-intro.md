@@ -20,7 +20,7 @@ Some columns may need a more detailed explanation:
   * procedure: refers to a concept the represent a procedure when dealing with medical devices
   * datatype of an element
   * format: how an element should be visualized
-  * text: fix texts to be used
+  * value: fix texts or specific values to be used
   * actor in a process
   * codesystem/code: (set of) values for certain elements
 * legal or standard: is this element from a standard or a jurisdictional requirement? (An empty cell is defaulted to ISO 20417.)

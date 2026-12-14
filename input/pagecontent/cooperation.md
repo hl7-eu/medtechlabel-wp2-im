@@ -70,7 +70,7 @@ The following aspects and details are necessary to create an information model:
 * source [artefact](CodeSystem-DigitalLabelElement.html)
 * requirement level: SHALL, SHOULD, MAY, SHOULD NOT, SHALL NOT
 * cardinality: 0..1, 1..1, 0..*, 1..*
-* [relationship](CodeSystem-Relationship.html)
+* [relationship](CodeSystem-FrameworkProperty.html#FrameworkProperty-ontology)
 * target [artefact](CodeSystem-DigitalLabelElement.html)
 
 ### Requirements Mapping

@@ -2,6 +2,13 @@
 Thumbs.db
 /fsh-generated
 /input-cache
+/input-data
 /output
 /temp
 /template
+
+# build scripts live outside the IG (see D:\IG-Publisher\_build.bat)
+*.bat
+*.sh
+*.cmd
+*.ps1

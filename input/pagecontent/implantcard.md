@@ -1,10 +1,10 @@
 
 The **Implant Card** has to follow the EUMDR requirements as listed below:
 
-<img src="implant_card.png" width="500px">
+<img src="implant_card.png" width="100%">
 <br clear="all"/>
 
-The elements below are linked to the corresponding concepts of the [Digital Label Element](CodeSystem-DigitalLabelElement.html) library. Concepts that originate from these requirements reference [`implantCardRequirement`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-implantCardRequirement) as their requirement. An example implant label is explained on the [Label](label.html) page.
+The elements below are linked to the corresponding concepts of the [Digital Label Element](CodeSystem-DigitalLabelElement.html) library. Concepts that originate from these requirements reference [`eumdr18`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-eumdr18) as their requirement. An example implant label is explained on the [Label](label.html) page.
 
 ### Article 18, 1, (a) Patient Implant Card
 
@@ -33,24 +33,13 @@ When the device is implanted, the health institution completes the implant card:
 
 ### Article 18, 1, (b-d) Patient Information Leaflet
 
-The patient information leaflet ([`patientInformationLeaflet`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-patientInformationLeaflet)) includes:
-
-* Intended use ([`intendedUse`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-intendedUse))
-* Qualitative & quantitative material composition (*Annex 1, Chapter III, 23.4*) ([`materialComposition`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-materialComposition))
-* Indications / contraindications ([`indication`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-indication), [`contraIndication`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-contraIndication))
-* Clinical benefit ([`clinicalBenefit`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-clinicalBenefit))
-* Performance characteristics ([`performanceCharacteristics`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-performanceCharacteristics))
-* Risk / safety information (e.g., warnings and precautions) ([`safetyInfo`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-safetyInfo), [`warning`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-warning), [`precaution`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-precaution))
-* CMR ED 1A/1B hazardous substance information (applicable if patient contacting 30 days or greater) ([`cmrSubstanceInfo`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-cmrSubstanceInfo))
-* Magnetic Resonance safety information ([`mrSafetyInfo`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-mrSafetyInfo), [`mrSafetyStatus`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-mrSafetyStatus))
-* Implant model list ([`implantModelList`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-implantModelList))
-
-Note: additional EU MDR legal reference for supporting Patient Information Leaflet - EU MDR Annex 1, Chapter III, 23.4 (aa)
-
+The implant card is accompanied by a patient information leaflet ([`patientInformationLeaflet`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-patientInformationLeaflet)). Its content and information model are described on the [Implantation Leaflet](implantleaflet.html) page.
 
 ### Information Model
 
 The following information model shows the information objects of the implant card and their relationships. Green objects are provided by the manufacturer (EU MDR Article 18 (1)); red objects are added by the health institution when the device is implanted (EU MDR Article 18 (2)).
 
+<div>
 {% include implantcard.svg %}
+</div>
 <br clear="all"/>

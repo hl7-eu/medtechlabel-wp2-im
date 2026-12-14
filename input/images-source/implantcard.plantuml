@@ -27,12 +27,12 @@ class "Implant \n(Medical Device)" as dev #dfd {
     description: text
     {field} deviceModel: string (MDCG 2021-11)
     catalogNumber: code
-    size
-    material
-    cementedOrUncemented: code
+    size: Size
+    material: code
+    cemented: boolean
 }
 
-class "UDI" as udi #dfd {
+class "Device Identification" as udi #dfd {
     udiDI: GTIN
     udiPI: lotNumber
     udiPI: serialNumber

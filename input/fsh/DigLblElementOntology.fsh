@@ -21,13 +21,6 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * ^property[=].description = "Who is the parent element of this concept? Multiple parents are possible. This relationship establishes a is-a hierarchy."
 * ^property[=].type = #code
 
-* ^property[+].code = #hasComponent
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasComponent"
-* ^property[=].description = "what is the associated component to this element? This helps to create the information model."
-* ^property[=].type = #code
-* ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
-* ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
-
 * ^property[+].code = #mentions
 * ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#mentions"
 * ^property[=].description = "Where is this information item mentioned?"
@@ -184,6 +177,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #sparePart "spare part" "spare part replacing whole or part of the original medical device"
 * #battery "battery" "battery providing electrical power to a medical device"
 * #component "component" "component of the medical device"
+* #cover "cover" "removable or openable part of the product, behind which the marking may be placed"
 * #detachableComponent "detachable component" "detachable component of the medical device"
 * #accessory "accessory" "additional accompanying item to be used with the device"
   * ^property[+].code = #parent
@@ -318,6 +312,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
 * #secondaryLabel "2nd Label" "any other label provided for medicinal product"
 * #document "document" "any kind of a document"
+* #warranty "warranty"
 * #shippingDocument "shipping document" "document that is shipped with the product"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #manufacturerInformation
@@ -551,6 +546,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #iso80000 "ISO 80000" "ISO 80000: Quantity and Units"
 * #iec60878 "IEC/TR 60878" "IEC/TR 60878"
 * #iec82304 "IEC 82304" "IEC 82304"
+* #en50419 "EN 50419" "EN 50419: Marking of electrical and electronic equipment (EEE) with respect to separate collection of waste EEE (WEEE)"
 * #implementationGuide "IG" "implementation guide"
 * #productSpecification "product specification" "detailed specification describing the product"
 * #purpose "purpose" "purpose of use"
@@ -696,6 +692,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #generalRisk "general risk" "general risk"
 * #residualRisk "residual risk" "remaining risk after mitigation"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #instructionForUse
 * #hazard "hazard" "hazard"
   * ^property[+].code = #partOf
@@ -715,6 +713,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #riskManagement
 * #intendedUse "intended use" "description of the intended use (normally in combination with any risk)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
   * ^property[+].code = #partOf
@@ -881,6 +881,10 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #implantCard
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #barcode
+* #producerIdentification "producer identification" "information placed on the electrical and electronic equipment that uniquely identifies its producer"
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #producer
+* #companyRegistrationNumber "company registration number" "number assigned to a company used to identify it officially"
 * #symbolToIdentify "symbol to identify on a label" "what is the symbol used on a label to identify this product?"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #iso7000
@@ -963,6 +967,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #label
 * #description "description" "a long description"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #implantCard
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
@@ -970,6 +976,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #accompanyingInfo
 * #timePeriod "period of time" "period of time"
 * #expectedLifeTime "expected lifetime" "period specified by the manufacturer during which the product is expected to remain safe and effective for use"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
   * ^property[+].code = #equivalentTo
   * ^property[=].valueCode = #expectedServiceTime
 
@@ -1057,27 +1065,33 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #unitSI
 * #unitSI "SI units" "SI"
 * #unitUCUM "UCUM units" "Unified Codes for Units of Measurement (UCUM)"
+* #unitLength "units of length" "units for measuring a length"
+* #unitMM "mm" "millimeter"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTlength
+* #unitCM "cm" "centimeter"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTlength
+* #unitVolume "units of volume" "units for measuring a volume"
+* #unitML "mL" "milliliter"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTvolume
+* #unitL "L" "liter"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTvolume
+* #unitVoltage "units of voltage" "units for measuring an electric voltage"
+* #unitV "V" "volt"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTvoltage
 
   
-// ======================= DATA TYPES ==========================================
-
-* #dataType "data type" "data types helping to specify details of data elements"
-* #DTidentifier "identifier (DT)" "identifier (as datatype)"
-* #DTstring "string" "any character sequence"
-* #DTdate "date" "a date of any precision (YYYY,MM, DD)"
-* #DTtime "time" "time (clock)"
-* #DTdateTime "time" "a point in time"
-* #DTcode "code" "coded information (code + codesystem + codesystemversion)"
-* #DTquantity "quantity" "physical quantity (value + unit)"
-* #DTlength "length" "length (value + unit)"
-* #DTvolume "volume" "volume (value + unit)"
-* #DTportion "portion"
-
+// DATA TYPES: see DigLblElementDataTypeOntology.fsh
 
 // ======================= FORMATS ==========================================
 
 * #format "format" "format of certain data"
 * #dateTimeFormat "date/time formats"
+* #dateFormat "date formats" "formats for a date of any precision"
 * #dateYYYY "format as YYYY"
 * #dateYYYYMM "format as YYYY-MM"
 * #dateYYYYMMDD "format as YYYY-MM-DD"
@@ -1155,6 +1169,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #detachable "detachable" "detachable or removable"
 * #consumable "consumable"
 * #legible "legible"
+* #visible "visible"
 * #packagingLayer "packaging layer"
 * #accuracy "accuracy"
 * #frequencyOfResponse "frequency of response"
@@ -1191,6 +1206,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #error "error"
 * #warning "warning"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #implantCard
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
@@ -1202,12 +1219,16 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #residualRisk
 * #precaution "pre-caution"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #residualRisk
 * #contraIndication "contraindication"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
   * ^property[+].code = #partOf
@@ -1440,6 +1461,20 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #symbolIec60417-6050 "6050" "symbol 6050 from IEC 60417"
 * #symbolEn15986 "en 15986"
 * #symbolEn15986-xxx "xxx" "symbol ???? from EN 15986 (phthalates)"
+* #symbolEn50419 "en 50419" "symbols from EN 50419"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #label
+* #symbolEn50419-bin "crossed-out wheeled bin" "symbol from EN 50419: crossed-out wheeled bin (Figure 1)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #symbolEn50419-integrated
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #symbolEn50419-bar
+* #symbolEn50419-bar "additional bar" "symbol from EN 50419: solid bar placed under the crossed-out wheeled bin; it is the additional marking referred to in 4.1.2(b) and contains no text or other information"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #symbolEn50419-integrated
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #symbolEn50419-bin
+* #symbolEn50419-integrated "integrated marking" "symbol from EN 50419: crossed-out wheeled bin with the bar under it, meeting the requirements of 4.1.2(b) and 4.1.3 in one marking"
 * #instructionCommand "instruction (command)" "instructions to be used as a command"
 * #doNotUse "do not use"
 * #doNotReuse "do not re-use"
@@ -1485,6 +1520,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #powerGrid "attached to normal power grid"
 * #durabilityOfMarking "durability of markings"
 * #waterResistant "water resistant"
+* #indelible "indelible"
+* #solventResistant "resistant to solvents"
 * #uvResistant "UV resistant"
 * #durableThruLifetime "durable through normal/declared lifetime"
 * #durableThruShelfLife "durable through shelf-life"
@@ -1569,6 +1606,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #importer "importer" "organization who imports a product that was manufactured in one locale into another locale for the purposes of marketing"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #organization
+* #producer "producer" "any person or company that places electrical and electronic equipment (EEE) on the market of a Member State under its own name or trademark, whether by manufacturing it, reselling it, importing it, or selling it at a distance from another country"
 * #packagingProducer "packaging producer"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #organization
@@ -1706,11 +1744,17 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #patientInformationLeaflet
 * #clinicalBenefit "clinical benefit"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
 * #performanceCharacteristics "performance characteristics"
   * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+  * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
 * #indication "indication"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
 * #materialComposition "material composition"
@@ -1719,12 +1763,18 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #cmrSubstanceInfo "CMR / endocrine disrupting substance information"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
+* #followUp "follow-up"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patientInformationLeaflet
 * #implantModelList "implant model list"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
 * #patientInformationLeaflet "patient information leaflet"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #accompanyingInfo
+* #digitalPatientInformationLeaflet "digital patient information leaflet"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #accompanyingInfo    // inherited from #patientInformationLeaflet
 * #symbolIso15223-5.7.7 "5.7.7: medical device"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #implantCard
@@ -1732,12 +1782,54 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
 
+// ======================= SUMMARY OF SAFETY AND CLINICAL PERFORMANCE (EU MDR Article 32) ==========================================
+
+* #sscp "summary of safety and clinical performance (SSCP)"
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #manufacturer
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #medicalDevice
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #accessory
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #standard
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #userType
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #training
+* #basicUdiDi "Basic UDI-DI"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+* #singleRegistrationNumber "single registration number (SRN)"
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #manufacturer
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+* #targetPopulation "target population"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+* #previousGeneration "previous generations or variants"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+* #therapeuticAlternative "diagnostic or therapeutic alternatives"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+* #clinicalEvaluationSummary "summary of clinical evaluation"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+* #postMarketClinicalFollowUp "post-market clinical follow-up (PMCF)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+* #undesirableEffect "undesirable effects"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #sscp
+
 
 //ValueSet
 
 ValueSet: DigitalLabelElementOntologyVS
 Id: DigitalLabelElementOntology
-Title: "Digital Label Element Property Ontology"
+Title: "Digital Label Element Ontology (VS)"
 Description: "Ontology that supplements the **Digital Label Elements** (based on Supplement)"
 
 * ^url = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElementOntology"
@@ -1747,7 +1839,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * ^extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/CodeSystem/DigitalLabelElementOntology"
 
 * ^identifier.system = "urn:ietf:rfc:3986"
-* ^identifier.value = "urn:oid:1.2.3.4.5.6.7.8.10.24" // Ersetzen Sie dies durch Ihre reale OID
+* ^identifier.value = "urn:oid:1.2.3.4.5.6.7.8.10.26" // Ersetzen Sie dies durch Ihre reale OID
 
 * insert HeaderDetailRules
 

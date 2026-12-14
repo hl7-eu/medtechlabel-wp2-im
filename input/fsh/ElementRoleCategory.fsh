@@ -15,7 +15,7 @@ Description: "Category to classify the data elements"
 * ^identifier.value = "urn:oid:1.2.3.4.5.6.7.8.9.23" // Ersetzen Sie dies durch Ihre reale OID
 
 * #C "communicated content" "Communicated content: the information supplied to the reader, such as a manufacturer’s address, warning or expiry information."
-* #L "link" "Identity or relationship: what the information refers to and how items connect—for example, a product linked to a particular IFU revision."
+* #L "link" "Identity or relationship: what the information refers to and how items connect - for example, a product linked to a particular IFU revision."
 * #R "rule" "Applicability or presentation rule: when, where and for whom information applies, including conditions and exceptions."
 * #B "behavior" "Delivery or service behaviour: how information is accessed or supplied, including alternative access and what happens when a resource is unavailable."
 * #E "evidence" "Supporting evidence: references to evidence supporting the information, such as validation or risk-assessment records."

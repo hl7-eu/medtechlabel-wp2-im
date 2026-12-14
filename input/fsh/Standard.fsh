@@ -34,7 +34,7 @@ Description: "**Standards** or any other kind of basic documentation like specif
 * #iso3166 "ISO 3166" "ISO 3166: country codes"
   * ^property[+].code = #origin
   * ^property[=].valueCode = #iso3166
-* #iso20417 "ISO 20417" "ISO 20417: Medical devices — Information to be supplied by the manufacturer"
+* #iso20417 "ISO 20417" "ISO 20417: Medical devices - Information to be supplied by the manufacturer"
   * ^property[+].code = #origin
   * ^property[=].valueCode = #iso20417
 * #iso14617 "ISO 14617" "ISO 14617: Graphical symbols for diagrams"
@@ -43,9 +43,12 @@ Description: "**Standards** or any other kind of basic documentation like specif
 * #iso14971 "ISO 14971" "ISO 14971: Medical Devices - Applicaiton of Risk Management"
   * ^property[+].code = #origin
   * ^property[=].valueCode = #iso14971
-* #iso15223 "ISO 15223" "ISO 15223: Medical devices — Symbols to be used with information to be supplied by the manufacturer"
+* #iso15223 "ISO 15223" "ISO 15223: Medical devices - Symbols to be used with information to be supplied by the manufacturer"
   * ^property[+].code = #origin
   * ^property[=].valueCode = #iso15223
+* #iso21534 "ISO 21534" "ISO 21534: Non-active surgical implants - Joint replacement implants - Particular requirements"
+  * ^property[+].code = #origin
+  * ^property[=].valueCode = #iso21534
 * #iso7000 "ISO 7000" "ISO 7000: Graphical Symbols for use on Equipment"
   * ^property[+].code = #origin
   * ^property[=].valueCode = #iso7000
@@ -57,7 +60,10 @@ Description: "**Standards** or any other kind of basic documentation like specif
 * #iso80000 "ISO 80000" "ISO 80000: Quantity and Units"
   * ^property[+].code = #origin
   * ^property[=].valueCode = #iso80000
-* #iec60417 "IEC 60417" "IEC 60417: Medical devices — Graphical Symbols for use on Equipment (database)"
+* #en50419 "EN 50419" "EN 50419: Marking of electrical and electronic equipment (EEE) with respect to separate collection of waste EEE (WEEE)"
+  * ^property[+].code = #origin
+  * ^property[=].valueCode = #en50419
+* #iec60417 "IEC 60417" "IEC 60417: Medical devices - Graphical Symbols for use on Equipment (database)"
   * ^property[+].code = #origin
   * ^property[=].valueCode = #iec60417
 * #iec60878 "IEC/TR 60878:2015" "IEC/TR 60878: Graphical symbols for electrical equipment in medical practice"
