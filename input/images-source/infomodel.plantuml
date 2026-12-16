@@ -179,6 +179,10 @@ class "Lot" as lot {
 
     }
 
+    class "Module" as module {
+        designation: string
+    }
+
     class "Battery" as batt {
         catalogNumber: code
         size
@@ -191,6 +195,8 @@ class "Lot" as lot {
 
     adev <|-- acc
     adev o-- comp
+    comp <|-- module
+    module -- "0..1" label : > has
     comp -up- spare : replaces <
 
     acc .. device : can support >

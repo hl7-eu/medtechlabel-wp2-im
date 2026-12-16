@@ -79,8 +79,16 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
 
-* ^property[+].code = #hasText
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasText"
+* ^property[+].code = #supportedBy
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#supportedBy"
+* ^property[=].description = "by which element is this element supported?"
+* ^property[=].type = #code
+* ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
+* ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
+
+* ^property[+].code = #differsFrom
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#differsFrom"
+* ^property[=].description = "from which element is this element different?"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
@@ -123,6 +131,18 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * ^property[+].code = #provides
 * ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#provides"
 * ^property[=].description = "what other information is provided by this element? (comment: can we replace this information by other details or relationships?)"
+* ^property[=].type = #code
+* ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
+* ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
+
+* ^property[+].code = #hasUnit
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasUnit"
+* ^property[=].description = "unit of measurement (UCUM) represented by this element"
+* ^property[=].type = #Coding
+
+* ^property[+].code = #requiredIf
+* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#requiredIf"
+* ^property[=].description = "under which condition is this item required? (refers to a requirement condition; no value: always required)"
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/DigitalLabelElement"
@@ -177,7 +197,16 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #sparePart "spare part" "spare part replacing whole or part of the original medical device"
 * #battery "battery" "battery providing electrical power to a medical device"
 * #component "component" "component of the medical device"
+* #fuse "fuse" "replaceable protective device that interrupts the electric circuit in case of overcurrent"
+* #circuitBreaker "circuit breaker" "resettable protective device that interrupts the electric circuit in case of overcurrent"
+  * ^property[+].code = #differsFrom
+  * ^property[=].valueCode = #fuse
 * #cover "cover" "removable or openable part of the product, behind which the marking may be placed"
+* #module "module" "self-contained, separately labelled unit of a device consisting of several units (e.g. control module, culture module)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #detachableComponent
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #label
 * #detachableComponent "detachable component" "detachable component of the medical device"
 * #accessory "accessory" "additional accompanying item to be used with the device"
   * ^property[+].code = #parent
@@ -249,9 +278,6 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #symbolIso7000-1641
-
-  * ^property[+].code = #hasValue
-  * ^property[=].valueCode = #noReuse
 
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #singleUse
@@ -565,6 +591,11 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #investigation
 * #pictogram "pictogram" "graphical representation of something"
+* #hazardPictogram "hazard pictogram" "graphical composition including a symbol plus other graphic elements intended to convey specific information on the hazard concerned (GHS01 - GHS09)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #safetyInfo
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #containsHazardousSubstance
 * #icon "icon" "symbol or icon"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
@@ -578,6 +609,9 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #accompanyingInfo
 
+* #ratedInput "rated input" "electrical ratings of the supply mains connection (voltage, frequency, current/power)"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #powerGrid
 * #addtlInfo "additional information" "information provided in addition to other documentation"
 * #accompanyingInfo "accompanying information" "information supplied by the manufacturer"
   * ^property[+].code = #identifies
@@ -618,9 +652,6 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #generalInfo "general information" "general information describing the product"
 * #packagingInfo "packaging information" "information about the package and its containment"
   * ^property[+].code = #hasValue
-  * ^property[=].valueCode = #noReuse
-
-  * ^property[+].code = #hasValue
   * ^property[=].valueCode = #singleUse
 
   * ^property[+].code = #hasValue
@@ -655,16 +686,14 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #information
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #instructionForUse
-* #markingInfo "marking" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
+* #markingInfo "marking information" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #legible
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #format
-
-  * ^property[+].code = #parent
+  * ^property[+].code = #hasValue
   * ^property[=].valueCode = #durableThruLifetime
-
-  * ^property[+].code = #parent
+  * ^property[+].code = #hasValue
   * ^property[=].valueCode = #durableThruShelfLife
   * ^property[+].code = #implies
   * ^property[=].valueCode = #risk
@@ -777,7 +806,14 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #uniqueNumber
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #digitalLabel
+* #catalogNumberSuffix "catalog number suffix" "suffix appended to the catalog number to mark a variant of the base product"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #catalogNumber
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #catalogNumber
 * #catalogNumber "catalog number" "number in a catalog"
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #manufacturer
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #implantCard
   * ^property[+].code = #hasFormat
@@ -791,15 +827,13 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #symbolIso15223-5.1.6
-  * ^property[+].code = #identifies
-  * ^property[=].valueCode = #manufacturing
 
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #alphanumericFormat
   * ^property[+].code = #equivalentTo
   * ^property[=].valueCode = #specification
 
-  * ^property[=].valueCode = #differsFrom
+  * ^property[+].code = #differsFrom
   * ^property[=].valueCode = #productCode
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #accessory
@@ -870,6 +904,13 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
   * ^property[+].code = #hasFormat
   * ^property[=].valueCode = #symbol
+* #serialNumberPrefix "serial number prefix" "fixed leading part of the serial number, identical for all devices of one model"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #serialNumber
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #serialNumber
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #modelNumber
 * #versionIdentifier "version identifier" "version identifier"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #software
@@ -885,6 +926,9 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #identifies
   * ^property[=].valueCode = #producer
 * #companyRegistrationNumber "company registration number" "number assigned to a company used to identify it officially"
+* #labelPartNumber "label part number" "number identifying the label (artwork) itself, assigned by the manufacturer"
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #label
 * #symbolToIdentify "symbol to identify on a label" "what is the symbol used on a label to identify this product?"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #iso7000
@@ -918,6 +962,11 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #DTstring
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #organization
+* #moduleDesignation "module designation" "designation of a separately labelled unit or module of a device consisting of several units (e.g. Unit A, control module)"
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #module
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #productName
 * #productName "product name" "name of the product"
 * #tradeName "trade name" "trade name for the product"
   * ^property[+].code = #relatedTo
@@ -927,6 +976,9 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #tradeMark "trade mark" "trade mark for the product"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #registered
+* #shortName "short name" "abbreviated name or code of the product (e.g. the test code of an assay)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #tradeName
 * #address "address" "address and parts thereof"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #organization
@@ -1027,13 +1079,57 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #height "height" "height"
 * #width "width" "width"
 * #depth "depth" "depth"
+* #diameter "diameter" "diameter of a round product or part of it (e.g. of a Petri dish)"
 * #packagingSize "packaging size" "packaging size of the medical device in form of contained items"
-* #marking "marking" "marking"
+* #numberOfItems "number of items" "number of individual items (e.g. vials, bottles) contained in the package"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #netVolume
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #netMass
+* #marking "marking" "fact that a product bears a specific mark (e.g. CE mark) indicating conformity or another property"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #accompanyingInfo
-* #markCE "CE mark" "mark with CE symbol"
+* #markingEn50419 "marking (EN 50419)" "mark used in conjunction with the crossed-out wheeled bin (EN 50419)"
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #symbolEn50419-bin
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #electricCondition
+* #markCE "CE mark" "CE marking of conformity, indicating that the device is in conformity with the applicable requirements"
+* #markUKCA "UKCA mark" "UK conformity assessed marking, indicating that the device is in conformity with the applicable requirements for the market of Great Britain"
+* #markEAC "EAC mark" "Eurasian conformity marking, indicating that the product is in conformity with the technical regulations of the Eurasian Economic Union"
+* #markEfup "environment-friendly use period mark" "marking indicating the period during which hazardous substances contained in electrical and electronic products will not leak or mutate under normal use (China RoHS)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #electricCondition
+* #markNrtl "NRTL certification mark" "safety certification mark of a Nationally Recognized Testing Laboratory (NRTL), indicating that the product has been tested and certified for the US and/or Canadian market"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #electricCondition
+* #markCULus "cULus Listed mark" "certification mark of UL indicating that the product is listed for the US and Canadian market"
+* #markMET "MET mark" "certification mark of MET Laboratories indicating that the product is certified for the US and/or Canadian market"
+* #markCSA "CSA mark" "certification mark of the CSA Group indicating that the product is certified for the Canadian and/or US market"
+* #certificationInfo "certification information" "information accompanying a certification mark (certified product category, certification number, applied standards)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #marking
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #markNrtl
 * #statement "statement" "any kind of a statement"
 * #justification "justification" "justification for (the omission) of an activity"
+* #precautionaryStatement "precautionary statement" "phrase describing recommended measures to minimise or prevent adverse effects resulting from exposure to a hazardous substance or mixture (P statement)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #safetyInfo
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #containsHazardousSubstance
+* #hazardStatement "hazard statement" "phrase assigned to a hazard class and category that describes the nature of the hazards of a hazardous substance or mixture (H statement)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #safetyInfo
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #containsHazardousSubstance
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #precautionaryStatement
+* #signalWord "signal word" "word that indicates the relative level of severity of hazards ('Danger' or 'Warning')"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #safetyInfo
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #containsHazardousSubstance
 * #compatibilityStatement "compatibility statement" "statement of compatibility"
 * #conformityDeclarationEU "EU conformity declaration"
 * #contactInformation "contact" "contact information"
@@ -1067,22 +1163,72 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #unitUCUM "UCUM units" "Unified Codes for Units of Measurement (UCUM)"
 * #unitLength "units of length" "units for measuring a length"
 * #unitMM "mm" "millimeter"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#mm "millimeter"
   * ^property[+].code = #appliesTo
   * ^property[=].valueCode = #DTlength
 * #unitCM "cm" "centimeter"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#cm "centimeter"
   * ^property[+].code = #appliesTo
   * ^property[=].valueCode = #DTlength
 * #unitVolume "units of volume" "units for measuring a volume"
 * #unitML "mL" "milliliter"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#mL "milliliter"
   * ^property[+].code = #appliesTo
   * ^property[=].valueCode = #DTvolume
 * #unitL "L" "liter"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#L "liter"
   * ^property[+].code = #appliesTo
   * ^property[=].valueCode = #DTvolume
+* #unitMass "units of mass" "units for measuring a mass"
+* #unitG "g" "gram"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#g "gram"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTmass
+* #unitKg "kg" "kilogram"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#kg "kilogram"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTmass
 * #unitVoltage "units of voltage" "units for measuring an electric voltage"
 * #unitV "V" "volt"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
   * ^property[+].code = #appliesTo
   * ^property[=].valueCode = #DTvoltage
+* #unitTemperature "units of temperature" "units for measuring a temperature"
+* #unitCel "°C" "degree Celsius"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#Cel "degree Celsius"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTtemperature
+* #unitCurrent "units of electric current" "units for measuring an electric current"
+* #unitA "A" "A"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#A "(ampère)"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTcurrent
+* #unitFrequency "units of frequency" "units for measuring a frequency"
+* #unitHz "Hz" "hertz"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#Hz "hertz"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTfrequency
+* #unitPower "units of power" "units for measuring an electric power"
+* #unitW "W" "watt"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#W "watt"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTpower
+* #unitVA "V.A" "V.A"
+  * ^property[+].code = #hasUnit
+  * ^property[=].valueCoding = http://unitsofmeasure.org#V.A "(volt) * (ampère)"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #DTpower
 
   
 // DATA TYPES: see DigLblElementDataTypeOntology.fsh
@@ -1160,11 +1306,29 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #uniqueNumber "the number or identifier is unique"
 * #sterile "sterile"
 * #nonSterile "non-sterile"
+* #protectFromLight "protect from light" "the product must be protected from light (true) or not (false)"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #storageCondition
+* #fuseRatedCurrent "rated current" "rated current of a fuse (value + unit)"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #fuse
+* #fuseRatedVoltage "rated voltage" "rated voltage of a fuse (value + unit)"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #fuse
+* #fuseCharacteristic "breaking characteristic" "time-current characteristic of a fuse (e.g. time-lag or fast-acting)"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #fuse
+* #fuseSize "fuse size" "physical dimensions of a fuse (e.g. 5 x 20 mm)"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #fuse
 * #sealed "sealed"
 * #clinicalInvestigationOnly "for clinical investigation only"
-  * ^property[+].code = #hasText
-  * ^property[=].valueCode = #txtExclusively4ClinicalUse
-* #inVitroDiagnosticsUse "for in-vitro diagnostics use"
+* #inVitroDiagnosticsUse "for in-vitro diagnostics use" "the device is intended for in vitro diagnostic use (true) or not (false)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #ivd
+* #refurbished "refurbished" "the device has been fully refurbished (true) or not (false)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #udiDi
 * #calibrated "calibrated"
 * #detachable "detachable" "detachable or removable"
 * #consumable "consumable"
@@ -1183,20 +1347,28 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #commercialProduct "commercial product"
 * #registered "registered"
 * #inputVoltage "input voltage" "input voltage"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #ratedInput
 * #inputVoltageMin "min input voltage" "min input voltage"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #ratedInput    // inherited from #inputVoltage
 * #inputVoltageMax "max input voltage" "max input voltage"
-
-// ======================= (FIXED) TEXTS ==========================================
-
-* #textValue "special texts" "special textual strings or wordings to be used"
-* #txtLotNumber "LOT NUMBER"
   * ^property[+].code = #partOf
-  * ^property[=].valueCode = #label
-* #txtSerialNumber "SERIAL NUMBER"
+  * ^property[=].valueCode = #ratedInput    // inherited from #inputVoltage
+* #inputFrequency "input frequency" "rated frequency of the supply mains (value + unit), e.g. 50/60 Hz"
   * ^property[+].code = #partOf
-  * ^property[=].valueCode = #label
-* #txtExclusively4ClinicalUse "exclusively for clinical use"
-* #txtExclusively4ClinicalInvestigation "exclusively for clinical investigation"
+  * ^property[=].valueCode = #ratedInput
+* #inputCurrent "input current" "rated input current (value + unit)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #ratedInput
+* #inputPower "input power" "rated power input (value + unit)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #ratedInput
+* #currentType "type of current" "type of the electric current of the supply (alternating, direct or both)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #ratedInput
+
+// (FIXED) TEXTS + NUMERIC VALUES: see DigLblElementValueOntology.fsh
 	
 	
 // ======================= CODESYSTEMS + CODES ==========================================
@@ -1217,6 +1389,13 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #instructionForUse
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #residualRisk
+* #electricalWarning "electrical warning" "warning about electrical hazards (e.g. electric shock) and the precautions to avoid them"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #safetyInfo
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #electricCondition
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #fuse
 * #precaution "pre-caution"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #sscp
@@ -1235,6 +1414,16 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #instructionForUse
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #residualRisk
+* #currentTypeCode "types of current" "types of electric current (alternating, direct or both)"
+* #alternatingCurrent "AC" "alternating current"
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #symbolIec60417-5032
+* #directCurrent "DC" "direct current"
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #symbolIec60417-5031
+* #alternatingDirectCurrent "AC/DC" "both direct and alternating current"
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #symbolIec60417-5033
 * #purposeType "type of purpose"
 * #diagnostics "diagnostics"
 * #monitoring "monitoring"
@@ -1251,7 +1440,14 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #supportingLife "supporting of sustaining life"
 * #supportingAnatomy "supporting the anatomy"
 * #supportingPhysiologicalProcess "supporting a physiological process"
-* #deviceFamily "device family"
+* #deviceFamily "device family" "group of devices of the same manufacturer with the same basic design and intended purpose"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #basicUdiDi
+* #certifiedProductCategory "certified product category" "product category under which the product has been certified by the certification body"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #certificationInfo
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #deviceType
 * #deviceClass "class of device"
 * #deviceClass1 "class 1" "low risk"
 * #deviceClass2 "class 2"
@@ -1261,6 +1457,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #deviceType "type of device"
 * #implant "implant"
 * #ivd "IVD" "in-vitro device"
+* #ivdReagent "IVD reagent" "in vitro diagnostic medical device that is a reagent, reagent product, calibrator, control material or kit"
+* #ivdInstrument "IVD instrument" "in vitro diagnostic medical device that is an instrument, apparatus, piece of equipment or system"
 * #edocumentationCarrier "carrier of e-documentation"
 * #cdrom "CD-ROM"
 * #dvd "DVD"
@@ -1273,6 +1471,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #singleUse "single use"
   * ^property[+].code = #equivalentTo
   * ^property[=].valueCode = #noReuse
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #symbolIso15223-5.4.2
 * #noReuse "no re-use"
 * #normalUse "normal use"
   * ^property[+].code = #implies
@@ -1318,6 +1518,17 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #skill "skill"
 * #knowledge "knowledge"
 * #education "education"
+* #requirementCondition "requirement condition" "condition under which a requirement applies to an element (used with the property requiredIf)"
+* #manufacturerOutsideEU "manufacturer outside the EU" "the manufacturer is not established in a Member State of the European Union"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #manufacturer
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #authorizedRepresentative
+* #notifiedBodyInvolved "notified body involved" "a notified body is involved in the conformity assessment of the device"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #conformityAssessmentOrg
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #conformityAssessmentOrgID
 * #condition "condition" "condition(s) under which the medical devices can be operated"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #information
@@ -1338,13 +1549,18 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #locationCondition "location condition"
 * #cleanRoomCondition "clean room condition"
 * #magneticFieldCondition "magnetic field condition"
-* #lightningCondition "lightning condition"
+* #lightingCondition "lighting condition"
 * #radiationCondition "radiation condition"
 * #electricCondition "electric condition"
 * #electricDischargeCondition "electric discharge condition"
 * #noiseCondition "noise condition"
 * #pressureCondition "pressure condition"
-* #temperatureCondition "temperature condition"
+* #temperatureCondition "temperature condition" "temperature range (lower and/or upper limit) within which the product must be kept"
+  * insert TemperatureConditionProperties
+* #temperatureMin "minimum temperature" "lower limit of the temperature range"
+  * insert TemperatureConditionProperties    // inherited from #temperatureCondition
+* #temperatureMax "maximum temperature" "upper limit of the temperature range"
+  * insert TemperatureConditionProperties    // inherited from #temperatureCondition
 * #humidityCondition "humidity condition"
 * #sterileCondition "sterile condition"
 * #mobilityCondition "mobility condition"
@@ -1426,6 +1642,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #symbolIso7010-M002 "M002" "safety sign ISO 7010: M002"
 * #symbolIso7010-P001 "P001" "safety sign ISO 7010: P001"
 * #symbolIso7010-W001 "W001" "safety sign ISO 7010: W001"
+* #symbolIso7010-W012 "W012" "safety sign ISO 7010: W012 (warning; electricity)"
 * #symbolIso15223 "iso 15223"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #serialNumber
@@ -1435,7 +1652,9 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #symbolIso15223-5.1.5 "5.1.5: lot number" "symbol 5.1.5 from ISO 15223: lot number"
 * #symbolIso15223-5.1.6 "5.1.6: catalog number" "symbol 5.1.6 from ISO 15223: catalog number"
 * #symbolIso15223-5.1.7 "5.1.7: serial number" "symbol 5.1.7 from ISO 15223: serial number"
-* #symbolIso15223-5.1.12 "5.1.12: authorized representative" "symbol 5.1.12 from ISO 15223: authorized representative"
+* #symbolIso15223-5.1.8 "5.1.8: importer" "symbol 5.1.8 from ISO 15223: importer"
+* #symbolIso15223-5.1.11 "5.1.11: country of manufacture" "symbol 5.1.11 from ISO 15223: country of manufacture"
+* #symbolIso15223-5.1.2 "5.1.2: authorized representative" "symbol 5.1.2 from ISO 15223: authorized representative"
 * #symbolIso15223-5.2.1 "5.2.1" "symbol 5.2.1 from ISO 15223"
 * #symbolIso15223-5.2.2 "5.2.2" "symbol 5.2.2 from ISO 15223"
 * #symbolIso15223-5.2.3 "5.2.3" "symbol 5.2.3 from ISO 15223"
@@ -1443,6 +1662,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #symbolIso15223-5.2.5 "5.2.5" "symbol 5.2.5 from ISO 15223"
 * #symbolIso15223-5.2.10 "5.2.10" "symbol 5.2.10 from ISO 15223"
 * #symbolIso15223-5.4.2 "5.4.2: do not re-use" "symbol 5.4.2 from ISO 15223: do not re-use"
+  * ^property[+].code = #equivalentTo
+  * ^property[=].valueCode = #symbolIso7000-1051
 * #symbolIso15223-5.4.3 "5.4.3: instructions for use" "symbol 5.4.3 from ISO 15223: instructions for use"
 * #symbolIso15223-5.4.5 "5.4.5: latex" "symbol 5.4.5 from ISO 15223: latex"
 * #symbolIso15223-5.4.6 "5.4.6" "symbol 5.4.6 from ISO 15223: contains human blood or plasma derivatives"
@@ -1458,6 +1679,12 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #symbolIec60417 "iec 60417"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
+* #symbolIec60417-5016 "5016: fuse" "symbol 5016 from IEC 60417: fuse"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #fuse
+* #symbolIec60417-5031 "5031: direct current" "symbol 5031 from IEC 60417: direct current"
+* #symbolIec60417-5032 "5032: alternating current" "symbol 5032 from IEC 60417: alternating current"
+* #symbolIec60417-5033 "5033: both direct and alternating current" "symbol 5033 from IEC 60417: both direct and alternating current"
 * #symbolIec60417-6050 "6050" "symbol 6050 from IEC 60417"
 * #symbolEn15986 "en 15986"
 * #symbolEn15986-xxx "xxx" "symbol ???? from EN 15986 (phthalates)"
@@ -1478,6 +1705,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #instructionCommand "instruction (command)" "instructions to be used as a command"
 * #doNotUse "do not use"
 * #doNotReuse "do not re-use"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #singleUse
 * #doNotOpen "do not open"
 * #doNotDrop "do not drop"
 * #wearGlove "wear glove"
@@ -1562,25 +1791,23 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 // ======================= ACTORS ==========================================
 
 * #actor "actor concepts" "what are the actors involved with digital labels"
-* #manufacturer "manufacturer" "organization that produces the product"
+* #manufacturer "manufacturer" "natural or legal person who manufactures or fully refurbishes a device or has a device designed, manufactured or fully refurbished, and markets that device under its name or trademark"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #organization
   * ^property[+].code = #provides
   * ^property[=].valueCode = #information
-  * ^property[+].code = #identifies
-  * ^property[=].valueCode = #catalogNumber
-  * ^property[=].valueCode = #provides
+  * ^property[+].code = #provides
   * ^property[=].valueCode = #edocumentation
   * ^property[+].code = #mentions
   * ^property[=].valueCode = #unit
-  * ^property[=].valueCode = #provides
+  * ^property[+].code = #provides
   * ^property[=].valueCode = #symbol
-  * ^property[=].valueCode = #provides
+  * ^property[+].code = #provides
   * ^property[=].valueCode = #language
   * ^property[+].code = #identifiedBy
   * ^property[=].valueCode = #symbolIso7000-3082
 
-  * ^property[=].valueCode = #supportedBy
+  * ^property[+].code = #supportedBy
   * ^property[=].valueCode = #symbolIso15223-5.1.1
 
   * ^property[+].code = #identifiedBy
@@ -1593,23 +1820,29 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #parent
   * ^property[=].valueCode = #organization
 
-  * ^property[=].valueCode = #differsFrom
+  * ^property[+].code = #differsFrom
   * ^property[=].valueCode = #manufacturer
 
-  * ^property[=].valueCode = #differsFrom
-  * ^property[=].valueCode = #importer
-  * ^property[+].code = #parent
-  * ^property[=].valueCode = #manufacturer
-
-  * ^property[+].code = #parent
+  * ^property[+].code = #differsFrom
   * ^property[=].valueCode = #importer
 * #importer "importer" "organization who imports a product that was manufactured in one locale into another locale for the purposes of marketing"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #organization
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #symbolIso15223-5.1.8
 * #producer "producer" "any person or company that places electrical and electronic equipment (EEE) on the market of a Member State under its own name or trademark, whether by manufacturing it, reselling it, importing it, or selling it at a distance from another country"
 * #packagingProducer "packaging producer"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #organization
+* #manufacturingSite "manufacturing site" "facility (organization and location) where the product is actually manufactured, if different from the legal manufacturer"
+  * ^property[+].code = #parent
+  * ^property[=].valueCode = #organization
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #manufacturer
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #countryOfOrigin
+  * ^property[+].code = #differsFrom
+  * ^property[=].valueCode = #registeredPlaceOfBusiness
 
   
 // ======================= PRECOORDINATED CONCEPTS ==========================================
@@ -1629,6 +1862,17 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #manufacturerAddress "manufacturer address" "address of manufacturer"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #address
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #manufacturer
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #registeredPlaceOfBusiness
+* #authorizedRepresentativeAddress "authorized representative address" "address (registered place of business) of the authorized representative"
+  * ^property[+].code = #parent
+  * ^property[=].valueCode = #address
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #authorizedRepresentative
+  * ^property[+].code = #requiredIf
+  * ^property[=].valueCode = #manufacturerOutsideEU
 * #electronicInstruction "electronic instruction"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #instruction
@@ -1656,7 +1900,11 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #label
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #packagingInfo
-* #countryOfOrigin "country of origin"
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #symbolIso15223-5.1.2
+  * ^property[+].code = #requiredIf
+  * ^property[=].valueCode = #manufacturerOutsideEU
+* #countryOfOrigin "country of origin" "country in which the product was manufactured (country of manufacture)"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #country
   * ^property[+].code = #relatedTo
@@ -1668,11 +1916,27 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #stringFormat
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #symbolIec60417-6050
+* #labelProductName "product name on label" "name of the product as printed on the label, possibly shortened and combined with other information (e.g. number of tests)"
+  * ^property[+].code = #parent
+  * ^property[=].valueCode = #productName
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #label
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #tradeName
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #numberOfTests
+  * ^property[+].code = #hasFormat
+  * ^property[=].valueCode = #stringFormat
 * #hybridLabel "hybrid Label" "label in printed and digital format"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #printedLabel
   * ^property[+].code = #parent
   * ^property[=].valueCode = #digitalLabel
+* #manufacturingSiteAddress "manufacturing site address" "address of the manufacturing site"
+  * ^property[+].code = #parent
+  * ^property[=].valueCode = #address
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #manufacturingSite
 * #registeredPlaceOfBusiness "registered place of business" "what is the manufacturer registered address"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #address
@@ -1689,12 +1953,16 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #parent
   * ^property[=].valueCode = #organization
   * ^property[+].code = #partOf
-  * ^property[=].valueCode = #conformityAssessmentOrg
-  * ^property[+].code = #partOf
   * ^property[=].valueCode = #markCE
 * #conformityAssessmentOrgID "ID of organization performing the conformity assessment"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #identifier
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #markCE
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #conformityAssessmentOrg
+  * ^property[+].code = #requiredIf
+  * ^property[=].valueCode = #notifiedBodyInvolved
 * #humanBlood "human blood"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #humanOrigin
@@ -1775,6 +2043,7 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #digitalPatientInformationLeaflet "digital patient information leaflet"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #accompanyingInfo    // inherited from #patientInformationLeaflet
+* #symbolIso15223-5.5.1 "5.5.1: in vitro diagnostic medical device" "symbol 5.5.1 from ISO 15223: in vitro diagnostic medical device"
 * #symbolIso15223-5.7.7 "5.7.7: medical device"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #implantCard
@@ -1797,6 +2066,50 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #userType
   * ^property[+].code = #mentions
   * ^property[=].valueCode = #training
+* #udiDi "UDI-DI" "device identifier: static part of the UDI, specific to a manufacturer and a device model or package level"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #udi
+* #udiPi "UDI-PI" "production identifier: variable part of the UDI identifying the unit of device production (e.g. lot or batch number, serial number, expiry date, manufacturing date)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #udi
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #lotNumber
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #serialNumber
+* #gtin "GTIN" "Global Trade Item Number issued by GS1; can serve as UDI-DI if GS1 is the issuing entity"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #udiDi
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #product
+* #patentInformation "patent information" "information on patents covering the product: patent numbers, pending patent applications, or a reference (URL) to a list of patents (virtual patent marking)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #url
+* #appliedStandard "applied standard" "standard (incl. edition) against which the product has been tested or certified"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #certificationInfo
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #standard
+* #kitContents "kit contents" "list of the components contained in a kit, each with its name and quantity (e.g. 10 x 2 mL)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #component
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #numberOfItems
+* #patentNumber "patent number" "number of a granted patent"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patentInformation
+* #patentApplicationNumber "patent application number" "number of a pending patent application (patent pending), e.g. a PCT application number"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #patentInformation
+* #certificationNumber "certification number" "file, control or certificate number assigned by the certification body"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #certificationInfo
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #certificationInfo
+* #finishedProductReference "finished product reference" "catalog number of the finished product (sales unit) to which this separately labelled item belongs (e.g. a single tube of a multipack or kit)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #catalogNumber
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #product
 * #basicUdiDi "Basic UDI-DI"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #sscp
@@ -1844,3 +2157,16 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * insert HeaderDetailRules
 
 * include codes from system DigitalLabelElement
+
+
+// ======================= RULESETS ==========================================
+// common properties of a concept, inserted into the concept and into all its sub-concepts
+// (properties are inherited along the is-a hierarchy, see "Notation")
+
+RuleSet: TemperatureConditionProperties
+* ^property[+].code = #hasDataType
+* ^property[=].valueCode = #DTtemperature
+* ^property[+].code = #appliesTo
+* ^property[=].valueCode = #storageCondition
+* ^property[+].code = #appliesTo
+* ^property[=].valueCode = #transportCondition

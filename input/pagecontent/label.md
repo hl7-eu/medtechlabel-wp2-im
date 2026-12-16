@@ -1,3 +1,10 @@
+<style>
+table th {background: #1C5870}
+table th {color: #fff}
+table tr:nth-child(even) {background: #96d3ec}
+table tr:nth-child(odd) {background: #FFF}
+</style>
+
 
 A **label** is information, in text or graphical format, that is durably affixed to a medical device, its packaging or its container ([`label`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-label)). The labels in this guide differ in the way the information is presented:
 
@@ -20,7 +27,7 @@ The following information model shows the label, its types and the information i
 
 The following table explains the elements of an example implant label. The item numbers refer to the callouts in the figure; the last column links to the corresponding concepts of the [Digital Label Element](CodeSystem-DigitalLabelElement.html) library.
 
-<img src="label_explanation.png" width="600px">
+<img src="label_explanation.png" width="500px">
 <br clear="all"/>
 
 | Item | Description | Conformity Source (Regulation and SDO Standard with clause reference) | Digital Label Element |

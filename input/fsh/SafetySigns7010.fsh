@@ -66,6 +66,13 @@ Description: "**ISO 7010** - Safety colours and safety signs"
   * ^property[=].valueCode = #W
   * ^property[+].code = #origin
   * ^property[=].valueCode = #symbolIso7010-W001
+* #W012 "Warning; Electricity" "Warning; Electricity (please verify!)"
+  * ^designation.language = #de
+  * ^designation.value = "Warnung vor elektrischer Spannung"
+  * ^property[+].code = #signCategory
+  * ^property[=].valueCode = #W
+  * ^property[+].code = #origin
+  * ^property[=].valueCode = #symbolIso7010-W012
 
 
 

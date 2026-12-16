@@ -1,0 +1,157 @@
+@startuml
+
+' for edits place into comment
+'skinparam svgDimensionStyle true
+' to be included for rendering
+skinparam svgDimensionStyle false
+
+title Information Model: Instructions for Use (EU MDR Annex I, Chapter III, 23.4)
+
+' ---------------- instructions for use ----------------
+
+abstract class "Instructions for Use" as ifu #dfd {
+    language: code [1..*]
+    revisionDate: Date
+    versionIdentifier: string
+}
+
+class "paper \nInstructions for Use" as pifu #dfd
+
+class "electronic \nInstructions for Use (eIFU)" as eifu #dfd {
+    url: URL
+    {field} paperOnRequest: boolean (EU 2021/2226)
+}
+
+ifu <|-up- pifu
+ifu <|-up- eifu
+
+' ---------------- content ----------------
+
+class "Use Information" as use #dfd {
+    intendedUse: text
+    indications: text [0..*]
+    contraindications: text [0..*]
+    targetPopulation: text [0..*]
+    intendedUser: code [1..*]
+}
+
+class "Benefit and Performance" as perf #dfd {
+    clinicalBenefit: text [0..1]
+    performanceCharacteristics: text
+    sscpLink: URL [0..1]
+}
+
+class "Safety Information" as safety #dfd {
+    residualRisks: text [0..*]
+    warnings: text [0..*]
+    precautions: text [0..*]
+}
+
+class "MR Safety Information" as mr #dfd {
+    mrSafetyStatus: code
+    mrConditions: text
+}
+
+class "Procedure" as proc #dfd {
+    {field} type: code (preparing, installing, calibrating,\n maintaining, sterilizing, reprocessing, disposing)
+    description: text
+    frequency: Duration [0..1]
+}
+
+class "Sterility and Reuse" as ster #dfd {
+    sterile: boolean
+    methodOfSterilization: code [0..1]
+    {field} useType: code (single use, reusable)
+    reprocessingLimit: integer [0..1]
+}
+
+class "Conditions" as cond #dfd {
+    storageCondition: text [0..*]
+    transportCondition: text [0..*]
+    useEnvironment: text [0..*]
+}
+
+class "Lifetime" as life #dfd {
+    expectedLifetime: Duration [0..1]
+    shelfLife: Duration [0..1]
+}
+
+class "Material and Substances" as mat #dfd {
+    material: code [0..*]
+    {field} substance: code [0..*] (medicinal, human blood,\n tissue, animal origin, CMR/ED)
+}
+
+class "Accessory / \nCompatible Device" as acc #dfd {
+    compatibilityStatement: text
+}
+
+' ---------------- context ----------------
+
+class "Device" as dev #dfd {
+    name: string
+    udiDi: GTIN
+    catalogNumber: code
+}
+
+class "Manufacturer" as manu #dfd {
+    name: Name
+    address: Address
+    website: URL
+}
+
+class "Authorized \nRepresentative" as ar #dfd {
+    name: Name
+    address: Address
+}
+
+class "Label" as lbl #dfd {
+    {field} symbolIso15223-5.4.3: consult IFU
+}
+
+class "SSCP" as sscp #dfd
+class "Implantation Leaflet" as pil #dfd
+
+class "User" as usr #fdd {
+    {field} userType: code (professional, lay user)
+}
+
+' ---------------- relationships ----------------
+
+manu "1" -- "0..*" ifu : provides and updates >
+manu "1" -- "0..*" dev : produces >
+manu "1" -- "0..1" ar : mandates >
+ifu "0..*" -- "1..*" dev : describes >
+lbl "0..*" -- "0..1" ifu : refers to >
+ifu "0..*" -- "0..1" sscp : links to >
+ifu "0..*" -left- "0..1" pil : includes (implants) >
+ifu "0..*" -left- "0..*" usr : instructs >
+
+ifu *-right- "1" use
+ifu *-right- "1" perf
+ifu *-right- "1" safety
+ifu *-right- "0..*" proc
+ifu *-right- "0..1" ster
+ifu *-right- "0..1" cond
+ifu *-right- "0..1" life
+ifu *-right- "0..1" mat
+ifu *-right- "0..*" acc
+safety *-- "0..1" mr
+
+use .[hidden]down. perf
+perf .[hidden]down. safety
+safety .[hidden]down. proc
+proc .[hidden]down. ster
+ster .[hidden]down. cond
+cond .[hidden]down. life
+life .[hidden]down. mat
+mat .[hidden]down. acc
+
+pil .[hidden]down. usr
+usr .[hidden]down.  sscp
+
+legend
+<font color=green>green: provided by the manufacturer</font>
+<font color=red>red: users of the device</font>
+end legend
+
+@enduml

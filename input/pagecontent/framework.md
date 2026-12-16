@@ -20,7 +20,7 @@ The requirement then is directly pointing to
 a specific [digital label element](CodeSystem-DigitalLabelElement.html).
 
 <div width="500px">
-{% include framework.svg %}
+{% include svg-unique.html file="framework.svg" prefix="framework" %}
 </div>
 
 > The details of how a requirement can reference a digital label elements require further examination 
@@ -31,7 +31,7 @@ a specific [digital label element](CodeSystem-DigitalLabelElement.html).
 As a result from initial tests the following framework is proposed:
 
 <div width="500px">
-{% include framework3.svg %}
+{% include svg-unique.html file="framework3.svg" prefix="framework3" %}
 </div>
 
 
@@ -61,7 +61,7 @@ Following a first draft for a process to collect the requirements and to populat
 as well as feeding the information model:
 
 <div width="500px">
-{% include process.svg %}
+{% include svg-unique.html file="process.svg" prefix="process" %}
 </div>
 
 

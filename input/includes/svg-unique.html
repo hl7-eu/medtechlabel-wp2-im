@@ -1,0 +1,6 @@
+{% comment %}
+  Inlines a generated PlantUML SVG and prefixes all element ids with the given prefix.
+  PlantUML uses the same ids (ent0002, lnk5, ...) in every diagram, so pages with
+  several inlined diagrams would otherwise contain duplicate ids (HTML_DUPLICATE_ID).
+  Usage: {% include svg-unique.html file="terms1.svg" prefix="terms1" %}
+{% endcomment %}{% capture svgcontent %}{% include {{ include.file }} %}{% endcapture %}{% assign idprefix = 'id="' | append: include.prefix | append: '-' %}{{ svgcontent | replace: 'id="', idprefix }}

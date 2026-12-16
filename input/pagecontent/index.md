@@ -226,11 +226,11 @@ Following some standards that may or may not be of relevance:
 | ISO 17664 | Processing instructions and supporting validation | open | Information set <br> Assurance and decisions| supporting |
 | ISO 18113, Parts 1-5 | IVD information by product and intended user | open | Product and use profile <br>Content and semantics | primary |
 | ISO/IEC 18975 | Internet links from product identifcation | open |Access service<br> Content and Semantics | primary |
-| **ISO 20417:2026** | Medical devices - Information to be supplied by the manufacturer | to be included | Product and use profile<br> Content and semantics | primary | used as pilot for analysis |
+| **ISO 20417:2026** | Medical devices - Information to be supplied by the manufacturer | included | Product and use profile<br> Content and semantics | primary | used as pilot for analysis |
 | ISO 22742:2010 | QR Code | open |
 | ISO 23903 | Semantics architecture and model relationships | open | Content and semantics<br> Assurance and decisions | primary |
 | ISO 24884 | Electronic IFU delivery for IVDs | open | Information set <br>Access service | primary |
-| EN 50419 | Electrical equipment marking and conditiona locations |  open | Presentation <br>Assurance and decisions | supporting |
+| EN 50419 | Electrical equipment marking and conditiona locations |  included | Presentation <br>Assurance and decisions | supporting |
 | IEC 60601-1<br>IEC 61010-1 | Equipment safety information within the applicable scope |  open | Product and use profile <br>Content and semantics | supporting |
 | ISO/IEC 62304 | Medical device software - Software life cycle processes | open | Assurance and decisions <br>Information set | supporting |
 | ISO 62366 | Usability evidence for information and interaction | open | Presentation<br>Assurance and decisions | supporting |

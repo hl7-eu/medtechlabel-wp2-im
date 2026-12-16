@@ -15,7 +15,7 @@ In the following two major different ways of interpreting them are presented:
 This perspective considers from where a requirement is derived:
 
 <div width="500px">
-{% include terms1.svg %}
+{% include svg-unique.html file="terms1.svg" prefix="terms1" %}
 </div>
 
 Taking a legal requirement, as provided from a jurisdiction, 
@@ -27,7 +27,7 @@ is taken from a standard it is taken as conformant.
 Another way of looking at it is as follows:
 
 <div width="500px">
-{% include terms2.svg %}
+{% include svg-unique.html file="terms2.svg" prefix="terms2" %}
 </div>
 
 The derivation from a standard creates a more constraint document

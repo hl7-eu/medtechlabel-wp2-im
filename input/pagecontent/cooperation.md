@@ -7,7 +7,7 @@ Ideally, the information should be collected as follows thus transforming the de
 and standards into a fine-grained list of artefacts for the library:
 
 <div width="500px">
-{% include cooperation.svg %}
+{% include svg-unique.html file="cooperation.svg" prefix="cooperation" %}
 </div>
 
 But presumably, it has to be done in separated steps:
@@ -21,7 +21,7 @@ But presumably, it has to be done in separated steps:
 * ...
 
 <div width="500px">
-{% include cooperation2.svg %}
+{% include svg-unique.html file="cooperation2.svg" prefix="cooperation2" %}
 </div>
 
 The idea is to reduce the amount of work by providing the details for specific data subsets, 
@@ -81,7 +81,7 @@ The requirements taken from the legislation sheet require a dedicated
 mapping into the artefacts because they are captured in a different precoordination:
 
 <div width="500px">
-{% include leg2dle.svg %}
+{% include svg-unique.html file="leg2dle.svg" prefix="leg2dle" %}
 </div>
 
 #### Standards to Digital Label Elements
@@ -92,5 +92,5 @@ The list needs further verification whether the artefacts exist
 and are provided in the same granularity:
 
 <div width="500px">
-{% include std2dle.svg %}
+{% include svg-unique.html file="std2dle.svg" prefix="std2dle" %}
 </div>

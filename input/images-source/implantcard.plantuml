@@ -1,8 +1,9 @@
 @startuml
 
 ' for edits place into comment
+skinparam svgDimensionStyle true
 ' to be included for rendering
-skinparam svgDimensionStyle false
+'skinparam svgDimensionStyle false
 
 title Information Model: Implant Card (EU MDR Article 18)
 

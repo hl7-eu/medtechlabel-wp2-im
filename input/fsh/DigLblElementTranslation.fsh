@@ -81,6 +81,24 @@ Description: """
   * ^designation[=].value = "component"
   * ^designation[+].language = #es
   * ^designation[=].value = "componente"
+* #fuse "fuse" "replaceable protective device that interrupts the electric circuit in case of overcurrent"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Sicherung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "fusible"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "zekering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fusible"
+* #circuitBreaker "circuit breaker" "resettable protective device that interrupts the electric circuit in case of overcurrent"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Leitungsschutzschalter"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "disjoncteur"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "stroomonderbreker"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "disyuntor"
 * #cover "cover" "removable or openable part of the product, behind which the marking may be placed"
   * ^designation[+].language = #de
   * ^designation[=].value = "Abdeckung"
@@ -90,6 +108,15 @@ Description: """
   * ^designation[=].value = "afdekking"
   * ^designation[+].language = #es
   * ^designation[=].value = "cubierta"
+* #module "module" "self-contained, separately labelled unit of a device consisting of several units (e.g. control module, culture module)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Modul"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "module"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "module"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "módulo"
 * #detachableComponent "detachable component" "detachable component of the medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "abtrennbare Komponente"
@@ -379,6 +406,15 @@ Description: """
   * ^designation[=].value = "eisen voor de samenvatting van de veiligheids- en klinische prestaties"
   * ^designation[+].language = #es
   * ^designation[=].value = "requisitos del resumen sobre seguridad y funcionamiento clínico"
+* #euclp "CLP requirements" "requirements according to Regulation (EC) No 1272/2008 (CLP) on classification, labelling and packaging of substances and mixtures"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "CLP-Anforderungen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "exigences CLP"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "CLP-eisen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "requisitos CLP"
 * #sscp "summary of safety and clinical performance (SSCP)" "publicly available summary of the safety and clinical performance of an implantable or class III device (EU MDR Article 32)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kurzbericht über Sicherheit und klinische Leistung (SSCP)"
@@ -658,6 +694,15 @@ Description: """
   * ^designation[=].value = "pictogram"
   * ^designation[+].language = #es
   * ^designation[=].value = "pictograma"
+* #hazardPictogram "hazard pictogram" "graphical composition including a symbol plus other graphic elements intended to convey specific information on the hazard concerned (GHS01 - GHS09)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Gefahrenpiktogramm"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "pictogramme de danger"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "gevarenpictogram"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "pictograma de peligro"
 * #icon "icon" "symbol or icon"
   * ^designation[+].language = #de
   * ^designation[=].value = "Icon"
@@ -676,6 +721,15 @@ Description: """
   * ^designation[=].value = "informatie"
   * ^designation[+].language = #es
   * ^designation[=].value = "información"
+* #ratedInput "rated input" "electrical ratings of the supply mains connection (voltage, frequency, current/power)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Bemessungseingang"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "entrée assignée"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "nominale ingang"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "entrada nominal"
 * #addtlInfo "additional information" "information provided in addition to other documentation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zusatzinformation"
@@ -721,15 +775,15 @@ Description: """
   * ^designation[=].value = "veiligheidsinformatie"
   * ^designation[+].language = #es
   * ^designation[=].value = "información de seguridad"
-* #markingInfo "marking" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
+* #markingInfo "marking information" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
   * ^designation[+].language = #de
-  * ^designation[=].value = "Kennzeichnung"
+  * ^designation[=].value = "Kennzeichnungsinformation"
   * ^designation[+].language = #fr
-  * ^designation[=].value = "marquage"
+  * ^designation[=].value = "informations de marquage"
   * ^designation[+].language = #nl
-  * ^designation[=].value = "markering"
+  * ^designation[=].value = "markeringsinformatie"
   * ^designation[+].language = #es
-  * ^designation[=].value = "marcado"
+  * ^designation[=].value = "información de marcado"
 * #clinicalBenefit "clinical benefit" "expected clinical benefit of the device for the patient"
   * ^designation[+].language = #de
   * ^designation[=].value = "klinischer Nutzen"
@@ -1202,6 +1256,15 @@ Description: """
   * ^designation[=].value = "identificatie"
   * ^designation[+].language = #es
   * ^designation[=].value = "identificador"
+* #catalogNumberSuffix "catalog number suffix" "suffix appended to the catalog number to mark a variant of the base product"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Katalognummernsuffix"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "suffixe du numéro de catalogue"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "achtervoegsel van het catalogusnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sufijo del número de catálogo"
 * #catalogNumber "catalog number" "number in a catalog"
   * ^designation[+].language = #de
   * ^designation[=].value = "Katalognummer"
@@ -1274,6 +1337,15 @@ Description: """
   * ^designation[=].value = "serienummer"
   * ^designation[+].language = #es
   * ^designation[=].value = "número de serie"
+* #serialNumberPrefix "serial number prefix" "fixed leading part of the serial number, identical for all devices of one model"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Seriennummernpräfix"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "préfixe du numéro de série"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "serienummerprefix"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "prefijo del número de serie"
 * #versionIdentifier "version identifier" "version identifier"
   * ^designation[+].language = #de
   * ^designation[=].value = "Versionskennung"
@@ -1301,6 +1373,96 @@ Description: """
   * ^designation[=].value = "UDI"
   * ^designation[+].language = #es
   * ^designation[=].value = "UDI"
+* #udiDi "UDI-DI" "device identifier: static part of the UDI, specific to a manufacturer and a device model or package level"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "UDI-DI"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "IUD-ID"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "UDI-DI"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "UDI-DI"
+* #udiPi "UDI-PI" "production identifier: variable part of the UDI identifying the unit of device production (e.g. lot or batch number, serial number, expiry date, manufacturing date)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "UDI-PI"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "IUD-IP"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "UDI-PI"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "UDI-PI"
+* #gtin "GTIN" "Global Trade Item Number issued by GS1; can serve as UDI-DI if GS1 is the issuing entity"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "GTIN"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "GTIN"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "GTIN"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "GTIN"
+* #patentInformation "patent information" "information on patents covering the product: patent numbers, pending patent applications, or a reference (URL) to a list of patents (virtual patent marking)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Patentinformation"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "informations sur les brevets"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "octrooi-informatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información sobre patentes"
+* #appliedStandard "applied standard" "standard (incl. edition) against which the product has been tested or certified"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "angewandte Norm"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "norme appliquée"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "toegepaste norm"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "norma aplicada"
+* #kitContents "kit contents" "list of the components contained in a kit, each with its name and quantity (e.g. 10 x 2 mL)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kitinhalt"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "contenu du coffret"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "inhoud van de kit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "contenido del kit"
+* #patentNumber "patent number" "number of a granted patent"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Patentnummer"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "numéro de brevet"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "octrooinummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de patente"
+* #patentApplicationNumber "patent application number" "number of a pending patent application (patent pending), e.g. a PCT application number"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Patentanmeldungsnummer"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "numéro de demande de brevet"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "octrooiaanvraagnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de solicitud de patente"
+* #certificationNumber "certification number" "file, control or certificate number assigned by the certification body"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Zertifizierungsnummer"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "numéro de certification"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "certificeringsnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de certificación"
+* #finishedProductReference "finished product reference" "catalog number of the finished product (sales unit) to which this separately labelled item belongs (e.g. a single tube of a multipack or kit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Referenz des Fertigprodukts"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "référence du produit fini"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "referentie van het eindproduct"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "referencia del producto terminado"
 * #basicUdiDi "Basic UDI-DI" "primary identifier of a device model (device group) in the EUDAMED database"
   * ^designation[+].language = #de
   * ^designation[=].value = "Basis-UDI-DI"
@@ -1337,6 +1499,15 @@ Description: """
   * ^designation[=].value = "ondernemingsnummer"
   * ^designation[+].language = #es
   * ^designation[=].value = "número de registro de la empresa"
+* #labelPartNumber "label part number" "number identifying the label (artwork) itself, assigned by the manufacturer"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Etikettennummer"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "numéro de référence de l'étiquette"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "etiketnummer"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de referencia de la etiqueta"
 * #symbolToIdentify "symbol to identify on a label" "what is the symbol used on a label to identify this product?"
   * ^designation[+].language = #de
   * ^designation[=].value = "Symbol zur Identifikation auf einem Etikett"
@@ -1400,6 +1571,15 @@ Description: """
   * ^designation[=].value = "organisatienaam"
   * ^designation[+].language = #es
   * ^designation[=].value = "nombre de la organización"
+* #moduleDesignation "module designation" "designation of a separately labelled unit or module of a device consisting of several units (e.g. Unit A, control module)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Modulbezeichnung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "désignation du module"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "moduleaanduiding"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "designación del módulo"
 * #productName "product name" "name of the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktname"
@@ -1427,6 +1607,15 @@ Description: """
   * ^designation[=].value = "merk"
   * ^designation[+].language = #es
   * ^designation[=].value = "marca"
+* #shortName "short name" "abbreviated name or code of the product (e.g. the test code of an assay)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kurzbezeichnung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "nom abrégé"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "korte naam"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre abreviado"
 * #address "address" "address and parts thereof"
   * ^designation[+].language = #de
   * ^designation[=].value = "Adresse"
@@ -1697,6 +1886,15 @@ Description: """
   * ^designation[=].value = "diepte"
   * ^designation[+].language = #es
   * ^designation[=].value = "profundidad"
+* #diameter "diameter" "diameter of a round product or part of it (e.g. of a Petri dish)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Durchmesser"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "diamètre"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "diameter"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "diámetro"
 * #packagingSize "packaging size" "packaging size of the medical device in form of contained items"
   * ^designation[+].language = #de
   * ^designation[=].value = "Packungsgröße"
@@ -1706,7 +1904,61 @@ Description: """
   * ^designation[=].value = "verpakkingsgrootte"
   * ^designation[+].language = #es
   * ^designation[=].value = "tamaño del envase"
-* #marking "marking" "marking"
+* #netQuantity "net quantity" "amount of product contained in the package, expressed as mass or volume"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Nennfüllmenge"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "quantité nette"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "nettohoeveelheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "cantidad neta"
+* #netMass "net mass" "net content of the package expressed as mass (e.g. 500 g)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Nettomasse"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "masse nette"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "nettomassa"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "masa neta"
+* #netVolume "net volume" "net content expressed as volume, per contained item if the package contains several items (e.g. 0.5 mL in 5 x 0.5 mL)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Nettovolumen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "volume net"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "nettovolume"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "volumen neto"
+* #volumeAfterReconstitution "volume after reconstitution" "volume of the product after reconstitution (e.g. of a lyophilised reagent)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Volumen nach Rekonstitution"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "volume après reconstitution"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "volume na reconstitutie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "volumen tras la reconstitución"
+* #numberOfItems "number of items" "number of individual items (e.g. vials, bottles) contained in the package"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Anzahl der Einheiten"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "nombre d'unités"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "aantal eenheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de unidades"
+* #numberOfTests "number of tests" "number of tests (determinations) the product is sufficient for"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Anzahl der Tests"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "nombre de tests"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "aantal tests"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "número de pruebas"
+* #marking "marking" "fact that a product bears a specific mark (e.g. CE mark) indicating conformity or another property"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kennzeichnung"
   * ^designation[+].language = #fr
@@ -1715,7 +1967,16 @@ Description: """
   * ^designation[=].value = "markering"
   * ^designation[+].language = #es
   * ^designation[=].value = "marcado"
-* #markCE "CE mark" "mark with CE symbol"
+* #markingEn50419 "marking (EN 50419)" "mark used in conjunction with the crossed-out wheeled bin (EN 50419)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kennzeichnung (EN 50419)"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "marquage (EN 50419)"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "markering (EN 50419)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marcado (EN 50419)"
+* #markCE "CE mark" "CE marking of conformity, indicating that the device is in conformity with the applicable requirements"
   * ^designation[+].language = #de
   * ^designation[=].value = "CE-Zeichen"
   * ^designation[+].language = #fr
@@ -1724,6 +1985,78 @@ Description: """
   * ^designation[=].value = "CE-markering"
   * ^designation[+].language = #es
   * ^designation[=].value = "marcado CE"
+* #markUKCA "UKCA mark" "UK conformity assessed marking, indicating that the device is in conformity with the applicable requirements for the market of Great Britain"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "UKCA-Kennzeichnung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "marquage UKCA"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "UKCA-markering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marcado UKCA"
+* #markEAC "EAC mark" "Eurasian conformity marking, indicating that the product is in conformity with the technical regulations of the Eurasian Economic Union"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "EAC-Kennzeichnung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "marquage EAC"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "EAC-markering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marcado EAC"
+* #markEfup "environment-friendly use period mark" "marking indicating the period during which hazardous substances contained in electrical and electronic products will not leak or mutate under normal use (China RoHS)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kennzeichnung der umweltfreundlichen Nutzungsdauer"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "marquage de la période d'utilisation respectueuse de l'environnement"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "markering van de milieuvriendelijke gebruiksperiode"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marcado del periodo de uso respetuoso con el medio ambiente"
+* #markNrtl "NRTL certification mark" "safety certification mark of a Nationally Recognized Testing Laboratory (NRTL), indicating that the product has been tested and certified for the US and/or Canadian market"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "NRTL-Zertifizierungszeichen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "marque de certification NRTL"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "NRTL-certificeringsmerk"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marca de certificación NRTL"
+* #markCULus "cULus Listed mark" "certification mark of UL indicating that the product is listed for the US and Canadian market"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "cULus-Listed-Zeichen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "marque cULus Listed"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "cULus Listed-merk"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marca cULus Listed"
+* #markMET "MET mark" "certification mark of MET Laboratories indicating that the product is certified for the US and/or Canadian market"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "MET-Zeichen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "marque MET"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "MET-merk"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marca MET"
+* #markCSA "CSA mark" "certification mark of the CSA Group indicating that the product is certified for the Canadian and/or US market"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "CSA-Zeichen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "marque CSA"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "CSA-merk"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "marca CSA"
+* #certificationInfo "certification information" "information accompanying a certification mark (certified product category, certification number, applied standards)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Zertifizierungsinformation"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "informations de certification"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "certificeringsinformatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información de certificación"
 * #statement "statement" "any kind of a statement"
   * ^designation[+].language = #de
   * ^designation[=].value = "Aussage"
@@ -1742,6 +2075,33 @@ Description: """
   * ^designation[=].value = "rechtvaardiging"
   * ^designation[+].language = #es
   * ^designation[=].value = "justificación"
+* #precautionaryStatement "precautionary statement" "phrase describing recommended measures to minimise or prevent adverse effects resulting from exposure to a hazardous substance or mixture (P statement)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Sicherheitshinweis"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "conseil de prudence"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "voorzorgsmaatregel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "consejo de prudencia"
+* #hazardStatement "hazard statement" "phrase assigned to a hazard class and category that describes the nature of the hazards of a hazardous substance or mixture (H statement)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Gefahrenhinweis"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "mention de danger"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "gevarenaanduiding"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "indicación de peligro"
+* #signalWord "signal word" "word that indicates the relative level of severity of hazards ('Danger' or 'Warning')"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Signalwort"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "mention d'avertissement"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "signaalwoord"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "palabra de advertencia"
 * #compatibilityStatement "compatibility statement" "statement of compatibility"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kompatibilitätserklärung"
@@ -1958,6 +2318,33 @@ Description: """
   * ^designation[=].value = "liter"
   * ^designation[+].language = #es
   * ^designation[=].value = "litro"
+* #unitMass "units of mass" "units for measuring a mass"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Masseeinheiten"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "unités de masse"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "massa-eenheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "unidades de masa"
+* #unitG "g" "gram"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Gramm"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "gramme"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "gram"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "gramo"
+* #unitKg "kg" "kilogram"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kilogramm"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "kilogramme"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "kilogram"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "kilogramo"
 * #unitVoltage "units of voltage" "units for measuring an electric voltage"
   * ^designation[+].language = #de
   * ^designation[=].value = "Spannungseinheiten"
@@ -1980,6 +2367,87 @@ Description: """
   
 // ======================= DATA TYPES ==========================================
 
+* #unitTemperature "units of temperature" "units for measuring a temperature"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Temperatureinheiten"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "unités de température"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "temperatuureenheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "unidades de temperatura"
+* #unitCel "°C" "degree Celsius"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Grad Celsius"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "degré Celsius"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "graad Celsius"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "grado Celsius"
+* #unitCurrent "units of electric current" "units for measuring an electric current"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Einheiten der elektrischen Stromstärke"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "unités de courant électrique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "eenheden van elektrische stroom"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "unidades de corriente eléctrica"
+* #unitA "A" "ampere"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Ampere"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "ampère"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "ampère"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "amperio"
+* #unitFrequency "units of frequency" "units for measuring a frequency"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Frequenzeinheiten"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "unités de fréquence"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "frequentie-eenheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "unidades de frecuencia"
+* #unitHz "Hz" "hertz"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Hertz"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "hertz"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "hertz"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "hercio"
+* #unitPower "units of power" "units for measuring an electric power"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Leistungseinheiten"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "unités de puissance"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "vermogenseenheden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "unidades de potencia"
+* #unitW "W" "watt"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Watt"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "watt"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "watt"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "vatio"
+* #unitVA "VA" "volt-ampere"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Voltampere"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "voltampère"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "voltampère"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "voltamperio"
 * #dataType "data type" "data types helping to specify details of data elements"
   * ^designation[+].language = #de
   * ^designation[=].value = "Datentyp"
@@ -2070,6 +2538,15 @@ Description: """
   * ^designation[=].value = "volume"
   * ^designation[+].language = #es
   * ^designation[=].value = "volumen"
+* #DTmass "mass" "mass (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Masse"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "masse"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "massa"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "masa"
 * #DTvoltage "voltage" "electric voltage (value + unit)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Spannung"
@@ -2079,6 +2556,60 @@ Description: """
   * ^designation[=].value = "spanning"
   * ^designation[+].language = #es
   * ^designation[=].value = "tensión"
+* #DTtemperature "temperature" "temperature (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Temperatur"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "température"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "temperatuur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "temperatura"
+* #DTconcentration "concentration" "concentration (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Konzentration"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "concentration"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "concentratie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "concentración"
+* #DTcurrent "electric current" "electric current (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "elektrische Stromstärke"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "courant électrique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "elektrische stroom"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "corriente eléctrica"
+* #DTsize "size" "physical dimensions of an object, e.g. diameter x length (values + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Größe"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "taille"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "afmeting"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tamaño"
+* #DTfrequency "frequency" "frequency (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Frequenz"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "fréquence"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "frequentie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "frecuencia"
+* #DTpower "power" "electric power (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Leistung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "puissance"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "vermogen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "potencia"
 * #DTportion "portion"
   * ^designation[+].language = #de
   * ^designation[=].value = "Portion"
@@ -2524,7 +3055,16 @@ Description: """
   * ^designation[=].value = "uitsluitend voor klinisch onderzoek"
   * ^designation[+].language = #es
   * ^designation[=].value = "exclusivamente para investigación clínica"
-* #inVitroDiagnosticsUse "for in-vitro diagnostics use"
+* #refurbished "refurbished" "the device has been fully refurbished (true) or not (false)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "aufbereitet"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "remis à neuf"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "gereviseerd"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reacondicionado"
+* #inVitroDiagnosticsUse "for in-vitro diagnostics use" "the device is intended for in vitro diagnostic use (true) or not (false)"
   * ^designation[+].language = #de
   * ^designation[=].value = "zur In-vitro-Diagnostik"
   * ^designation[+].language = #fr
@@ -2704,6 +3244,105 @@ Description: """
   * ^designation[=].value = "hulpmiddel uitsluitend op voorschrift"
   * ^designation[+].language = #es
   * ^designation[=].value = "producto sujeto a prescripción"
+* #fuseRatedCurrent "rated current" "rated current of a fuse (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Bemessungsstrom"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "courant assigné"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "nominale stroom"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "corriente nominal"
+* #fuseRatedVoltage "rated voltage" "rated voltage of a fuse (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Bemessungsspannung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "tension assignée"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "nominale spanning"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tensión nominal"
+* #fuseCharacteristic "breaking characteristic" "time-current characteristic of a fuse (e.g. time-lag or fast-acting)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Auslösecharakteristik"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "caractéristique de fusion"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "smeltkarakteristiek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "característica de fusión"
+* #fuseSize "fuse size" "physical dimensions of a fuse (e.g. 5 x 20 mm)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Sicherungsgröße"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "dimensions du fusible"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "zekeringafmeting"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tamaño del fusible"
+* #electricalDanger "electrical danger" "the product bears a warning for electrical danger, i.e. dangerous voltage (true) or not (false)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "elektrische Gefahr"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "danger électrique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "elektrisch gevaar"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "peligro eléctrico"
+* #protectFromLight "protect from light" "the product must be protected from light (true) or not (false)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "vor Licht schützen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "protéger de la lumière"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "beschermen tegen licht"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "proteger de la luz"
+* #concentration "concentration" "concentration of a substance (e.g. the active ingredient or analyte) in the product (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Konzentration"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "concentration"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "concentratie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "concentración"
+* #inputFrequency "input frequency" "rated frequency of the supply mains (value + unit), e.g. 50/60 Hz"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Eingangsfrequenz"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "fréquence d'entrée"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "ingangsfrequentie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "frecuencia de entrada"
+* #inputCurrent "input current" "rated input current (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Eingangsstrom"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "courant d'entrée"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "ingangsstroom"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "corriente de entrada"
+* #inputPower "input power" "rated power input (value + unit)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Eingangsleistung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "puissance d'entrée"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "ingangsvermogen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "potencia de entrada"
+* #currentType "type of current" "type of the electric current of the supply (alternating, direct or both)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Stromart"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "type de courant"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "stroomsoort"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tipo de corriente"
 * #inputVoltage "input voltage" "input voltage"
   * ^designation[+].language = #de
   * ^designation[=].value = "Eingangsspannung"
@@ -2761,6 +3400,15 @@ Description: """
   * ^designation[=].value = "PARTIJNUMMER"
   * ^designation[+].language = #es
   * ^designation[=].value = "NÚMERO DE LOTE"
+* #suffixRefurbished "R" "catalog number suffix indicating a refurbished device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "R"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "R"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "R"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "R"
 * #txtSerialNumber "SERIAL NUMBER"
   * ^designation[+].language = #de
   * ^designation[=].value = "SERIENNUMMER"
@@ -2770,6 +3418,15 @@ Description: """
   * ^designation[=].value = "SERIENUMMER"
   * ^designation[+].language = #es
   * ^designation[=].value = "NÚMERO DE SERIE"
+* #txtRxOnly "Rx only" "US prescription statement: the device is restricted to sale by or on the order of a licensed practitioner"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Rx only"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "Rx only"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "Rx only"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "Rx only"
 * #txtExclusively4ClinicalUse "exclusively for clinical use"
   * ^designation[+].language = #de
   * ^designation[=].value = "auschließlich für klinische Nutzung"
@@ -2788,6 +3445,24 @@ Description: """
   * ^designation[=].value = "uitsluitend voor klinisch onderzoek"
   * ^designation[+].language = #es
   * ^designation[=].value = "exclusivamente para investigación clínica"
+* #txtDisconnectPowerBeforeChangingFuse "DISCONNECT POWER BEFORE CHANGING THE FUSE."
+  * ^designation[+].language = #de
+  * ^designation[=].value = "VOR DEM AUSTAUSCH DER SICHERUNG STROMVERSORGUNG TRENNEN."
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "COUPER LE COURANT AVANT DE REMPLACER LE FUSIBLE."
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "SCHAKEL DE STROOM UIT VOORDAT U DE ZEKERING VERVANGT."
+  * ^designation[+].language = #es
+  * ^designation[=].value = "DESCONECTE LA ALIMENTACIÓN ANTES DE CAMBIAR EL FUSIBLE."
+* #txtReplaceOnlyWithSameFuse "WARNING - FOR CONTINUED PROTECTION AGAINST RISK OF FIRE, REPLACE ONLY WITH FUSE OF THE SPECIFIED TYPE AND CURRENT RATING."
+  * ^designation[+].language = #de
+  * ^designation[=].value = "WARNUNG - ZUM DAUERHAFTEN SCHUTZ VOR BRANDGEFAHR NUR DURCH SICHERUNGEN DES ANGEGEBENEN TYPS UND NENNSTROMS ERSETZEN."
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "ATTENTION - POUR EVITER TOUT RISQUE D'INCENDIE, UTILISER UNIQUEMENT DES FUSIBLES DE MEME TYPE ET DE MEME VALEUR."
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "WAARSCHUWING - VOOR BLIJVENDE BESCHERMING TEGEN BRANDGEVAAR ALLEEN VERVANGEN DOOR ZEKERINGEN VAN HET OPGEGEVEN TYPE EN DE OPGEGEVEN STROOMSTERKTE."
+  * ^designation[+].language = #es
+  * ^designation[=].value = "ADVERTENCIA - PARA UNA PROTECCIÓN CONTINUA CONTRA EL RIESGO DE INCENDIO, SUSTITUIR ÚNICAMENTE POR FUSIBLES DEL TIPO Y CORRIENTE NOMINAL ESPECIFICADOS."
 * #quantityValue "numeric values" "fixed numeric values (value + unit)"
   * ^designation[+].language = #de
   * ^designation[=].value = "numerische Werte"
@@ -2833,6 +3508,15 @@ Description: """
   * ^designation[=].value = "200 V"
   * ^designation[+].language = #es
   * ^designation[=].value = "200 V"
+* #voltage220V "220 V" "nominal voltage of 220 volts"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "220 V"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "220 V"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "220 V"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "220 V"
 * #voltage240V "240 V" "nominal voltage of 240 volts"
   * ^designation[+].language = #de
   * ^designation[=].value = "240 V"
@@ -2882,6 +3566,15 @@ Description: """
   * ^designation[=].value = "waarschuwing"
   * ^designation[+].language = #es
   * ^designation[=].value = "advertencia"
+* #electricalWarning "electrical warning" "warning about electrical hazards (e.g. electric shock) and the precautions to avoid them"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "elektrische Warnung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "avertissement électrique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "elektrische waarschuwing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "advertencia eléctrica"
 * #precaution "pre-caution"
   * ^designation[+].language = #de
   * ^designation[=].value = "Vorsichtsmaßnahme"
@@ -2900,6 +3593,69 @@ Description: """
   * ^designation[=].value = "contra-indicatie"
   * ^designation[+].language = #es
   * ^designation[=].value = "contraindicación"
+* #fuseCharacteristicType "fuse breaking characteristics" "types of time-current characteristics of fuses"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Auslösecharakteristiken von Sicherungen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "caractéristiques de fusion des fusibles"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "smeltkarakteristieken van zekeringen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "características de fusión de fusibles"
+* #fuseTimeLag "T (time-lag)" "time-lag (slow-blow) fuse"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "T (träge)"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "T (temporisé)"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "T (traag)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "T (retardado)"
+* #fuseFastActing "F (fast-acting)" "fast-acting fuse"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "F (flink)"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "F (rapide)"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "F (snel)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "F (rápido)"
+* #currentTypeCode "types of current" "types of electric current (alternating, direct or both)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Stromarten"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "types de courant"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "stroomsoorten"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "tipos de corriente"
+* #alternatingCurrent "AC" "alternating current"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "AC (Wechselstrom)"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "AC (courant alternatif)"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "AC (wisselstroom)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "CA (corriente alterna)"
+* #directCurrent "DC" "direct current"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "DC (Gleichstrom)"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "DC (courant continu)"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "DC (gelijkstroom)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "CC (corriente continua)"
+* #alternatingDirectCurrent "AC/DC" "both direct and alternating current"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "AC/DC (Gleich- und Wechselstrom)"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "AC/DC (courant continu et alternatif)"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "AC/DC (gelijk- en wisselstroom)"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "CA/CC (corriente continua y alterna)"
 * #purposeType "type of purpose"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zweck"
@@ -3044,7 +3800,7 @@ Description: """
   * ^designation[=].value = "ondersteunen van een fysiologisch proces"
   * ^designation[+].language = #es
   * ^designation[=].value = "soporte de un proceso fisiológico"
-* #deviceFamily "device family"
+* #deviceFamily "device family" "group of devices of the same manufacturer with the same basic design and intended purpose"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktfamilie"
   * ^designation[+].language = #fr
@@ -3053,6 +3809,15 @@ Description: """
   * ^designation[=].value = "productfamilie"
   * ^designation[+].language = #es
   * ^designation[=].value = "familia de productos"
+* #certifiedProductCategory "certified product category" "product category under which the product has been certified by the certification body"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "zertifizierte Produktkategorie"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "catégorie de produit certifiée"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "gecertificeerde productcategorie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "categoría de producto certificada"
 * #deviceClass "class of device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktklasse"
@@ -3134,6 +3899,24 @@ Description: """
   * ^designation[=].value = "IVD"
   * ^designation[+].language = #es
   * ^designation[=].value = "PSDIV"
+* #ivdReagent "IVD reagent" "in vitro diagnostic medical device that is a reagent, reagent product, calibrator, control material or kit"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "IVD-Reagenz"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "réactif DIV"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "IVD-reagens"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reactivo para DIV"
+* #ivdInstrument "IVD instrument" "in vitro diagnostic medical device that is an instrument, apparatus, piece of equipment or system"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "IVD-Gerät"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "instrument DIV"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "IVD-instrument"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "instrumento para DIV"
 * #edocumentationCarrier "carrier of e-documentation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Träger der elektronischen Dokumentation"
@@ -3467,6 +4250,33 @@ Description: """
   * ^designation[=].value = "opleiding"
   * ^designation[+].language = #es
   * ^designation[=].value = "educación"
+* #requirementCondition "requirement condition" "condition under which a requirement applies to an element (used with the property requiredIf)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Anforderungsbedingung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "condition d'exigence"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "vereistenvoorwaarde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "condición de requisito"
+* #manufacturerOutsideEU "manufacturer outside the EU" "the manufacturer is not established in a Member State of the European Union"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Hersteller außerhalb der EU"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "fabricant établi hors de l'UE"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "fabrikant buiten de EU"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "fabricante fuera de la UE"
+* #notifiedBodyInvolved "notified body involved" "a notified body is involved in the conformity assessment of the device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "benannte Stelle beteiligt"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "organisme notifié impliqué"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "aangemelde instantie betrokken"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "organismo notificado implicado"
 * #condition "condition" "condition(s) under which the medical devices can be operated"
   * ^designation[+].language = #de
   * ^designation[=].value = "Bedingung"
@@ -3557,7 +4367,7 @@ Description: """
   * ^designation[=].value = "magnetisch-veldomstandigheden"
   * ^designation[+].language = #es
   * ^designation[=].value = "condiciones de campo magnético"
-* #lightningCondition "lightning condition"
+* #lightingCondition "lighting condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Beleuchtung"
   * ^designation[+].language = #fr
@@ -3611,7 +4421,7 @@ Description: """
   * ^designation[=].value = "drukomstandigheden"
   * ^designation[+].language = #es
   * ^designation[=].value = "condiciones de presión"
-* #temperatureCondition "temperature condition"
+* #temperatureCondition "temperature condition" "temperature range (lower and/or upper limit) within which the product must be kept"
   * ^designation[+].language = #de
   * ^designation[=].value = "Temperaturbedingung"
   * ^designation[+].language = #fr
@@ -3620,6 +4430,24 @@ Description: """
   * ^designation[=].value = "temperatuuromstandigheden"
   * ^designation[+].language = #es
   * ^designation[=].value = "condiciones de temperatura"
+* #temperatureMin "minimum temperature" "lower limit of the temperature range"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Mindesttemperatur"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "température minimale"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "minimumtemperatuur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "temperatura mínima"
+* #temperatureMax "maximum temperature" "upper limit of the temperature range"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Höchsttemperatur"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "température maximale"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "maximumtemperatuur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "temperatura máxima"
 * #humidityCondition "humidity condition"
   * ^designation[+].language = #de
   * ^designation[=].value = "Feuchtigkeitsbedingung"
@@ -4142,6 +4970,15 @@ Description: """
   * ^designation[=].value = "W001"
   * ^designation[+].language = #es
   * ^designation[=].value = "W001"
+* #symbolIso7010-W012 "W012" "safety sign ISO 7010: W012 (warning; electricity)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "W012"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "W012"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "W012"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "W012"
 * #symbolIso15223 "iso 15223"
   * ^designation[+].language = #de
   * ^designation[=].value = "ISO 15223"
@@ -4205,15 +5042,33 @@ Description: """
   * ^designation[=].value = "5.1.7: serienummer"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.1.7: número de serie"
-* #symbolIso15223-5.1.12 "5.1.12: authorized representative" "symbol 5.1.12 from ISO 15223: authorized representative"
+* #symbolIso15223-5.1.8 "5.1.8: importer" "symbol 5.1.8 from ISO 15223: importer"
   * ^designation[+].language = #de
-  * ^designation[=].value = "5.1.12: Bevollmächtigter"
+  * ^designation[=].value = "5.1.8: Importeur"
   * ^designation[+].language = #fr
-  * ^designation[=].value = "5.1.12 : mandataire"
+  * ^designation[=].value = "5.1.8 : importateur"
   * ^designation[+].language = #nl
-  * ^designation[=].value = "5.1.12: gemachtigde"
+  * ^designation[=].value = "5.1.8: importeur"
   * ^designation[+].language = #es
-  * ^designation[=].value = "5.1.12: representante autorizado"
+  * ^designation[=].value = "5.1.8: importador"
+* #symbolIso15223-5.1.11 "5.1.11: country of manufacture" "symbol 5.1.11 from ISO 15223: country of manufacture"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.1.11: Herstellungsland"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.1.11 : pays de fabrication"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.1.11: land van vervaardiging"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.11: país de fabricación"
+* #symbolIso15223-5.1.2 "5.1.2: authorized representative" "symbol 5.1.2 from ISO 15223: authorized representative"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.1.2: Bevollmächtigter"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.1.2 : mandataire"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.1.2: gemachtigde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.1.2: representante autorizado"
 * #symbolIso15223-5.2.1 "5.2.1" "symbol 5.2.1 from ISO 15223"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.2.1"
@@ -4277,6 +5132,15 @@ Description: """
   * ^designation[=].value = "5.2.10"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.2.10"
+* #symbolIso15223-5.3.2 "5.3.2: keep away from sunlight" "symbol 5.3.2 from ISO 15223: keep away from sunlight"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.3.2: vor Sonnenlicht schützen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.3.2 : conserver à l'abri de la lumière du soleil"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.3.2: buiten zonlicht houden"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.3.2: mantener alejado de la luz solar"
 * #symbolIso15223-5.3.4 "5.3.4: keep dry" "symbol 5.3.4 from ISO 15223: keep dry"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.3.4: trocken aufbewahren"
@@ -4286,6 +5150,15 @@ Description: """
   * ^designation[=].value = "5.3.4: droog houden"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.3.4: mantener seco"
+* #symbolIso15223-5.3.5 "5.3.5: lower limit of temperature" "symbol 5.3.5 from ISO 15223: lower limit of temperature"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.3.5: untere Temperaturgrenze"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.3.5 : limite inférieure de température"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.3.5: ondergrens temperatuur"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.3.5: límite inferior de temperatura"
 * #symbolIso15223-5.3.6 "5.3.6: upper limit of temperature" "symbol 5.3.6 from ISO 15223: upper limit of temperature"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.3.6: obere Temperaturgrenze"
@@ -4295,6 +5168,15 @@ Description: """
   * ^designation[=].value = "5.3.6: bovengrens temperatuur"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.3.6: límite superior de temperatura"
+* #symbolIso15223-5.3.7 "5.3.7: temperature limit" "symbol 5.3.7 from ISO 15223: temperature limit"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.3.7: Temperaturbegrenzung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.3.7 : limite de température"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.3.7: temperatuurgrens"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.3.7: límite de temperatura"
 * #symbolIso15223-5.4.2 "5.4.2: do not re-use" "symbol 5.4.2 from ISO 15223: do not re-use"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.4.2: nicht wiederverwenden"
@@ -4394,6 +5276,24 @@ Description: """
   * ^designation[=].value = "5.4.12"
   * ^designation[+].language = #es
   * ^designation[=].value = "5.4.12"
+* #symbolIso15223-5.5.1 "5.5.1: in vitro diagnostic medical device" "symbol 5.5.1 from ISO 15223: in vitro diagnostic medical device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.5.1: In-vitro-Diagnostikum"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.5.1 : dispositif médical de diagnostic in vitro"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.5.1: medisch hulpmiddel voor in-vitrodiagnostiek"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.5.1: producto sanitario para diagnóstico in vitro"
+* #symbolIso15223-5.5.5 "5.5.5: contains sufficient for <n> tests" "symbol 5.5.5 from ISO 15223: contains sufficient for <n> tests"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5.5.5: Inhalt ausreichend für <n> Prüfungen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5.5.5 : contenu suffisant pour <n> tests"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5.5.5: voldoende voor <n> testen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5.5.5: contenido suficiente para <n> ensayos"
 * #symbolIso15223-5.7.10 "5.7.10" "symbol 5.7.10 from ISO 15223: UDI carrier"
   * ^designation[+].language = #de
   * ^designation[=].value = "5.7.10"
@@ -4421,6 +5321,42 @@ Description: """
   * ^designation[=].value = "IEC 60417"
   * ^designation[+].language = #es
   * ^designation[=].value = "IEC 60417"
+* #symbolIec60417-5016 "5016: fuse" "symbol 5016 from IEC 60417: fuse"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5016: Sicherung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5016 : fusible"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5016: zekering"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5016: fusible"
+* #symbolIec60417-5031 "5031: direct current" "symbol 5031 from IEC 60417: direct current"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5031: Gleichstrom"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5031 : courant continu"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5031: gelijkstroom"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5031: corriente continua"
+* #symbolIec60417-5032 "5032: alternating current" "symbol 5032 from IEC 60417: alternating current"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5032: Wechselstrom"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5032 : courant alternatif"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5032: wisselstroom"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5032: corriente alterna"
+* #symbolIec60417-5033 "5033: both direct and alternating current" "symbol 5033 from IEC 60417: both direct and alternating current"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "5033: Gleich- und Wechselstrom"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "5033 : courant continu et alternatif"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "5033: gelijk- en wisselstroom"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "5033: corriente continua y alterna"
 * #symbolIec60417-6050 "6050" "symbol 6050 from IEC 60417"
   * ^designation[+].language = #de
   * ^designation[=].value = "6050"
@@ -5001,7 +5937,7 @@ Description: """
   * ^designation[=].value = "actoren"
   * ^designation[+].language = #es
   * ^designation[=].value = "actores"
-* #manufacturer "manufacturer" "organization that produces the product"
+* #manufacturer "manufacturer" "natural or legal person who manufactures or fully refurbishes a device or has a device designed, manufactured or fully refurbished, and markets that device under its name or trademark"
   * ^designation[+].language = #de
   * ^designation[=].value = "Hersteller"
   * ^designation[+].language = #fr
@@ -5037,6 +5973,15 @@ Description: """
   * ^designation[=].value = "producent"
   * ^designation[+].language = #es
   * ^designation[=].value = "productor"
+* #manufacturingSite "manufacturing site" "facility (organization and location) where the product is actually manufactured, if different from the legal manufacturer"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Herstellungsstätte"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "site de fabrication"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "productielocatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "centro de fabricación"
 * #packagingProducer "packaging producer"
   * ^designation[+].language = #de
   * ^designation[=].value = "Verpacker"
@@ -5077,6 +6022,15 @@ Description: """
   * ^designation[=].value = "adres van de fabrikant"
   * ^designation[+].language = #es
   * ^designation[=].value = "dirección del fabricante"
+* #authorizedRepresentativeAddress "authorized representative address" "address (registered place of business) of the authorized representative"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Adresse des Bevollmächtigten"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "adresse du mandataire"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "adres van de gemachtigde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "dirección del representante autorizado"
 * #electronicInstruction "electronic instruction"
   * ^designation[+].language = #de
   * ^designation[=].value = "elektronische Anweisung"
@@ -5122,7 +6076,7 @@ Description: """
   * ^designation[=].value = "gemachtigde"
   * ^designation[+].language = #es
   * ^designation[=].value = "representante autorizado"
-* #countryOfOrigin "country of origin"
+* #countryOfOrigin "country of origin" "country in which the product was manufactured (country of manufacture)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Ursprungsland"
   * ^designation[+].language = #fr
@@ -5131,6 +6085,15 @@ Description: """
   * ^designation[=].value = "land van oorsprong"
   * ^designation[+].language = #es
   * ^designation[=].value = "país de origen"
+* #labelProductName "product name on label" "name of the product as printed on the label, possibly shortened and combined with other information (e.g. number of tests)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Produktname auf dem Etikett"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "nom du produit sur l'étiquette"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "productnaam op het etiket"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre del producto en la etiqueta"
 * #labelModelNumber "model number on label" "model number on a label"
   * ^designation[+].language = #de
   * ^designation[=].value = "Modellnummer auf dem Etikett"
@@ -5149,6 +6112,15 @@ Description: """
   * ^designation[=].value = "hybride etiket"
   * ^designation[+].language = #es
   * ^designation[=].value = "etiqueta híbrida"
+* #manufacturingSiteAddress "manufacturing site address" "address of the manufacturing site"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Adresse der Herstellungsstätte"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "adresse du site de fabrication"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "adres van de productielocatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "dirección del centro de fabricación"
 * #registeredPlaceOfBusiness "registered place of business" "what is the manufacturer registered address"
   * ^designation[+].language = #de
   * ^designation[=].value = "registrierte Geschäftsadresse"

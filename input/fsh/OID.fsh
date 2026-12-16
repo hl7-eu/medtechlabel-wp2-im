@@ -48,6 +48,7 @@ Description: "**OID**s used in this IG"
 * #1.2.3.4.5.6.7.8.9.28 "EMDN categories" "code system: categories of the European Medical Device Nomenclature"
 * #1.2.3.4.5.6.7.8.9.29 "EMDN" "code system: European Medical Device Nomenclature"
 * #1.2.3.4.5.6.7.8.9.30 "data type ontology" "code system supplement: ontology for data types of the digital label elements"
+* #1.2.3.4.5.6.7.8.9.31 "value ontology" "code system supplement: ontology for fixed values (texts and numeric values) of the digital label elements"
 * #1.2.3.4.5.6.7.8.9.1000 "auto-assign OIDs" "root for automatically assigned OIDs"
 
 //Value Sets
@@ -67,6 +68,7 @@ Description: "**OID**s used in this IG"
 * #1.2.3.4.5.6.7.8.10.28 "EMDN categories" "value set: all categories of the European Medical Device Nomenclature"
 * #1.2.3.4.5.6.7.8.10.29 "EMDN" "value set: all terms of the European Medical Device Nomenclature"
 * #1.2.3.4.5.6.7.8.10.30 "data type ontology" "value set: data types of the digital label elements"
+* #1.2.3.4.5.6.7.8.10.31 "value ontology" "value set: fixed values (texts and numeric values) of the digital label elements"
 * #1.2.3.4.5.6.7.8.10.50 "digital label elements: items for information model" "value set: digital label elements needed for the information model"
 * #1.2.3.4.5.6.7.8.10.51 "digital label elements: objects" "value set: digital label elements that are objects"
 * #1.2.3.4.5.6.7.8.10.52 "digital label elements: pre-coordinated concepts" "value set: pre-coordinated digital label elements"
@@ -76,6 +78,7 @@ Description: "**OID**s used in this IG"
 * #1.2.3.4.5.6.7.8.10.56 "digital label elements: properties" "value set: properties for digital label elements"
 * #1.2.3.4.5.6.7.8.10.57 "digital label elements: standards" "value set: standards used with digital label elements"
 * #1.2.3.4.5.6.7.8.10.58 "framework properties: ontology relationships" "value set: relationships (below 'ontology') used for building the ontology"
+* #1.2.3.4.5.6.7.8.10.59 "symbols: ISO 15223" "value set: all symbols from ISO 15223"
 
 //Documents
 //tbd

@@ -56,7 +56,6 @@ the following ones need further examination and modelling:
 
 * P1-003: what shall the symbol represent?
 * P1-004: what is a UDI-carrier?
-* is "marking" and "markingInformation" the same?
 * P1-022: single-use devices can be reprocessed?
 * P1-034: analyse!!!
 * P1-058: CSIRTS

@@ -52,6 +52,7 @@ For a relationship, the property *reverse relationship* names the relationship t
   * #numericValue "numeric value" "numeric value of a fixed value concept (to be combined with hasUnit)"
   * #chapter "chapter" "chapter where defined in standard"
   * #requirement "legal or standard" "where is the origin of this element? (Default is ISO 20417.)"
+  * #requiredIf "required if" "condition under which the element is required; refers to a concept describing the condition and applies together with the requirement(s) of the element"
   * #roleCategory "role category" "data element category"
 
 //for defining the general ontology

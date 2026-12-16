@@ -9,8 +9,8 @@ name: MedTechLabel
 title: MedTechLabel WP2 T2.2 Information Model
 description: WP2 T2.2 Information Model for Device Labeling (D2.2, M13)
 status: draft # draft | active | retired | unknown
-version: 0.5.8
-date: 2026-12-14
+version: 0.5.9
+date: 2026-12-16
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2026+
 releaseLabel: ci-build
@@ -55,7 +55,7 @@ pages:
   cooperation.md:
     title: WP Cooperation
   model.md:
-    title: Model
+    title: Modelling
     mindmap.md:
       title: Mindmap
     taxonomy.md:
@@ -80,6 +80,8 @@ pages:
     title: Implant Card
   implantleaflet.md:
     title: Implantation Leaflet
+  ifu.md:
+    title: Instructions for Use
   sscp.md:
     title: Summary of Safety and Clinical Performance
   glossary.md:
@@ -92,6 +94,8 @@ pages:
     title: Notation
   ip_statement.md:
     title: IP Statement
+  status.md:
+    title: Status
 
 #   implementation.xml:
 #   examples.xml:
@@ -129,7 +133,7 @@ menu:
   Home: index.html
   Framework: framework.html
   WP Cooperation: cooperation.html
-  Model:
+  Modelling:
     Mindmap: mindmap.html
     Taxonomy + Abstract Model: taxonomy.html
     Information Model: informationmodel.html
@@ -139,6 +143,7 @@ menu:
     Label: label.html
     Implant Card: implantcard.html
     Implantation Leaflet: implantleaflet.html
+    Instructions for Use: ifu.html
     Summary of Safety and Clinical Performance: sscp.html
   Glossary: glossary.html
   Artifacts: artifacts.html
@@ -146,6 +151,7 @@ menu:
     Notation: notation.html
     Generating the website: installation.html
     Terms: terms.html
+    Status: status.html
 
 # ╭───────────────────────────Less Common Implementation Guide Properties──────────────────────────╮
 # │  Uncomment the properties below to configure additional properties on the ImplementationGuide  │
@@ -232,6 +238,7 @@ groups:
     - CodeSystem/DigitalLabelElementOntology
     - CodeSystem/DigitalLabelElementPropertyOntology
     - CodeSystem/DigitalLabelElementDataTypeOntology
+    - CodeSystem/DigitalLabelElementValueOntology
     - CodeSystem/DigitalLabelElementTranslation
   GroupD:
     name: (ISO) Standards
@@ -247,6 +254,7 @@ groups:
     resources:
     - ConceptMap/DLE2ISO7000
     - ConceptMap/DLE2ISO7010
+    - ConceptMap/DLE2ISO15223
 
 #
 # The ImplementationGuide resource defines several other properties

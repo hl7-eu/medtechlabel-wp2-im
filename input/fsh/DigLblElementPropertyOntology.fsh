@@ -90,8 +90,18 @@ defines the ontology for properties.
   * ^property[=].valueCode = #DTboolean
 * #clinicalInvestigationOnly "for clinical investigation only"
   * ^property[+].code = #hasText
-  * ^property[=].valueCode = #txtExclusively4ClinicalUse
-* #inVitroDiagnosticsUse "for in-vitro diagnostics use"
+  * ^property[=].valueCode = #txtExclusively4ClinicalInvestigation
+* #inVitroDiagnosticsUse "for in-vitro diagnostics use" "the device is intended for in vitro diagnostic use (true) or not (false)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTboolean
+  * ^property[+].code = #hasSymbol
+  * ^property[=].valueCode = #symbolIso15223-5.5.1
+* #catalogNumberSuffix "catalog number suffix" "suffix appended to the catalog number to mark a variant of the base product"
+  * ^property[+].code = #hasValue
+  * ^property[=].valueCode = #suffixRefurbished
+* #refurbished "refurbished" "the device has been fully refurbished (true) or not (false)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTboolean
 * #calibrated "calibrated"
   * ^property[+].code = #hasDataType
   * ^property[=].valueCode = #DTboolean
@@ -136,12 +146,111 @@ defines the ontology for properties.
 * #prescriptionOnly "prescription only device" "the device may only be supplied or used on prescription (true) or without prescription (false)"
   * ^property[+].code = #hasDataType
   * ^property[=].valueCode = #DTboolean
+  * ^property[+].code = #hasText
+  * ^property[=].valueCode = #txtRxOnly
+* #protectFromLight "protect from light" "the product must be protected from light (true) or not (false)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTboolean
+  * ^property[+].code = #hasSymbol
+  * ^property[=].valueCode = #symbolIso15223-5.3.2
+* #fuseRatedCurrent "rated current" "rated current of a fuse (value + unit)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTcurrent
+* #fuseRatedVoltage "rated voltage" "rated voltage of a fuse (value + unit)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTvoltage
+* #fuseCharacteristic "breaking characteristic" "time-current characteristic of a fuse (e.g. time-lag or fast-acting)"
+  * ^property[+].code = #codesystem
+  * ^property[=].valueCode = #fuseCharacteristicType
+* #fuseSize "fuse size" "physical dimensions of a fuse (e.g. 5 x 20 mm)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTsize
+* #electricalDanger "electrical danger" "the product bears a warning for electrical danger, i.e. dangerous voltage (true) or not (false)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTboolean
+  * ^property[+].code = #hasSymbol
+  * ^property[=].valueCode = #symbolIso7010-W012
+* #concentration "concentration" "concentration of a substance (e.g. the active ingredient or analyte) in the product (value + unit)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTconcentration
+  * ^property[+].code = #hasFormat
+  * ^property[=].valueCode = #numericFormat
+* #numberOfTests "number of tests" "number of tests (determinations) the product is sufficient for"
+  * ^property[+].code = #hasFormat
+  * ^property[=].valueCode = #numericFormat
+  * ^property[+].code = #hasSymbol
+  * ^property[=].valueCode = #symbolIso15223-5.5.5
+* #netMass "net mass" "net content of the package expressed as mass (e.g. 500 g)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTmass
+  * ^property[+].code = #hasFormat
+  * ^property[=].valueCode = #numericFormat
+* #netVolume "net volume" "net content expressed as volume, per contained item if the package contains several items (e.g. 0.5 mL in 5 x 0.5 mL)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTvolume
+  * ^property[+].code = #hasFormat
+  * ^property[=].valueCode = #numericFormat
+* #volumeAfterReconstitution "volume after reconstitution" "volume of the product after reconstitution (e.g. of a lyophilised reagent)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTvolume
+  * ^property[+].code = #hasFormat
+  * ^property[=].valueCode = #numericFormat
+* #numberOfItems "number of items" "number of individual items (e.g. vials, bottles) contained in the package"
+  * ^property[+].code = #hasFormat
+  * ^property[=].valueCode = #numericFormat
+* #certificationNumber "certification number" "file, control or certificate number assigned by the certification body"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTidentifier
+* #certifiedProductCategory "certified product category" "product category under which the product has been certified by the certification body"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTstring
+* #appliedStandard "applied standard" "standard (incl. edition) against which the product has been tested or certified"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTstring
+* #moduleDesignation "module designation" "designation of a separately labelled unit or module of a device consisting of several units (e.g. Unit A, control module)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTstring
+* #serialNumberPrefix "serial number prefix" "fixed leading part of the serial number, identical for all devices of one model"
+  * ^property[+].code = #hasFormat
+  * ^property[=].valueCode = #stringFormat
+* #countryOfOrigin "country of origin" "country in which the product was manufactured (country of manufacture)"
+  * ^property[+].code = #codesystem
+  * ^property[=].valueCode = #countryCode
+  * ^property[+].code = #hasSymbol
+  * ^property[=].valueCode = #symbolIso15223-5.1.11
+* #physicalSize "physical size" "physical size of the medical device"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTsize
+* #height "height" "height"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTlength
+* #width "width" "width"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTlength
+* #depth "depth" "depth"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTlength
+* #diameter "diameter" "diameter of a round product or part of it (e.g. of a Petri dish)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTlength
 * #inputVoltage "input voltage" "input voltage"
   * insert InputVoltageProperties
 * #inputVoltageMin "min input voltage" "min input voltage"
   * insert InputVoltageProperties    // inherited from #inputVoltage
 * #inputVoltageMax "max input voltage" "max input voltage"
   * insert InputVoltageProperties    // inherited from #inputVoltage
+* #inputFrequency "input frequency" "rated frequency of the supply mains (value + unit), e.g. 50/60 Hz"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTfrequency
+* #inputCurrent "input current" "rated input current (value + unit)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTcurrent
+* #inputPower "input power" "rated power input (value + unit)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTpower
+* #currentType "type of current" "type of the electric current of the supply (alternating, direct or both)"
+  * ^property[+].code = #codesystem
+  * ^property[=].valueCode = #currentTypeCode
 
 
 
@@ -185,5 +294,7 @@ RuleSet: InputVoltageProperties
 * ^property[=].valueCode = #voltage120V
 * ^property[+].code = #hasValue
 * ^property[=].valueCode = #voltage200V
+* ^property[+].code = #hasValue
+* ^property[=].valueCode = #voltage220V
 * ^property[+].code = #hasValue
 * ^property[=].valueCode = #voltage240V

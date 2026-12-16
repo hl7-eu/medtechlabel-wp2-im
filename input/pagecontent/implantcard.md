@@ -1,3 +1,10 @@
+<style>
+table th {background: #1C5870}
+table th {color: #fff}
+table tr:nth-child(even) {background: #96d3ec}
+table tr:nth-child(odd) {background: #FFF}
+</style>
+
 
 The **Implant Card** has to follow the EUMDR requirements as listed below:
 

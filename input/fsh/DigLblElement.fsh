@@ -41,6 +41,11 @@ This list is also referred to as *digital label element library*.
 * ^property[=].description = "inactive"
 * ^property[=].type = #boolean
 
+* ^property[+].code = #notSelectable
+* ^property[=].uri = "http://hl7.org/fhir/concept-properties#notSelectable"
+* ^property[=].description = "grouping concept that is not to be selected as a value"
+* ^property[=].type = #boolean
+
 * ^property[+].code = #dleType
 * ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#dleType"
 * ^property[=].description = "what is the type of this element? This helps to create the information model."
@@ -61,16 +66,6 @@ This list is also referred to as *digital label element library*.
 * ^property[=].type = #code
 * ^property[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/codesystem-property-valueset"
 * ^property[=].extension[=].valueCanonical = "http://www.hl7europe.org/medtechlabel/ValueSet/ElementRoleCategory"
-
-* ^property[+].code = #hasUnit
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#hasUnit"
-* ^property[=].description = "unit of measurement (UCUM) of a numeric value"
-* ^property[=].type = #Coding
-
-* ^property[+].code = #numericValue
-* ^property[=].uri = "http://www.hl7europe.org/medtechlabel/CodeSystem/FrameworkProperty#numericValue"
-* ^property[=].description = "numeric value of a fixed value concept (to be combined with hasUnit)"
-* ^property[=].type = #decimal
 
 
 // ======================= OBJECTS ==========================================
@@ -116,6 +111,16 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #iso20417
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #en50419
+        * #fuse "fuse" "replaceable protective device that interrupts the electric circuit in case of overcurrent"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #kpiTable
+        * #circuitBreaker "circuit breaker" "resettable protective device that interrupts the electric circuit in case of overcurrent"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #kpiTable
         * #cover "cover" "removable or openable part of the product, behind which the marking may be placed"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #model
@@ -126,6 +131,11 @@ This list is also referred to as *digital label element library*.
           * ^property[=].valueCode = #model
           * ^property[+].code = #requirement
           * ^property[=].valueCode = #iso20417
+        * #module "module" "self-contained, separately labelled unit of a device consisting of several units (e.g. control module, culture module)"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #kpiTable
       * #accessory "accessory" "additional accompanying item to be used with the device"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #model
@@ -221,6 +231,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
       * #installationManual "installation manual" "manual describing the installation of the product"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #model
@@ -393,6 +405,9 @@ This list is also referred to as *digital label element library*.
       * #eumdr32 "sscp requirements" "requirements for the Summary of safety and clinical performance according to EU MDR 2017/745 Article 32"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
+      * #euclp "CLP requirements" "requirements according to Regulation (EC) No 1272/2008 (CLP) on classification, labelling and packaging of substances and mixtures"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
   * #purpose "purpose" "purpose of use"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -400,9 +415,18 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #iso20417
   * #pictogram "pictogram" "graphical representation of something"
     * ^property[+].code = #synonym
-    * ^property[=].valueCode = #synonym
+    * ^property[=].valueCode = #symbol
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * #hazardPictogram "hazard pictogram" "graphical composition including a symbol plus other graphic elements intended to convey specific information on the hazard concerned (GHS01 - GHS09)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "CLP Regulation (EC) No 1272/2008, Annex V (GHS01 - GHS09); definition based on CLP Article 2 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #euclp
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #icon "icon" "symbol or icon"
       * ^property[+].code = #synonym
       * ^property[=].valueCode = #symbol
@@ -413,6 +437,30 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * #patentInformation "patent information" "information on patents covering the product: patent numbers, pending patent applications, or a reference (URL) to a list of patents (virtual patent marking)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "mainly relevant for the US market (35 U.S.C. 287) (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #appliedStandard "applied standard" "standard (incl. edition) against which the product has been tested or certified"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #property
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #kitContents "kit contents" "list of the components contained in a kit, each with its name and quantity (e.g. 10 x 2 mL)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #ratedInput "rated input" "electrical ratings of the supply mains connection (voltage, frequency, current/power)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "IEC 60601-1 7.2.6 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #addtlInfo "additional information" "information provided in addition to other documentation"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -438,7 +486,7 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
-    * #markingInfo "marking" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
+    * #markingInfo "marking information" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
@@ -602,6 +650,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #criticalCharacteristic "critical characteristics" "critical characteristics"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -677,11 +727,25 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * #certificationNumber "certification number" "file, control or certificate number assigned by the certification body"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #property
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "e.g. UL control number, file number (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #catalogNumber "catalog number" "number in a catalog"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #catalogNumberSuffix "catalog number suffix" "suffix appended to the catalog number to mark a variant of the base product"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #property
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #productIdentifier "product identifier" "product identifier"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -717,6 +781,13 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #serialNumberPrefix "serial number prefix" "fixed leading part of the serial number, identical for all devices of one model"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #property
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #versionIdentifier "version identifier" "version identifier"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -732,6 +803,36 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #udiDi "UDI-DI" "device identifier: static part of the UDI, specific to a manufacturer and a device model or package level"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #udiPi "UDI-PI" "production identifier: variable part of the UDI identifying the unit of device production (e.g. lot or batch number, serial number, expiry date, manufacturing date)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #legal
+    * #gtin "GTIN" "Global Trade Item Number issued by GS1; can serve as UDI-DI if GS1 is the issuing entity"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #patentNumber "patent number" "number of a granted patent"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #patentApplicationNumber "patent application number" "number of a pending patent application (patent pending), e.g. a PCT application number"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #finishedProductReference "finished product reference" "catalog number of the finished product (sales unit) to which this separately labelled item belongs (e.g. a single tube of a multipack or kit)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #basicUdiDi "Basic UDI-DI" "primary identifier of a device model (device group) in the EUDAMED database"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -756,6 +857,11 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #en50419
+    * #labelPartNumber "label part number" "number identifying the label (artwork) itself, assigned by the manufacturer"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #symbolToIdentify "symbol to identify on a label" "what is the symbol used on a label to identify this product?"
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
@@ -785,6 +891,11 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #moduleDesignation "module designation" "designation of a separately labelled unit or module of a device consisting of several units (e.g. Unit A, control module)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #property
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #productName "product name" "name of the product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -799,6 +910,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #iso20417
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #en50419
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #tradeMark "trade mark" "trade mark for the product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -806,6 +919,11 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #legal
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #en50419
+    * #shortName "short name" "abbreviated name or code of the product (e.g. the test code of an assay)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
   * #address "address" "address and parts thereof"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -947,6 +1065,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #iso20417
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #en50419
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
       * #height "height" "height"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
@@ -960,23 +1080,121 @@ This list is also referred to as *digital label element library*.
       * #depth "depth" "depth"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+      * #diameter "diameter" "diameter of a round product or part of it (e.g. of a Petri dish)"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
     * #packagingSize "packaging size" "packaging size of the medical device in form of contained items"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
-  * #marking "marking" "marking"
+      * #numberOfTests "number of tests" "number of tests (determinations) the product is sufficient for"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+      * #netQuantity "net quantity" "amount of product contained in the package, expressed as mass or volume"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+        * #netMass "net mass" "net content of the package expressed as mass (e.g. 500 g)"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #kpiTable
+        * #netVolume "net volume" "net content expressed as volume, per contained item if the package contains several items (e.g. 0.5 mL in 5 x 0.5 mL)"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #kpiTable
+        * #volumeAfterReconstitution "volume after reconstitution" "volume of the product after reconstitution (e.g. of a lyophilised reagent)"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #kpiTable
+      * #numberOfItems "number of items" "number of individual items (e.g. vials, bottles) contained in the package"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+  * #marking "marking" "fact that a product bears a specific mark (e.g. CE mark) indicating conformity or another property"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
-    * ^property[+].code = #requirement
-    * ^property[=].valueCode = #en50419
-    * #markCE "CE mark" "mark with CE symbol"
+    * #markingEn50419 "marking (EN 50419)" "mark used in conjunction with the crossed-out wheeled bin (EN 50419)"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
+      * ^property[=].valueCode = #en50419
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #markCE "CE mark" "CE marking of conformity, indicating that the device is in conformity with the applicable requirements"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "definition: EU MDR 2017/745 Article 2 (43), Article 20 (please verify!)"
+      * ^property[+].code = #requirement
       * ^property[=].valueCode = #legal
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #markUKCA "UKCA mark" "UK conformity assessed marking, indicating that the device is in conformity with the applicable requirements for the market of Great Britain"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "UK MDR 2002 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #markEAC "EAC mark" "Eurasian conformity marking, indicating that the product is in conformity with the technical regulations of the Eurasian Economic Union"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "Eurasian Economic Union technical regulations (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #markEfup "environment-friendly use period mark" "marking indicating the period during which hazardous substances contained in electrical and electronic products will not leak or mutate under normal use (China RoHS)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "China RoHS, SJ/T 11364 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #markNrtl "NRTL certification mark" "safety certification mark of a Nationally Recognized Testing Laboratory (NRTL), indicating that the product has been tested and certified for the US and/or Canadian market"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "OSHA NRTL program (US), SCC accreditation (Canada) (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+      * #markCULus "cULus Listed mark" "certification mark of UL indicating that the product is listed for the US and Canadian market"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "please verify!"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+      * #markMET "MET mark" "certification mark of MET Laboratories indicating that the product is certified for the US and/or Canadian market"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "please verify!"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+      * #markCSA "CSA mark" "certification mark of the CSA Group indicating that the product is certified for the Canadian and/or US market"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "please verify!"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+    * #certificationInfo "certification information" "information accompanying a certification mark (certified product category, certification number, applied standards)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
   * #statement "statement" "any kind of a statement"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -987,6 +1205,31 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #precautionaryStatement "precautionary statement" "phrase describing recommended measures to minimise or prevent adverse effects resulting from exposure to a hazardous substance or mixture (P statement)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "codes and wording: CLP Regulation (EC) No 1272/2008, Annex IV (P codes, may be combined with '+'); definition based on CLP Article 2 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #euclp
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #hazardStatement "hazard statement" "phrase assigned to a hazard class and category that describes the nature of the hazards of a hazardous substance or mixture (H statement)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "codes and wording: CLP Regulation (EC) No 1272/2008, Annex III (H codes) and Annex II (EUH codes, supplemental hazard information), may be combined with '+'; definition based on CLP Article 2 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #euclp
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #signalWord "signal word" "word that indicates the relative level of severity of hazards ('Danger' or 'Warning')"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "CLP Regulation (EC) No 1272/2008, Article 20; definition based on CLP Article 2 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #euclp
     * #compatibilityStatement "compatibility statement" "statement of compatibility"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -1079,26 +1322,55 @@ This list is also referred to as *digital label element library*.
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
         * #unitMM "mm" "millimeter"
-        * #unitMM insert UnitConcept(mm, millimeter, iso20417)
+        * #unitMM insert UnitConcept(iso20417)
         * #unitCM "cm" "centimeter"
-        * #unitCM insert UnitConcept(cm, centimeter, iso20417)
+        * #unitCM insert UnitConcept(iso20417)
       * #unitVolume "units of volume" "units for measuring a volume"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
         * #unitML "mL" "milliliter"
-        * #unitML insert UnitConcept(mL, milliliter, iso20417)
+        * #unitML insert UnitConcept(iso20417)
         * #unitL "L" "liter"
-        * #unitL insert UnitConcept(L, liter, iso20417)
+        * #unitL insert UnitConcept(iso20417)
+      * #unitMass "units of mass" "units for measuring a mass"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * #unitG "g" "gram"
+        * #unitG insert UnitConcept(kpiTable)
+        * #unitKg "kg" "kilogram"
+        * #unitKg insert UnitConcept(kpiTable)
       * #unitVoltage "units of voltage" "units for measuring an electric voltage"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
         * #unitV "V" "volt"
-        * #unitV insert UnitConcept(V, volt, kpiTable)
+        * #unitV insert UnitConcept(kpiTable)
+      * #unitTemperature "units of temperature" "units for measuring a temperature"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * #unitCel "°C" "degree Celsius"
+        * #unitCel insert UnitConcept(kpiTable)
+      * #unitCurrent "units of electric current" "units for measuring an electric current"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * #unitA "A" "ampere"
+        * #unitA insert UnitConcept(kpiTable)
+      * #unitFrequency "units of frequency" "units for measuring a frequency"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * #unitHz "Hz" "hertz"
+        * #unitHz insert UnitConcept(kpiTable)
+      * #unitPower "units of power" "units for measuring an electric power"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * #unitW "W" "watt"
+        * #unitW insert UnitConcept(kpiTable)
+        * #unitVA "V.A" "volt-ampere"
+        * #unitVA insert UnitConcept(kpiTable)
   
 // ======================= DATA TYPES ==========================================
 
 * #dataType "data type" "data types helping to specify details of data elements"
-  * ^property[+].code = #inactive
+  * ^property[+].code = #notSelectable
   * ^property[=].valueBoolean = true
   * ^property[+].code = #dleType
   * ^property[=].valueCode = #abstract
@@ -1147,7 +1419,42 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #datatype
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #DTmass "mass" "mass (value + unit)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #datatype
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #DTvoltage "voltage" "electric voltage (value + unit)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #datatype
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #DTtemperature "temperature" "temperature (value + unit)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #datatype
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #DTconcentration "concentration" "concentration (value + unit)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #datatype
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #DTcurrent "electric current" "electric current (value + unit)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #datatype
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #DTsize "size" "physical dimensions of an object, e.g. diameter x length (values + unit)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #datatype
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #DTfrequency "frequency" "frequency (value + unit)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #datatype
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #DTpower "power" "electric power (value + unit)"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #datatype
       * ^property[+].code = #requirement
@@ -1227,7 +1534,7 @@ This list is also referred to as *digital label element library*.
 // ======================= PROCEDURES ==========================================
 
 * #procedure "procedure" "procedure to perform when handling the product"
-  * ^property[+].code = #inactive
+  * ^property[+].code = #notSelectable
   * ^property[=].valueBoolean = true
   * ^property[+].code = #dleType
   * ^property[=].valueCode = #abstract
@@ -1392,7 +1699,7 @@ This list is also referred to as *digital label element library*.
 // ======================= PROPERTIES ==========================================
 
 * #property "special property values" "list of properties that can be assigned to the medical device or attributes"
-  * ^property[+].code = #inactive
+  * ^property[+].code = #notSelectable
   * ^property[=].valueBoolean = true
   * ^property[+].code = #dleType
   * ^property[=].valueCode = #abstract
@@ -1423,11 +1730,20 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #property
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #legal
-  * #inVitroDiagnosticsUse "for in-vitro diagnostics use"
+  * #inVitroDiagnosticsUse "for in-vitro diagnostics use" "the device is intended for in vitro diagnostic use (true) or not (false)"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #property
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #legal
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #refurbished "refurbished" "the device has been fully refurbished (true) or not (false)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "definition: EU MDR 2017/745 Article 2 (31) (please verify!)"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #calibrated "calibrated"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #property
@@ -1532,10 +1848,53 @@ This list is also referred to as *digital label element library*.
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #legal
     * ^property[+].code = #comment
-    * ^property[=].valueString = "Implementing Regulation (EU) 2021/2226 Article 3 (b)"
+    * ^property[=].valueString = "Implementing Regulation (EU) 2021/2226 Article 3 (b); US: 21 CFR 801.109, \"Rx only\" (please verify!)"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #protectFromLight "protect from light" "the product must be protected from light (true) or not (false)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #fuseRatedCurrent "rated current" "rated current of a fuse (value + unit)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #fuseRatedVoltage "rated voltage" "rated voltage of a fuse (value + unit)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #fuseCharacteristic "breaking characteristic" "time-current characteristic of a fuse (e.g. time-lag or fast-acting)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "IEC 60127 (please verify!)"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #fuseSize "fuse size" "physical dimensions of a fuse (e.g. 5 x 20 mm)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "dimensions in mm, e.g. 5 x 20"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #electricalDanger "electrical danger" "the product bears a warning for electrical danger, i.e. dangerous voltage (true) or not (false)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #concentration "concentration" "concentration of a substance (e.g. the active ingredient or analyte) in the product (value + unit)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #inputVoltage "input voltage" "input voltage"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #property
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "range (e.g. 100-240 V, see min/max) or list of values (e.g. 100/120 V)"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #kpiTable
     * #inputVoltageMin "min input voltage" "min input voltage"
@@ -1548,6 +1907,26 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #property
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #kpiTable
+  * #inputFrequency "input frequency" "rated frequency of the supply mains (value + unit), e.g. 50/60 Hz"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #inputCurrent "input current" "rated input current (value + unit)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #inputPower "input power" "rated power input (value + unit)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #currentType "type of current" "type of the electric current of the supply (alternating, direct or both)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
 
 // ======================= VALUES (TEXTS + NUMERIC VALUES) ==========================================
 
@@ -1569,6 +1948,20 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #text
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #suffixRefurbished "R" "catalog number suffix indicating a refurbished device"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #text
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "manufacturer-specific convention; also as \"[R]\" in the product name on the label (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #txtRxOnly "Rx only" "US prescription statement: the device is restricted to sale by or on the order of a licensed practitioner"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #text
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "US: 21 CFR 801.109 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #txtExclusively4ClinicalUse "exclusively for clinical use"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #text
@@ -1579,6 +1972,16 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #text
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #txtDisconnectPowerBeforeChangingFuse "DISCONNECT POWER BEFORE CHANGING THE FUSE."
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #text
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #txtReplaceOnlyWithSameFuse "WARNING - FOR CONTINUED PROTECTION AGAINST RISK OF FIRE, REPLACE ONLY WITH FUSE OF THE SPECIFIED TYPE AND CURRENT RATING."
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #text
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
   * #quantityValue "numeric values" "fixed numeric values (value + unit)"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #abstract
@@ -1586,19 +1989,21 @@ This list is also referred to as *digital label element library*.
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
       * #voltage100V "100 V" "nominal voltage of 100 volts"
-      * #voltage100V insert NominalVoltageValue(100)
+      * #voltage100V insert NominalVoltageConcept
       * #voltage120V "120 V" "nominal voltage of 120 volts"
-      * #voltage120V insert NominalVoltageValue(120)
+      * #voltage120V insert NominalVoltageConcept
       * #voltage200V "200 V" "nominal voltage of 200 volts"
-      * #voltage200V insert NominalVoltageValue(200)
+      * #voltage200V insert NominalVoltageConcept
+      * #voltage220V "220 V" "nominal voltage of 220 volts"
+      * #voltage220V insert NominalVoltageConcept
       * #voltage240V "240 V" "nominal voltage of 240 volts"
-      * #voltage240V insert NominalVoltageValue(240)
+      * #voltage240V insert NominalVoltageConcept
 	
 	
 // ======================= CODESYSTEMS + CODES ==========================================
 	
 * #codesystem "special codes/values" "probably codes or values to select from; they must be separated into distinct code systems"
-  * ^property[+].code = #inactive
+  * ^property[+].code = #notSelectable
   * ^property[=].valueBoolean = true
   * ^property[+].code = #dleType
   * ^property[=].valueCode = #abstract
@@ -1617,6 +2022,11 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * #electricalWarning "electrical warning" "warning about electrical hazards (e.g. electric shock) and the precautions to avoid them"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
     * #precaution "pre-caution"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
@@ -1627,6 +2037,43 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+  * #fuseCharacteristicType "fuse breaking characteristics" "types of time-current characteristics of fuses"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #codesystem
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "IEC 60127 (please verify!)"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+    * #fuseTimeLag "T (time-lag)" "time-lag (slow-blow) fuse"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #fuseFastActing "F (fast-acting)" "fast-acting fuse"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+  * #currentTypeCode "types of current" "types of electric current (alternating, direct or both)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #codesystem
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+    * #alternatingCurrent "AC" "alternating current"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #directCurrent "DC" "direct current"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
+    * #alternatingDirectCurrent "AC/DC" "both direct and alternating current"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
   * #purposeType "type of purpose"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
@@ -1707,11 +2154,20 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
-  * #deviceFamily "device family"
+  * #deviceFamily "device family" "group of devices of the same manufacturer with the same basic design and intended purpose"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "definition: please verify!"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #certifiedProductCategory "certified product category" "product category under which the product has been certified by the certification body"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #deviceClass "class of device"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
@@ -1745,10 +2201,10 @@ This list is also referred to as *digital label element library*.
   * #deviceType "type of device"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
-    * ^property[+].code = #comment
-    * ^property[=].valueString = "same as device family?"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
     * #implant "implant"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
@@ -1759,6 +2215,20 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * #ivdReagent "IVD reagent" "in vitro diagnostic medical device that is a reagent, reagent product, calibrator, control material or kit"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "definition based on EU IVDR 2017/746 Article 2 (2) (please verify!)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+      * #ivdInstrument "IVD instrument" "in vitro diagnostic medical device that is an instrument, apparatus, piece of equipment or system"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "definition based on EU IVDR 2017/746 Article 2 (2) (please verify!)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
   * #edocumentationCarrier "carrier of e-documentation"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
@@ -1809,7 +2279,13 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
     * #noReuse "no re-use"
+      * ^property[+].code = #inactive
+      * ^property[=].valueBoolean = true
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "deactivated: replaced by singleUse"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
@@ -1944,6 +2420,25 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+  * #requirementCondition "requirement condition" "condition under which a requirement applies to an element (used with the property requiredIf)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #codesystem
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #legal
+    * #manufacturerOutsideEU "manufacturer outside the EU" "the manufacturer is not established in a Member State of the European Union"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "EU MDR 2017/745 Article 11 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #legal
+    * #notifiedBodyInvolved "notified body involved" "a notified body is involved in the conformity assessment of the device"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "EU MDR 2017/745 Article 20 (5), Article 52 (please verify!)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #legal
   * #condition "condition" "condition(s) under which the medical devices can be operated"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
@@ -1994,7 +2489,7 @@ This list is also referred to as *digital label element library*.
           * ^property[=].valueCode = #code
           * ^property[+].code = #requirement
           * ^property[=].valueCode = #iso20417
-      * #lightningCondition "lightning condition"
+      * #lightingCondition "lighting condition"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
@@ -2024,16 +2519,30 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
-      * #temperatureCondition "temperature condition"
+      * #temperatureCondition "temperature condition" "temperature range (lower and/or upper limit) within which the product must be kept"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+        * #temperatureMin "minimum temperature" "lower limit of the temperature range"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #code
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #kpiTable
+        * #temperatureMax "maximum temperature" "upper limit of the temperature range"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #code
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #kpiTable
       * #humidityCondition "humidity condition"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
       * #sterileCondition "sterile condition"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2159,6 +2668,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #kpiTable
   * #multipleLanguages "necessity of multiple languages"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
@@ -2319,6 +2830,13 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+      * #symbolIso7010-W012 "W012" "safety sign ISO 7010: W012 (warning; electricity)"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "please verify!"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
     * #symbolIso15223 "iso 15223"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #codesystem
@@ -2331,6 +2849,13 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+      * #symbolIso15223-5.1.2 "5.1.2: authorized representative" "symbol 5.1.2 from ISO 15223: authorized representative"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso20417
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
       * #symbolIso15223-5.1.3 "5.1.3: date of manufacture" "symbol 5.1.3 from ISO 15223: date of manufacture"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2356,11 +2881,20 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
-      * #symbolIso15223-5.1.12 "5.1.12: authorized representative" "symbol 5.1.12 from ISO 15223: authorized representative"
+      * #symbolIso15223-5.1.8 "5.1.8: importer" "symbol 5.1.8 from ISO 15223: importer"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "number to verify (please verify!)"
         * ^property[+].code = #requirement
-        * ^property[=].valueCode = #iso20417
+        * ^property[=].valueCode = #kpiTable
+      * #symbolIso15223-5.1.11 "5.1.11: country of manufacture" "symbol 5.1.11 from ISO 15223: country of manufacture"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "number to verify (please verify!)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
       * #symbolIso15223-5.2.1 "5.2.1" "symbol 5.2.1 from ISO 15223"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2396,7 +2930,17 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+      * #symbolIso15223-5.3.2 "5.3.2: keep away from sunlight" "symbol 5.3.2 from ISO 15223: keep away from sunlight"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso20417
       * #symbolIso15223-5.3.4 "5.3.4: keep dry" "symbol 5.3.4 from ISO 15223: keep dry"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso20417
+      * #symbolIso15223-5.3.5 "5.3.5: lower limit of temperature" "symbol 5.3.5 from ISO 15223: lower limit of temperature"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
@@ -2406,11 +2950,18 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+      * #symbolIso15223-5.3.7 "5.3.7: temperature limit" "symbol 5.3.7 from ISO 15223: temperature limit"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso20417
       * #symbolIso15223-5.4.2 "5.4.2: do not re-use" "symbol 5.4.2 from ISO 15223: do not re-use"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
       * #symbolIso15223-5.4.3 "5.4.3: instructions for use" "symbol 5.4.3 from ISO 15223: instructions for use"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2461,6 +3012,18 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
+      * #symbolIso15223-5.5.1 "5.5.1: in vitro diagnostic medical device" "symbol 5.5.1 from ISO 15223: in vitro diagnostic medical device"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "number to verify (please verify!)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+      * #symbolIso15223-5.5.5 "5.5.5: contains sufficient for <n> tests" "symbol 5.5.5 from ISO 15223: contains sufficient for <n> tests"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso20417
       * #symbolIso15223-5.7.7 "5.7.7: medical device" "symbol 5.7.7 from ISO 15223: medical device"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2476,6 +3039,34 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #codesystem
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * #symbolIec60417-5016 "5016: fuse" "symbol 5016 from IEC 60417: fuse"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "number to verify (please verify!)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+      * #symbolIec60417-5031 "5031: direct current" "symbol 5031 from IEC 60417: direct current"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "number to verify (please verify!)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+      * #symbolIec60417-5032 "5032: alternating current" "symbol 5032 from IEC 60417: alternating current"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "number to verify (please verify!)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
+      * #symbolIec60417-5033 "5033: both direct and alternating current" "symbol 5033 from IEC 60417: both direct and alternating current"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "number to verify (please verify!)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
       * #symbolIec60417-6050 "6050" "symbol 6050 from IEC 60417"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2501,6 +3092,8 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #code
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #en50419
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #kpiTable
       * #symbolEn50419-bar "additional bar" "symbol from EN 50419: solid bar placed under the crossed-out wheeled bin; it is the additional marking referred to in 4.1.2(b) and contains no text or other information"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2810,13 +3403,17 @@ This list is also referred to as *digital label element library*.
   * ^property[=].valueString = "is this hierarchy needed? Actors - as organizations - are already added"
   * ^property[+].code = #requirement
   * ^property[=].valueCode = #iso20417
-  * #manufacturer "manufacturer" "organization that produces the product"
+  * #manufacturer "manufacturer" "natural or legal person who manufactures or fully refurbishes a device or has a device designed, manufactured or fully refurbished, and markets that device under its name or trademark"
     * ^property[+].code = #comment
     * ^property[=].valueString = "needs assignment to a role?"
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "definition: EU MDR 2017/745 Article 2 (30) (please verify!)"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #actor
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #distributor "distributor" "who distributes the product?"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #actor
@@ -2837,12 +3434,17 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #legal
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #actor
+  * #manufacturingSite "manufacturing site" "facility (organization and location) where the product is actually manufactured, if different from the legal manufacturer"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #actor
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
 
   
 // ======================= PRECOORDINATED CONCEPTS ==========================================
   
 * #precoordinatedConcept "pre-coordinated concepts" "following a list of items that are a precoordination of other concepts in order to simplify the collection and indication of requirements"
-  * ^property[+].code = #inactive
+  * ^property[+].code = #notSelectable
   * ^property[=].valueBoolean = true
   * ^property[+].code = #requirement
   * ^property[=].valueCode = #iso20417
@@ -2852,6 +3454,16 @@ This list is also referred to as *digital label element library*.
   * #manufacturerAddress "manufacturer address" "address of manufacturer"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #authorizedRepresentativeAddress "authorized representative address" "address (registered place of business) of the authorized representative"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #legal
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #manufacturingSiteAddress "manufacturing site address" "address of the manufacturing site"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #electronicInstruction "electronic instruction"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
@@ -2865,14 +3477,23 @@ This list is also referred to as *digital label element library*.
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
   * #authorizedRepresentative "authorized representative" "organization established within a country or jurisdiction who has received a written mandate from the manufacturer to act on their behalf for specified tasks regarding the latter’s obligations under that country or jurisdiction’s legislation"
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "needed only if the manufacturer is not established in the EU (EU MDR Article 11); name and address are then given on the label together with the authorized representative symbol (see symbolIso15223-5.1.2)"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
-  * #countryOfOrigin "country of origin"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
+  * #countryOfOrigin "country of origin" "country in which the product was manufactured (country of manufacture)"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #labelModelNumber "model number on label" "model number on a label"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+  * #labelProductName "product name on label" "name of the product as printed on the label, possibly shortened and combined with other information (e.g. number of tests)"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #hybridLabel "hybrid Label" "label in printed and digital format"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
@@ -2886,8 +3507,12 @@ This list is also referred to as *digital label element library*.
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #legal
   * #conformityAssessmentOrgID "ID of organization performing the conformity assessment"
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "identification number of the notified body (NANDO), placed next to the CE mark if a notified body is involved (EU MDR Article 20 (5)) (please verify!)"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #legal
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #kpiTable
   * #humanBlood "human blood" 
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #legal
@@ -3093,22 +3718,16 @@ Description: "standards used with **Digital Label Element**s"
 // ======================= RULESETS ==========================================
 // common properties of the unit concepts (UCUM)
 
-RuleSet: UnitConcept(ucum, display, requirement)
+RuleSet: UnitConcept(requirement)
 * ^property[+].code = #dleType
 * ^property[=].valueCode = #code
-* ^property[+].code = #hasUnit
-* ^property[=].valueCoding = http://unitsofmeasure.org#{ucum} "{display}"
 * ^property[+].code = #requirement
 * ^property[=].valueCode = #{requirement}
 
-// common properties of the nominal voltage values (value concepts)
+// common properties of the nominal voltage values (value concepts); numeric value and unit: see DigLblElementValueOntology.fsh
 
-RuleSet: NominalVoltageValue(value)
+RuleSet: NominalVoltageConcept
 * ^property[+].code = #dleType
 * ^property[=].valueCode = #value
-* ^property[+].code = #numericValue
-* ^property[=].valueDecimal = {value}
-* ^property[+].code = #hasUnit
-* ^property[=].valueCoding = http://unitsofmeasure.org#V "volt"
 * ^property[+].code = #requirement
 * ^property[=].valueCode = #kpiTable

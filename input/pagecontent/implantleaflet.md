@@ -1,3 +1,10 @@
+<style>
+table th {background: #1C5870}
+table th {color: #fff}
+table tr:nth-child(even) {background: #96d3ec}
+table tr:nth-child(odd) {background: #FFF}
+</style>
+
 
 The **Implantation Leaflet** (patient information leaflet, [`patientInformationLeaflet`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-patientInformationLeaflet)) informs a patient about the implanted device. The manufacturer has to provide this information together with the device, in addition to the [Implant Card](implantcard.html). The legal basis is EU MDR 2017/745 Article 18 (1) (b-d) and Annex I, Chapter III, 23.4 (u) and (aa).
 

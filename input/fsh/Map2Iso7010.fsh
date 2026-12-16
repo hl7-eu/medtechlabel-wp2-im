@@ -39,6 +39,12 @@ Description: "Digital Label Element -> ISO 7010"
 * group.element[=].target[=].display = "Warning"
 * group.element[=].target[=].equivalence = #equivalent
 
+* group.element[+].code = #symbolIso7010-W012
+* group.element[=].display = "W012"
+* group.element[=].target[+].code = #W012
+* group.element[=].target[=].display = "Warning; Electricity"
+* group.element[=].target[=].equivalence = #equivalent
+
 * group.element[+].code = #symbolIso7010-P001
 * group.element[=].display = "P001"
 * group.element[=].target[+].code = #P001

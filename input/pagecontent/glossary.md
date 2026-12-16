@@ -1,3 +1,11 @@
+<style>
+table th {background: #1C5870}
+table th {color: #fff}
+table tr:nth-child(even) {background: #96d3ec}
+table tr:nth-child(odd) {background: #FFF}
+</style>
+
+
 A list of terms may help to understand the information provided in this guide:
 
 | Term | Synonym |Definition | originating standard |
