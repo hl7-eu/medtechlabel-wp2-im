@@ -196,7 +196,11 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 
 * #sparePart "spare part" "spare part replacing whole or part of the original medical device"
 * #battery "battery" "battery providing electrical power to a medical device"
+  * ^property[+].code = #parent
+  * ^property[=].valueCode = #component
 * #component "component" "component of the medical device"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #kit
 * #fuse "fuse" "replaceable protective device that interrupts the electric circuit in case of overcurrent"
 * #circuitBreaker "circuit breaker" "resettable protective device that interrupts the electric circuit in case of overcurrent"
   * ^property[+].code = #differsFrom
@@ -207,7 +211,12 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #detachableComponent
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #label
+* #reactiveIngredient "reactive ingredient" "constituent taking part in the chemical reaction that detects or measures a quantity (e.g. antibody, enzyme substrate)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #ivdReagent
 * #detachableComponent "detachable component" "detachable component of the medical device"
+  * ^property[+].code = #parent
+  * ^property[=].valueCode = #component
 * #accessory "accessory" "additional accompanying item to be used with the device"
   * ^property[+].code = #parent
   * ^property[=].valueCode = #consumableComponent
@@ -220,8 +229,24 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #medicalDevice
 * #consumableComponent "consumable component" "item that is consumed during usage and requires refill"
-* #container "container" "box containing the items"
+  * ^property[+].code = #parent
+  * ^property[=].valueCode = #component
+* #kit "kit" "set of components packaged together and intended for performing a specific examination or part of it"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #kitContents
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #ivdReagent
+* #container "container" "object that holds one or more items (e.g. box, vial, bottle)"
+* #immediateContainer "immediate container" "packaging in direct contact with the contents that protects them (primary container)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #outerContainer
+* #outerContainer "outer container" "packaging that holds one or more immediate containers (sales packaging)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #package
 * #package "package" "outer container declared as the complete product, can embody other containers"
+* #primarySample "primary sample" "portion of a body fluid or tissue taken from a patient for examination (specimen)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #patient
 * #organization "organization" "any kind of an organization being involved"
   * ^property[+].code = #implies
   * ^property[=].valueCode = #responsible
@@ -557,9 +582,30 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #iso7010 "ISO 7010" "ISO 7010: Safety colours and safety signs"
 * #iso14617 "ISO 14617" "ISO 14617: Graphical symbols for diagrams"
 * #iso14971 "ISO 14971" "ISO 14971: Medical Devices - Application of Risk Management"
+* #iso13485 "ISO 13485:2016" "ISO 13485: Medical devices - Quality management systems - Requirements for regulatory purposes"
 * #iso15223 "ISO 15223:2021" "ISO 15223:2021: Medical devices - Symbols to be used with information to be supplied by the manufacturer"
 * #iso18113 "ISO 18113:2022" "ISO 18113"
 * #iso18113-1 "ISO 18113-1:2022" "ISO 18113-1: Common IVD information (Part 1)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #iso18113-2
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #iso18113-3
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #iso18113-4
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #iso18113-5
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #iso14971
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #iso15223
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #iso80000
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #iso13485
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #iec62366-1
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #euivdr
 * #iso18113-2 "ISO 18113-2:2022" "ISO 18113-2: Professional reagents (Part 2)"
 * #iso18113-3 "ISO 18113-3:2022" "ISO 18113-3: Professional instruments (Part 3)"
 * #iso18113-4 "ISO 18113-4:2022" "ISO 18113-4: Professional Self-testing reagents (Part 4)"
@@ -569,12 +615,17 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #iso23903 "ISO 23903" "ISO 23903:2021: Semantic integration"
 * #iso24884 "ISO 24884" "ISO 24884:2026: Electronic IFU delivery"
 * #iec60417 "IEC 60417" "IEC 60417: Medical devices - Graphical Symbols for use on Equipment (database)"
+* #iec62366-1 "IEC 62366-1:2015" "IEC 62366-1: Medical devices - Part 1: Application of usability engineering to medical devices"
 * #iso80000 "ISO 80000" "ISO 80000: Quantity and Units"
 * #iec60878 "IEC/TR 60878" "IEC/TR 60878"
 * #iec82304 "IEC 82304" "IEC 82304"
 * #en50419 "EN 50419" "EN 50419: Marking of electrical and electronic equipment (EEE) with respect to separate collection of waste EEE (WEEE)"
 * #implementationGuide "IG" "implementation guide"
 * #productSpecification "product specification" "detailed specification describing the product"
+* #euivdr "IVDR requirements" "requirements according to Regulation (EU) 2017/746 (IVDR) on in vitro diagnostic medical devices"
+* #safetyDataSheet "safety data sheet" "document with information on a hazardous chemical substance"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #containsHazardousSubstance
 * #purpose "purpose" "purpose of use"
   * ^property[+].code = #hasValue
   * ^property[=].valueCode = #diagnostics
@@ -717,6 +768,15 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #accompanyingInfo
 
 * #requirement "requirement" "any kind of requirement in combination with this device"
+* #assistanceInstruction "assistance instruction" "instruction on how the user can obtain assistance"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #contactInformation
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #telephoneNumber
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #website
 * #risk "risk" "risk when using the product"
 * #generalRisk "general risk" "general risk"
 * #residualRisk "residual risk" "remaining risk after mitigation"
@@ -741,6 +801,11 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #riskControlMeasure "risk control measure" "risk control measure"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #riskManagement
+* #useError "use error" "action or omission of the user that leads to a different result than intended by the manufacturer"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #using
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #safetyInfo
 * #intendedUse "intended use" "description of the intended use (normally in combination with any risk)"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #sscp
@@ -916,6 +981,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #software
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #medicalDevice
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
 * #donorIdentifier "donor identifier" "identifier for the donor"
 * #udi "UDI" "unique device identifier"
   * ^property[+].code = #partOf
@@ -979,6 +1046,13 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #shortName "short name" "abbreviated name or code of the product (e.g. the test code of an assay)"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #tradeName
+* #componentName "component name" "name of a component, used identically in the instructions for use and on the containers"
+  * ^property[+].code = #identifies
+  * ^property[=].valueCode = #component
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #label
 * #address "address" "address and parts thereof"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #organization
@@ -1072,6 +1146,8 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
 * #revisionDate "revision date" "revision date"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
 * #size "size" "size information for this device"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #medicalDevice
@@ -1132,6 +1208,13 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #containsHazardousSubstance
 * #compatibilityStatement "compatibility statement" "statement of compatibility"
 * #conformityDeclarationEU "EU conformity declaration"
+* #consultInstructionStatement "statement to read the instructions for use" "statement telling the user to read the instructions for use before using the device"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #label
+  * ^property[+].code = #mentions
+  * ^property[=].valueCode = #instructionForUse
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #symbolIso15223-5.4.3
 * #contactInformation "contact" "contact information"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #organization
@@ -1367,6 +1450,21 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #currentType "type of current" "type of the electric current of the supply (alternating, direct or both)"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #ratedInput
+* #selfTesting "self-testing" "the device is intended to be used by lay users on themselves (true) or not (false)"
+  * ^property[+].code = #implies
+  * ^property[=].valueCode = #layUser
+* #nearPatientTesting "near-patient testing" "the device is intended for testing near the patient, outside a central laboratory (true) or not (false)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #useEnvironment
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #professional
+* #microbiologicalState "microbiological state" "microbiological state of the device (e.g. sterile, microbiologically controlled)"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #sterile
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #nonSterile
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #label
 
 // (FIXED) TEXTS + NUMERIC VALUES: see DigLblElementValueOntology.fsh
 	
@@ -1440,6 +1538,26 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #supportingLife "supporting of sustaining life"
 * #supportingAnatomy "supporting the anatomy"
 * #supportingPhysiologicalProcess "supporting a physiological process"
+* #aidToDiagnosis "aid to diagnosis" "provides additional information to help determine a clinical status; not the only basis for the decision"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #ivd
+  * ^property[+].code = #differsFrom
+  * ^property[=].valueCode = #diagnostics
+* #screening "screening" "determines the status of a disease or disorder in persons without symptoms"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #ivd
+* #prediction "prediction" "determines how likely a patient is to respond or react adversely to a therapy"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #ivd
+* #predisposition "predisposition" "determines how likely a person without symptoms is to develop a disease"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #ivd
+* #prognosis "prognosis" "measures factors linked to the clinical outcome independent of treatment"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #ivd
+* #physiologicalStateDetermination "determination of physiological state" "evaluates the physiological state of a person"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #ivd
 * #deviceFamily "device family" "group of devices of the same manufacturer with the same basic design and intended purpose"
   * ^property[+].code = #relatedTo
   * ^property[=].valueCode = #basicUdiDi
@@ -1458,7 +1576,20 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #implant "implant"
 * #ivd "IVD" "in-vitro device"
 * #ivdReagent "IVD reagent" "in vitro diagnostic medical device that is a reagent, reagent product, calibrator, control material or kit"
+* #calibrator "calibrator" "material with a known value that is used to calibrate an IVD instrument or system"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #calibrating
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #kit
+* #controlMaterial "control material" "material used to verify the performance characteristics of an IVD medical device"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #qualityControl
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #kit
 * #ivdInstrument "IVD instrument" "in vitro diagnostic medical device that is an instrument, apparatus, piece of equipment or system"
+* #primarySampleCollectionDevice "primary sample collection device" "device intended to obtain, contain and preserve a primary sample"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #primarySample
 * #edocumentationCarrier "carrier of e-documentation"
 * #cdrom "CD-ROM"
 * #dvd "DVD"
@@ -1605,6 +1736,12 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #multipleLanguages "necessity of multiple languages"
 * #multipleLanguageNeeded "multiple language needed"
 * #multipleLanguageNotNeeded "multiple language not needed"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #productName
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #organizationName
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #manufacturerAddress
 * #symbol "symbols"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #implantCard
@@ -1774,9 +1911,13 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #informationForm "form of information"
 * #auditory "auditory"
 * #electronic "electronic"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #instructionForUse
 * #rfid "rfid"
 * #multimedia "multi-media"
 * #printed "printed" "printed/written"
+  * ^property[+].code = #appliesTo
+  * ^property[=].valueCode = #instructionForUse
 * #barcode "barcode" "barcode"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #label
@@ -2020,6 +2161,42 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
   * ^property[=].valueCode = #sscp
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #patientInformationLeaflet
+* #analyticalPerformance "analytical performance" "ability of the device to detect or measure a particular analyte"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #analyte
+* #measurementTrueness "trueness" "closeness of the mean of many measured values to a reference value"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #metrologicalTraceability
+* #measurementPrecision "precision" "closeness of repeated measurements to each other"
+* #repeatability "repeatability" "precision under the same conditions within a short time"
+* #intermediatePrecision "intermediate precision" "precision within one location with some changed conditions"
+* #reproducibility "reproducibility" "precision across different locations, operators and measuring systems"
+* #analyticalSensitivity "analytical sensitivity" "change of the indication in relation to the change of the measured quantity"
+  * ^property[+].code = #differsFrom
+  * ^property[=].valueCode = #detectionLimit
+* #analyticalSpecificity "analytical specificity" "ability to measure only the intended quantity in the presence of others"
+* #analyticalInterference "analytical interference" "systematic effect of another substance or quantity on the measurement"
+* #crossReactivity "cross-reactivity" "degree to which a substance other than the analyte binds to the reagent"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #analyte
+* #detectionLimit "detection limit" "lowest value at which the presence of the analyte can be reported with a stated confidence"
+* #quantitationLimit "quantitation limit" "lowest value that can be measured with a stated uncertainty"
+* #linearity "linearity" "results are directly proportional to the concentration within a given interval"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #measuringInterval
+* #measuringInterval "measuring interval" "interval of values that can be measured with the stated uncertainty"
+* #measurementUncertainty "measurement uncertainty" "parameter describing the dispersion of the values attributed to the measured quantity"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #accuracy
+* #clinicalPerformance "clinical performance" "ability of the device to yield results that correlate with a clinical condition"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #targetPopulation
+* #diagnosticSensitivity "diagnostic sensitivity" "ability to give positive results when the condition is present"
+* #diagnosticSpecificity "diagnostic specificity" "ability to give negative results when the condition is absent"
+* #positivePredictiveValue "positive predictive value" "ability to separate true positive from false positive results in a given population"
+* #negativePredictiveValue "negative predictive value" "ability to separate true negative from false negative results in a given population"
+* #likelihoodRatio "likelihood ratio" "likelihood of a result in persons with the condition compared to persons without it"
+* #cutOffValue "cut-off value" "value used as decision limit between presence and absence of a condition"
 * #indication "indication"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #sscp
@@ -2136,6 +2313,39 @@ Description: "Ontology that supplements the **Digital Label Elements** (based on
 * #undesirableEffect "undesirable effects"
   * ^property[+].code = #partOf
   * ^property[=].valueCode = #sscp
+* #analyte "analyte" "component that is measured or detected in the sample and named in the test (e.g. glucose)"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #primarySample
+* #limitationOfProcedure "limitation of the procedure" "situation in which the examination procedure cannot perform as intended"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #safetyInfo
+* #advisoryNotice "advisory notice" "notice issued after delivery with additional information or advice on use, modification, return or destruction of the device"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #manufacturer
+* #changeInformation "change information" "information that draws attention to changes in the intended use or in the information needed for safe use"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #revisionDate
+* #ifuAccessInformation "access to the instructions for use" "information on how to obtain the correct version of the instructions for use if no paper version is supplied"
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #electronicInstruction
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #website
+* #biologicalReferenceInterval "biological reference interval" "interval of values found in a defined reference population"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #targetPopulation
+* #metrologicalTraceability "metrological traceability" "documented chain of calibrations that links a result to a reference"
+  * ^property[+].code = #partOf
+  * ^property[=].valueCode = #instructionForUse
+  * ^property[+].code = #relatedTo
+  * ^property[=].valueCode = #calibrator
 
 
 //ValueSet

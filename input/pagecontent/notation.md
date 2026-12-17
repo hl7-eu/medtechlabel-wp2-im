@@ -64,11 +64,15 @@ When describing requirements (see below), a relationship may still be phrased fr
 
 ### Inheritance of properties in the code systems
 
-The concepts of the [Digital Label Element](CodeSystem-DigitalLabelElement.html) library and its supplements are organised in an *is-a* hierarchy: a sub-concept is a specialisation of its parent concept (e.g. *min input voltage* is an *input voltage*).
+The concepts of the [Digital Label Element](CodeSystem-DigitalLabelElement.html) library and its supplements are organised in a hierarchy that groups related concepts (`hierarchyMeaning` = `grouped-by`):
+
+* in most branches, a sub-concept is a specialisation of its parent concept (e.g. *min input voltage* is an *input voltage*),
+* some concepts only serve as a group, e.g. *pre-coordinated concepts*; their sub-concepts are not specialisations of the group,
+* if a concept is also a specialisation of a concept in another branch, this is stated in the ontology with the relationship *parent* (e.g. *battery* is grouped under *spare part* and has the parent *component*).
 
 For this framework, the following rule applies:
 
-* the properties of a concept (e.g. *has datatype*, *has unit*, *has value*) are inherited by all of its sub-concepts,
+* the properties of a concept (e.g. *has datatype*, *has unit*, *has value*) are inherited by all of its sub-concepts that are specialisations of it,
 * a sub-concept may add further properties or override an inherited property by stating it with a different value.
 
 FHIR itself does not inherit properties along a code system hierarchy, so tools reading the code systems only see the properties stated directly on a concept. Therefore, the inherited properties are always written out explicitly in the published code systems. In the FSH sources, they are maintained only once, in a `RuleSet` that is inserted into the concept and all of its sub-concepts:

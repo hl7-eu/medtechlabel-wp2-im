@@ -251,6 +251,12 @@ defines the ontology for properties.
 * #currentType "type of current" "type of the electric current of the supply (alternating, direct or both)"
   * ^property[+].code = #codesystem
   * ^property[=].valueCode = #currentTypeCode
+* #selfTesting "self-testing" "the device is intended to be used by lay users on themselves (true) or not (false)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTboolean
+* #nearPatientTesting "near-patient testing" "the device is intended for testing near the patient, outside a central laboratory (true) or not (false)"
+  * ^property[+].code = #hasDataType
+  * ^property[=].valueCode = #DTboolean
 
 
 

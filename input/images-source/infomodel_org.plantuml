@@ -1,0 +1,80 @@
+@startuml
+
+' for edits place into comment
+' to be included for rendering
+skinparam svgDimensionStyle false
+
+title Information Model: Organizations and Persons
+
+' ---------------- organizations ----------------
+
+abstract class "Organization" as org #dfd {
+    identifier[]: Identifier
+    name: Name
+    address: Address
+    contactInfo
+}
+
+class "Manufacturer" as manu #dfd {
+    {field} srn: Identifier (if issued)
+}
+
+class "Authorized \nRepresentative" as ar #dfd
+
+class "Importer" as imp #dfd
+
+class "Distributor" as dist #dfd
+
+class "Manufacturing Site" as site #dfd {
+    countryOfOrigin: code
+}
+
+org <|-- manu
+org <|-- ar
+org <|-- imp
+org <|-- dist
+org <|-- site
+
+' ---------------- persons ----------------
+
+abstract class "Person" as person #fdd {
+    name: Name
+}
+
+class "User" as user #fdd {
+    {field} userType: code (professional, lay user)
+}
+
+class "Patient" as pat #fdd {
+    identifier: Identifier
+}
+
+person <|-- user
+person <|-- pat
+
+' ---------------- context ----------------
+
+class "Device" as dev #ffa
+
+' ---------------- relationships ----------------
+
+manu "1" -- "0..*" dev : produces >
+manu "1" -left- "0..1" ar : mandates >
+site "0..*" -- "0..*" dev : physically produces >
+imp "0..*" -- "0..*" dev : imports >
+dist "0..*" -- "0..*" dev : distributes >
+dev "0..*" -- "0..*" user : used by >
+dev "0..*" -- "0..*" pat : applied to >
+
+note bottom of ar
+  only required if the manufacturer
+  is not established in the EU
+end note
+
+legend
+<font color=green>green: organizations</font>
+<font color=red>red: persons</font>
+<font color=olive>yellow: device (see general information model)</font>
+end legend
+
+@enduml

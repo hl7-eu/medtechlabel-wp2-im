@@ -15,7 +15,23 @@ All identified objects and details artefacts (attributes) must be present somewh
 > Feedback is highly appreciated.
 
 <div width="500px">
-{% include infomodel.svg %}
+{% include svg-unique.html file="infomodel.svg" prefix="infomodel" %}
+</div>
+
+### Organizations and Persons
+
+This part shows the organizations and persons that deal with a device. They are kept separate to keep the general model readable.
+
+<div width="500px">
+{% include svg-unique.html file="infomodel_org.svg" prefix="infomodel_org" %}
+</div>
+
+### In vitro Diagnostics
+
+This part shows the details that are specific for in vitro diagnostic (IVD) devices. It is based on ISO 18113-1.
+
+<div width="500px">
+{% include svg-unique.html file="infomodel_ivd.svg" prefix="infomodel_ivd" %}
 </div>
 
 ### Not Considered (yet)
@@ -25,13 +41,7 @@ The following information objects are not included into the information model or
 * package
   * is a logical item that collects what belongs to a device
   * is also a container that physically contains different items
-* individual organisations in specific roles
-  * importer
-  * distributor
-  * ..
-* person
-  * subject (= patient)
-  * user
+* details of the instructions for use for IVD devices (ISO 18113, parts 2-5)
 
 ### Explanation
 

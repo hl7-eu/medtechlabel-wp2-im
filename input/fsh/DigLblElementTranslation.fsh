@@ -117,6 +117,15 @@ Description: """
   * ^designation[=].value = "module"
   * ^designation[+].language = #es
   * ^designation[=].value = "módulo"
+* #reactiveIngredient "reactive ingredient" "constituent taking part in the chemical reaction that detects or measures a quantity (e.g. antibody, enzyme substrate)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "reaktiver Bestandteil"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "composant réactif"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "reactief bestanddeel"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "componente reactivo"
 * #detachableComponent "detachable component" "detachable component of the medical device"
   * ^designation[+].language = #de
   * ^designation[=].value = "abtrennbare Komponente"
@@ -144,7 +153,16 @@ Description: """
   * ^designation[=].value = "verbruikscomponent"
   * ^designation[+].language = #es
   * ^designation[=].value = "componente consumible"
-* #container "container" "box containing the items"
+* #kit "kit" "set of components packaged together and intended for performing a specific examination or part of it"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kit"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "coffret"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "kit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "kit"
+* #container "container" "object that holds one or more items (e.g. box, vial, bottle)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Container/Behälter"
   * ^designation[+].language = #fr
@@ -153,6 +171,24 @@ Description: """
   * ^designation[=].value = "container"
   * ^designation[+].language = #es
   * ^designation[=].value = "contenedor"
+* #immediateContainer "immediate container" "packaging in direct contact with the contents that protects them (primary container)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Primärbehälter"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "récipient primaire"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "primaire verpakking"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "envase primario"
+* #outerContainer "outer container" "packaging that holds one or more immediate containers (sales packaging)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "äußere Verpackung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "emballage extérieur"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "buitenverpakking"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "envase exterior"
 * #package "package" "outer container declared as the complete product, can embody other containers"
   * ^designation[+].language = #de
   * ^designation[=].value = "Paket"
@@ -162,6 +198,15 @@ Description: """
   * ^designation[=].value = "verpakking"
   * ^designation[+].language = #es
   * ^designation[=].value = "embalaje"
+* #primarySample "primary sample" "portion of a body fluid or tissue taken from a patient for examination (specimen)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Primärprobe"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "échantillon primaire"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "primair monster"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "muestra primaria"
 * #organization "organization" "any kind of an organization being involved"
   * ^designation[+].language = #de
   * ^designation[=].value = "Organisation"
@@ -415,6 +460,24 @@ Description: """
   * ^designation[=].value = "CLP-eisen"
   * ^designation[+].language = #es
   * ^designation[=].value = "requisitos CLP"
+* #euivdr "IVDR requirements" "requirements according to Regulation (EU) 2017/746 (IVDR) on in vitro diagnostic medical devices"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "IVDR-Anforderungen"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "exigences RDIV"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "IVDR-eisen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "requisitos del RDIV"
+* #safetyDataSheet "safety data sheet" "document with information on a hazardous chemical substance"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Sicherheitsdatenblatt"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "fiche de données de sécurité"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "veiligheidsinformatieblad"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "ficha de datos de seguridad"
 * #sscp "summary of safety and clinical performance (SSCP)" "publicly available summary of the safety and clinical performance of an implantable or class III device (EU MDR Article 32)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kurzbericht über Sicherheit und klinische Leistung (SSCP)"
@@ -505,6 +568,15 @@ Description: """
     * ^designation[=].value = "ISO 14971"
     * ^designation[+].language = #es
     * ^designation[=].value = "ISO 14971"
+  * #iso13485 "ISO 13485:2016" "ISO 13485: Medical devices - Quality management systems - Requirements for regulatory purposes"
+    * ^designation[+].language = #de
+    * ^designation[=].value = "ISO 13485:2016"
+    * ^designation[+].language = #fr
+    * ^designation[=].value = "ISO 13485:2016"
+    * ^designation[+].language = #nl
+    * ^designation[=].value = "ISO 13485:2016"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "ISO 13485:2016"
   * #iso15223 "ISO 15223:2021" "ISO 15223:2021: Medical devices - Symbols to be used with information to be supplied by the manufacturer"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 15223:2021"
@@ -622,6 +694,15 @@ Description: """
     * ^designation[=].value = "IEC 60417"
     * ^designation[+].language = #es
     * ^designation[=].value = "IEC 60417"
+  * #iec62366-1 "IEC 62366-1:2015" "IEC 62366-1: Medical devices - Part 1: Application of usability engineering to medical devices"
+    * ^designation[+].language = #de
+    * ^designation[=].value = "IEC 62366-1:2015"
+    * ^designation[+].language = #fr
+    * ^designation[=].value = "IEC 62366-1:2015"
+    * ^designation[+].language = #nl
+    * ^designation[=].value = "IEC 62366-1:2015"
+    * ^designation[+].language = #es
+    * ^designation[=].value = "IEC 62366-1:2015"
   * #iso80000 "ISO 80000" "ISO 80000: Quantity and Units"
     * ^designation[+].language = #de
     * ^designation[=].value = "ISO 80000"
@@ -802,6 +883,204 @@ Description: """
   * ^designation[=].value = "prestatiekenmerken"
   * ^designation[+].language = #es
   * ^designation[=].value = "características de funcionamiento"
+* #analyticalPerformance "analytical performance" "ability of the device to detect or measure a particular analyte"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Analyseleistung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "performances analytiques"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "analytische prestaties"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "funcionamiento analítico"
+* #measurementTrueness "trueness" "closeness of the mean of many measured values to a reference value"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Richtigkeit"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "justesse"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "juistheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "veracidad"
+* #measurementPrecision "precision" "closeness of repeated measurements to each other"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Präzision"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "fidélité"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "precisie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "precisión"
+* #repeatability "repeatability" "precision under the same conditions within a short time"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Wiederholpräzision"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "répétabilité"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "herhaalbaarheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "repetibilidad"
+* #intermediatePrecision "intermediate precision" "precision within one location with some changed conditions"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Zwischenpräzision"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "fidélité intermédiaire"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "intermediaire precisie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "precisión intermedia"
+* #reproducibility "reproducibility" "precision across different locations, operators and measuring systems"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Vergleichpräzision"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "reproductibilité"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "reproduceerbaarheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reproducibilidad"
+* #analyticalSensitivity "analytical sensitivity" "change of the indication in relation to the change of the measured quantity"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "analytische Sensitivität"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "sensibilité analytique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "analytische gevoeligheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sensibilidad analítica"
+* #analyticalSpecificity "analytical specificity" "ability to measure only the intended quantity in the presence of others"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "analytische Spezifität"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "spécificité analytique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "analytische specificiteit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "especificidad analítica"
+* #analyticalInterference "analytical interference" "systematic effect of another substance or quantity on the measurement"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "analytische Interferenz"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "interférence analytique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "analytische interferentie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "interferencia analítica"
+* #crossReactivity "cross-reactivity" "degree to which a substance other than the analyte binds to the reagent"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kreuzreaktivität"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "réactivité croisée"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "kruisreactiviteit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "reactividad cruzada"
+* #detectionLimit "detection limit" "lowest value at which the presence of the analyte can be reported with a stated confidence"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Nachweisgrenze"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "limite de détection"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "detectielimiet"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "límite de detección"
+* #quantitationLimit "quantitation limit" "lowest value that can be measured with a stated uncertainty"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Bestimmungsgrenze"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "limite de quantification"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "kwantificeringslimiet"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "límite de cuantificación"
+* #linearity "linearity" "results are directly proportional to the concentration within a given interval"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Linearität"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "linéarité"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "lineariteit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "linealidad"
+* #measuringInterval "measuring interval" "interval of values that can be measured with the stated uncertainty"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Messintervall"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "intervalle de mesure"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "meetinterval"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "intervalo de medida"
+* #measurementUncertainty "measurement uncertainty" "parameter describing the dispersion of the values attributed to the measured quantity"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Messunsicherheit"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "incertitude de mesure"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "meetonzekerheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "incertidumbre de medida"
+* #clinicalPerformance "clinical performance" "ability of the device to yield results that correlate with a clinical condition"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "klinische Leistung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "performances cliniques"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "klinische prestaties"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "funcionamiento clínico"
+* #diagnosticSensitivity "diagnostic sensitivity" "ability to give positive results when the condition is present"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "diagnostische Sensitivität"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "sensibilité diagnostique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "diagnostische gevoeligheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "sensibilidad diagnóstica"
+* #diagnosticSpecificity "diagnostic specificity" "ability to give negative results when the condition is absent"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "diagnostische Spezifität"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "spécificité diagnostique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "diagnostische specificiteit"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "especificidad diagnóstica"
+* #positivePredictiveValue "positive predictive value" "ability to separate true positive from false positive results in a given population"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "positiver prädiktiver Wert"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "valeur prédictive positive"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "positief voorspellende waarde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "valor predictivo positivo"
+* #negativePredictiveValue "negative predictive value" "ability to separate true negative from false negative results in a given population"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "negativer prädiktiver Wert"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "valeur prédictive négative"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "negatief voorspellende waarde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "valor predictivo negativo"
+* #likelihoodRatio "likelihood ratio" "likelihood of a result in persons with the condition compared to persons without it"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Likelihood-Quotient"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "rapport de vraisemblance"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "likelihoodratio"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "cociente de probabilidad"
+* #cutOffValue "cut-off value" "value used as decision limit between presence and absence of a condition"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Cut-off-Wert"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "valeur seuil"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "afkapwaarde"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "valor de corte"
 * #indication "indication" "indications for the use of the device"
   * ^designation[+].language = #de
   * ^designation[=].value = "Indikation"
@@ -910,6 +1189,69 @@ Description: """
   * ^designation[=].value = "ongewenste bijwerkingen"
   * ^designation[+].language = #es
   * ^designation[=].value = "efectos no deseados"
+* #analyte "analyte" "component that is measured or detected in the sample and named in the test (e.g. glucose)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Analyt"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "analyte"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "analyt"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "analito"
+* #limitationOfProcedure "limitation of the procedure" "situation in which the examination procedure cannot perform as intended"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Grenzen des Verfahrens"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "limites de la procédure"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "beperkingen van de procedure"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "limitaciones del procedimiento"
+* #advisoryNotice "advisory notice" "notice issued after delivery with additional information or advice on use, modification, return or destruction of the device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Maßnahmenempfehlung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "notice d’information"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "adviserende kennisgeving"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nota de aviso"
+* #changeInformation "change information" "information that draws attention to changes in the intended use or in the information needed for safe use"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Änderungshinweis"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "information sur les modifications"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "wijzigingsinformatie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "información sobre cambios"
+* #ifuAccessInformation "access to the instructions for use" "information on how to obtain the correct version of the instructions for use if no paper version is supplied"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Zugang zur Gebrauchsanweisung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "accès à la notice d’utilisation"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "toegang tot de gebruiksaanwijzing"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "acceso a las instrucciones de uso"
+* #biologicalReferenceInterval "biological reference interval" "interval of values found in a defined reference population"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "biologisches Referenzintervall"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "intervalle de référence biologique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "biologisch referentie-interval"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "intervalo de referencia biológico"
+* #metrologicalTraceability "metrological traceability" "documented chain of calibrations that links a result to a reference"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "metrologische Rückführbarkeit"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "traçabilité métrologique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "metrologische herleidbaarheid"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "trazabilidad metrológica"
 * #instruction "instruction" "any kind of instruction for someone"
   * ^designation[+].language = #de
   * ^designation[=].value = "Anweisung"
@@ -946,6 +1288,15 @@ Description: """
   * ^designation[=].value = "eis"
   * ^designation[+].language = #es
   * ^designation[=].value = "requisito"
+* #assistanceInstruction "assistance instruction" "instruction on how the user can obtain assistance"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Hinweis zur Unterstützung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "instructions pour obtenir une assistance"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "instructie voor ondersteuning"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "instrucciones para obtener asistencia"
 * #risk "risk" "risk when using the product"
   * ^designation[+].language = #de
   * ^designation[=].value = "Risiko"
@@ -1090,6 +1441,15 @@ Description: """
   * ^designation[=].value = "risicobeheersmaatregel"
   * ^designation[+].language = #es
   * ^designation[=].value = "medida de control del riesgo"
+* #useError "use error" "action or omission of the user that leads to a different result than intended by the manufacturer"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Anwendungsfehler"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "erreur d’utilisation"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "gebruiksfout"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "error de uso"
 * #intendedUse "intended use" "description of the intended use (normally in combination with any risk)"
   * ^designation[+].language = #de
   * ^designation[=].value = "Zweckbestimmung"
@@ -1616,6 +1976,15 @@ Description: """
   * ^designation[=].value = "korte naam"
   * ^designation[+].language = #es
   * ^designation[=].value = "nombre abreviado"
+* #componentName "component name" "name of a component, used identically in the instructions for use and on the containers"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Name der Komponente"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "nom du composant"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "naam van de component"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "nombre del componente"
 * #address "address" "address and parts thereof"
   * ^designation[+].language = #de
   * ^designation[=].value = "Adresse"
@@ -2120,6 +2489,15 @@ Description: """
   * ^designation[=].value = "EU-conformiteitsverklaring"
   * ^designation[+].language = #es
   * ^designation[=].value = "declaración UE de conformidad"
+* #consultInstructionStatement "statement to read the instructions for use" "statement telling the user to read the instructions for use before using the device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Hinweis zum Lesen der Gebrauchsanweisung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "mention invitant à lire la notice d’utilisation"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "aanwijzing om de gebruiksaanwijzing te lezen"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "indicación de leer las instrucciones de uso"
 * #contactInformation "contact" "contact information"
   * ^designation[+].language = #de
   * ^designation[=].value = "Kontaktinformation"
@@ -3343,6 +3721,33 @@ Description: """
   * ^designation[=].value = "stroomsoort"
   * ^designation[+].language = #es
   * ^designation[=].value = "tipo de corriente"
+* #selfTesting "self-testing" "the device is intended to be used by lay users on themselves (true) or not (false)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "zur Eigenanwendung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "autodiagnostic"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "zelftest"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "autodiagnóstico"
+* #nearPatientTesting "near-patient testing" "the device is intended for testing near the patient, outside a central laboratory (true) or not (false)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "patientennahe Testung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "diagnostic près du patient"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "decentrale test"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "diagnóstico cerca del paciente"
+* #microbiologicalState "microbiological state" "microbiological state of the device (e.g. sterile, microbiologically controlled)"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "mikrobiologischer Zustand"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "état microbiologique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "microbiologische toestand"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "estado microbiológico"
 * #inputVoltage "input voltage" "input voltage"
   * ^designation[+].language = #de
   * ^designation[=].value = "Eingangsspannung"
@@ -3800,6 +4205,60 @@ Description: """
   * ^designation[=].value = "ondersteunen van een fysiologisch proces"
   * ^designation[+].language = #es
   * ^designation[=].value = "soporte de un proceso fisiológico"
+* #aidToDiagnosis "aid to diagnosis" "provides additional information to help determine a clinical status; not the only basis for the decision"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Diagnoseunterstützung"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "aide au diagnostic"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "hulp bij diagnose"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "ayuda al diagnóstico"
+* #screening "screening" "determines the status of a disease or disorder in persons without symptoms"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Screening"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "dépistage"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "screening"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "cribado"
+* #prediction "prediction" "determines how likely a patient is to respond or react adversely to a therapy"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Prädiktion"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "prédiction"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "predictie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "predicción"
+* #predisposition "predisposition" "determines how likely a person without symptoms is to develop a disease"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Prädisposition"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "prédisposition"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "predispositie"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "predisposición"
+* #prognosis "prognosis" "measures factors linked to the clinical outcome independent of treatment"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Prognose"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "pronostic"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "prognose"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "pronóstico"
+* #physiologicalStateDetermination "determination of physiological state" "evaluates the physiological state of a person"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Bestimmung des physiologischen Zustands"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "détermination de l’état physiologique"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "bepaling van de fysiologische toestand"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "determinación del estado fisiológico"
 * #deviceFamily "device family" "group of devices of the same manufacturer with the same basic design and intended purpose"
   * ^designation[+].language = #de
   * ^designation[=].value = "Produktfamilie"
@@ -3908,6 +4367,24 @@ Description: """
   * ^designation[=].value = "IVD-reagens"
   * ^designation[+].language = #es
   * ^designation[=].value = "reactivo para DIV"
+* #calibrator "calibrator" "material with a known value that is used to calibrate an IVD instrument or system"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kalibrator"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "calibrateur"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "kalibrator"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "calibrador"
+* #controlMaterial "control material" "material used to verify the performance characteristics of an IVD medical device"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Kontrollmaterial"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "matériau de contrôle"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "controlemateriaal"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "material de control"
 * #ivdInstrument "IVD instrument" "in vitro diagnostic medical device that is an instrument, apparatus, piece of equipment or system"
   * ^designation[+].language = #de
   * ^designation[=].value = "IVD-Gerät"
@@ -3917,6 +4394,15 @@ Description: """
   * ^designation[=].value = "IVD-instrument"
   * ^designation[+].language = #es
   * ^designation[=].value = "instrumento para DIV"
+* #primarySampleCollectionDevice "primary sample collection device" "device intended to obtain, contain and preserve a primary sample"
+  * ^designation[+].language = #de
+  * ^designation[=].value = "Probenentnahmegerät"
+  * ^designation[+].language = #fr
+  * ^designation[=].value = "dispositif de prélèvement d’échantillons primaires"
+  * ^designation[+].language = #nl
+  * ^designation[=].value = "hulpmiddel voor monsterafname"
+  * ^designation[+].language = #es
+  * ^designation[=].value = "dispositivo de recogida de muestras primarias"
 * #edocumentationCarrier "carrier of e-documentation"
   * ^designation[+].language = #de
   * ^designation[=].value = "Träger der elektronischen Dokumentation"

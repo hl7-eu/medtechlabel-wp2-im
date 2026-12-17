@@ -25,6 +25,7 @@ Concepts with the comment "please verify!" have definitions or references that s
 
 #### Overlaps
 
+- `#detachableComponent` describes a feature rather than a kind of component, because any component can be detachable; open: should it be replaced by the existing property `#detachable`? The information model already shows "detachable" as an attribute of the component, while the ontology states `#module` relatedTo `#detachableComponent`
 - `#manufacturerAddress` and `#registeredPlaceOfBusiness`: probably the same (the registered place of business is the address required on the label)
 - `#tradeName`, `#shortName` and `#labelProductName`: the trade name may contain the registered sign and formatting, the short name is an abbreviation or test code, the product name on the label is a (shortened, upper case) rendition, often combined with the number of tests; open: should the name on the label be derived from `#tradeName` and `#numberOfTests`, or stored separately?
 - `#doNotReuse` (instruction), `#singleUse` and `#noReuse` overlap; `#noReuse` (`equivalentTo #singleUse`) has been deactivated in favour of `#singleUse`
@@ -70,3 +71,13 @@ Open questions:
 - some elements are repeatable: up to 3 trade names (`#tradeName`), two supply configurations (`#ratedInput`); the cardinality is to be defined in the information model
 - a label or record status (draft, approved, released) is not part of the library; if needed, it belongs to the information model or the resource metadata
 - free-text containers ("additional text 1..n") mix unrelated content (component lists, site addresses, symbol references, translated texts, flags); their content cannot be interpreted by machine, so every piece of information should be mapped to a dedicated element of the library instead
+
+#### ISO 18113-1
+
+The following issues were identified when adding ISO 18113-1 (requirement `iso18113-1`):
+
+- terms that probably become content of the instructions for use are postponed until parts 2-5 are analysed: measurand, examination procedure, measurement method and principle, type of examination (qualitative, semi-quantitative, quantitative), sample, control procedure, calibration verification, hazardous waste, carryover, high dose hook effect, recovery
+- `#accuracy` is a property, while the performance characteristics below `#performanceCharacteristics` are elements of the model; to be harmonized
+- `#outerContainer` and `#package` overlap
+- liability statements and disclaimers that contradict the applicable law are not allowed in the labelling (4.1.6, 4.1.7); such prohibitions cannot be expressed in the library
+- the translations of the new concepts need to be reviewed

@@ -19,7 +19,24 @@ title Information Model
         name: string
         description: text
         purpose: string
+        catalogNumber: code
+        gtin: Identifier
     }
+
+    class "UDI" as udi {
+        udiDi: Identifier
+        udiPi[]: Identifier
+    }
+
+    class "Rated Input" as rated {
+        voltage
+        frequency
+        current
+        power
+    }
+
+    product "1" -- "0..*" udi : identified by >
+    product "1" -- "0..*" rated : > has
 
     class "Catalog" as cat {
         catalogNumber: code
@@ -87,6 +104,7 @@ title Information Model
 
 
     dc -- "0..1" web : > points to
+    dc "0..*" -- "0..1" udi : encodes >
 
     class "electronic label" as elabel {
 
@@ -117,6 +135,13 @@ documentation "1" -- "1" label : > has
 
 label -- dc : > has
 label -- "0..*" icon : > has
+
+class "Marking" as marking {
+    {field} type: code (CE, UKCA, EAC, WEEE, NRTL, ..)
+    certificationInfo: text
+}
+
+label -- "0..*" marking : > shows
 
 label <|-- elabel
 
@@ -165,6 +190,14 @@ class "Lot" as lot {
         packagingSize
     }
 
+    class "immediate \nContainer" as icontainer
+
+    class "outer \nContainer" as ocontainer
+
+    class "Kit" as kit {
+        kitContents: text
+    }
+
     class "Accessory" as acc {
         serialNumber: Identifier
         catalogNumber: code
@@ -175,9 +208,23 @@ class "Lot" as lot {
         catalogNumber: code
     }
 
-    class "detachable Component" as comp {
-
+    class "Component" as comp {
+        name: string
+        detachable: boolean
     }
+
+    class "Fuse" as fuse {
+        ratedCurrent
+        ratedVoltage
+        characteristic: code
+        size
+    }
+
+    class "Circuit Breaker" as breaker
+
+    class "Cover" as cover
+
+    class "Reactive \nIngredient" as ingredient
 
     class "Module" as module {
         designation: string
@@ -196,6 +243,12 @@ class "Lot" as lot {
     adev <|-- acc
     adev o-- comp
     comp <|-- module
+    comp <|-- fuse
+    comp <|-- breaker
+    comp <|-- cover
+    comp <|-- ingredient
+    comp <|-- batt
+    kit o-- "1..*" comp : > contains
     module -- "0..1" label : > has
     comp -up- spare : replaces <
 
@@ -210,7 +263,11 @@ class "Lot" as lot {
     physObj <|-- spare
     physObj <|-- pkg
     physObj <|-- container
-    physObj <|-- batt
+    physObj <|-- comp
+    physObj <|-- kit
+    container <|-- icontainer
+    container <|-- ocontainer
+    ocontainer o-- "0..*" icontainer : > contains
     physObj <|-- pifu
 
     pkg o-- "0..*" container : > contains (optionally)

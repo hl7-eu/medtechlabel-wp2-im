@@ -111,6 +111,8 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #iso20417
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #en50419
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso18113-1
         * #fuse "fuse" "replaceable protective device that interrupts the electric circuit in case of overcurrent"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #model
@@ -136,6 +138,13 @@ This list is also referred to as *digital label element library*.
           * ^property[=].valueCode = #model
           * ^property[+].code = #requirement
           * ^property[=].valueCode = #kpiTable
+        * #reactiveIngredient "reactive ingredient" "constituent taking part in the chemical reaction that detects or measures a quantity (e.g. antibody, enzyme substrate)"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.1.70"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
       * #accessory "accessory" "additional accompanying item to be used with the device"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #model
@@ -146,16 +155,44 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueCode = #model
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #iso20417
-    * #container "container" "box containing the items"
+      * #kit "kit" "set of components packaged together and intended for performing a specific examination or part of it"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "ISO 18113-1, 3.1.38, 4.9.2"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso18113-1
+    * #container "container" "object that holds one or more items (e.g. box, vial, bottle)"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * #immediateContainer "immediate container" "packaging in direct contact with the contents that protects them (primary container)"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "ISO 18113-1, 3.1.30, 4.9.1"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso18113-1
+      * #outerContainer "outer container" "packaging that holds one or more immediate containers (sales packaging)"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #model
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "ISO 18113-1, 3.1.56, 4.9.1"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso18113-1
     * #package "package" "outer container declared as the complete product, can embody other containers"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #primarySample "primary sample" "portion of a body fluid or tissue taken from a patient for examination (specimen)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.65; also called specimen"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #organization "organization" "any kind of an organization being involved"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -182,6 +219,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #iso20417
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #en50419
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
     * #electronicLabel "electronic Label" "label in electronic format"
       * ^property[+].code = #synonym
       * ^property[=].valueCode = #digitalLabel
@@ -317,6 +356,9 @@ This list is also referred to as *digital label element library*.
         * #iso14971 "ISO 14971" "ISO 14971: Medical Devices - Application of Risk Management"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #standard
+        * #iso13485 "ISO 13485:2016" "ISO 13485: Medical devices - Quality management systems - Requirements for regulatory purposes"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #standard
         * #iso15223 "ISO 15223:2021" "ISO 15223:2021: Medical devices - Symbols to be used with information to be supplied by the manufacturer"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #standard
@@ -330,6 +372,8 @@ This list is also referred to as *digital label element library*.
             * ^property[=].valueCode = #standard
             * ^property[+].code = #comment
             * ^property[=].valueString = "PRI-04"
+            * ^property[+].code = #comment
+            * ^property[=].valueString = "adopted as EN ISO 18113-1:2024"
           * #iso18113-2 "ISO 18113-2:2022" "ISO 18113-2: Professional reagents (Part 2)"
             * ^property[+].code = #dleType
             * ^property[=].valueCode = #standard
@@ -376,6 +420,9 @@ This list is also referred to as *digital label element library*.
         * #iec60417 "IEC 60417" "IEC 60417: Medical devices - Graphical Symbols for use on Equipment (database)"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #standard
+        * #iec62366-1 "IEC 62366-1:2015" "IEC 62366-1: Medical devices - Part 1: Application of usability engineering to medical devices"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #standard
         * #iso80000 "ISO 80000" "ISO 80000: Quantity and Units"
           * ^property[+].code = #dleType
           * ^property[=].valueCode = #standard
@@ -408,6 +455,16 @@ This list is also referred to as *digital label element library*.
       * #euclp "CLP requirements" "requirements according to Regulation (EC) No 1272/2008 (CLP) on classification, labelling and packaging of substances and mixtures"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #abstract
+      * #euivdr "IVDR requirements" "requirements according to Regulation (EU) 2017/746 (IVDR) on in vitro diagnostic medical devices"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+    * #safetyDataSheet "safety data sheet" "document with information on a hazardous chemical substance"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.44"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #purpose "purpose" "purpose of use"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -454,6 +511,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #kpiTable
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
     * #ratedInput "rated input" "electrical ratings of the supply mains connection (voltage, frequency, current/power)"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -486,6 +545,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
     * #markingInfo "marking information" "information, in text or graphical format, durably affixed, printed, etched or attached by equivalent means to a product"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -501,6 +562,160 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #eumdr18
+      * #analyticalPerformance "analytical performance" "ability of the device to detect or measure a particular analyte"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "ISO 18113-1, 3.2.3"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso18113-1
+        * #measurementTrueness "trueness" "closeness of the mean of many measured values to a reference value"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.37, A.2.2; expressed as bias"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #measurementPrecision "precision" "closeness of repeated measurements to each other"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.32, A.2.3; expressed as standard deviation or coefficient of variation"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+          * #repeatability "repeatability" "precision under the same conditions within a short time"
+            * ^property[+].code = #dleType
+            * ^property[=].valueCode = #model
+            * ^property[+].code = #comment
+            * ^property[=].valueString = "ISO 18113-1, 3.2.33"
+            * ^property[+].code = #requirement
+            * ^property[=].valueCode = #iso18113-1
+          * #intermediatePrecision "intermediate precision" "precision within one location with some changed conditions"
+            * ^property[+].code = #dleType
+            * ^property[=].valueCode = #model
+            * ^property[+].code = #comment
+            * ^property[=].valueString = "ISO 18113-1, 3.2.22; the changed conditions have to be stated"
+            * ^property[+].code = #requirement
+            * ^property[=].valueCode = #iso18113-1
+          * #reproducibility "reproducibility" "precision across different locations, operators and measuring systems"
+            * ^property[+].code = #dleType
+            * ^property[=].valueCode = #model
+            * ^property[+].code = #comment
+            * ^property[=].valueString = "ISO 18113-1, 3.2.34"
+            * ^property[+].code = #requirement
+            * ^property[=].valueCode = #iso18113-1
+        * #analyticalSensitivity "analytical sensitivity" "change of the indication in relation to the change of the measured quantity"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.4, A.2.7; the standard advises against using this term in labelling; it has to be explained if used"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #analyticalSpecificity "analytical specificity" "ability to measure only the intended quantity in the presence of others"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.5, A.2.6"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+          * #analyticalInterference "analytical interference" "systematic effect of another substance or quantity on the measurement"
+            * ^property[+].code = #dleType
+            * ^property[=].valueCode = #model
+            * ^property[+].code = #comment
+            * ^property[=].valueString = "ISO 18113-1, 3.2.2; covers interfering quantities"
+            * ^property[+].code = #requirement
+            * ^property[=].valueCode = #iso18113-1
+          * #crossReactivity "cross-reactivity" "degree to which a substance other than the analyte binds to the reagent"
+            * ^property[+].code = #dleType
+            * ^property[=].valueCode = #model
+            * ^property[+].code = #comment
+            * ^property[=].valueString = "ISO 18113-1, 3.2.14"
+            * ^property[+].code = #requirement
+            * ^property[=].valueCode = #iso18113-1
+        * #detectionLimit "detection limit" "lowest value at which the presence of the analyte can be reported with a stated confidence"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.16, A.2.8; also called limit of detection (LoD)"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #quantitationLimit "quantitation limit" "lowest value that can be measured with a stated uncertainty"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.49, A.2.8; also called limit of quantitation (LoQ)"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #linearity "linearity" "results are directly proportional to the concentration within a given interval"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.24, A.2.9"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #measuringInterval "measuring interval" "interval of values that can be measured with the stated uncertainty"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.1.52, A.2.11; also called measuring range"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #measurementUncertainty "measurement uncertainty" "parameter describing the dispersion of the values attributed to the measured quantity"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.38, A.2.5"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+      * #clinicalPerformance "clinical performance" "ability of the device to yield results that correlate with a clinical condition"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #abstract
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "ISO 18113-1, 3.2.10"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso18113-1
+        * #diagnosticSensitivity "diagnostic sensitivity" "ability to give positive results when the condition is present"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.17, A.2.10"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #diagnosticSpecificity "diagnostic specificity" "ability to give negative results when the condition is absent"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.18, A.2.10"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #positivePredictiveValue "positive predictive value" "ability to separate true positive from false positive results in a given population"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.46; PPV"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #negativePredictiveValue "negative predictive value" "ability to separate true negative from false negative results in a given population"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.47; NPV"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #likelihoodRatio "likelihood ratio" "likelihood of a result in persons with the condition compared to persons without it"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.23"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #cutOffValue "cut-off value" "value used as decision limit between presence and absence of a condition"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #model
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.2.15"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
     * #indication "indication" "indications for the use of the device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -573,6 +788,55 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #eumdr32
       * ^property[+].code = #comment
       * ^property[=].valueString = "please verify!"
+    * #analyte "analyte" "component that is measured or detected in the sample and named in the test (e.g. glucose)"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.4, 4.4.2"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #limitationOfProcedure "limitation of the procedure" "situation in which the examination procedure cannot perform as intended"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.41, 4.8.1; not to be confused with limitation (human behavior)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #advisoryNotice "advisory notice" "notice issued after delivery with additional information or advice on use, modification, return or destruction of the device"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.2, 4.7.2; not part of the label"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #changeInformation "change information" "information that draws attention to changes in the intended use or in the information needed for safe use"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 4.7.1"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #ifuAccessInformation "access to the instructions for use" "information on how to obtain the correct version of the instructions for use if no paper version is supplied"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 4.6.8"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #biologicalReferenceInterval "biological reference interval" "interval of values found in a defined reference population"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.9"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #metrologicalTraceability "metrological traceability" "documented chain of calibrations that links a result to a reference"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.54, A.2.2"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #instruction "instruction" "any kind of instruction for someone"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -590,11 +854,20 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #iso20417
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #en50419
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
     * #requirement "requirement" "any kind of requirement in combination with this device"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #assistanceInstruction "assistance instruction" "instruction on how the user can obtain assistance"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 4.10"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #risk "risk" "risk when using the product"
     * ^property[+].code = #comment
     * ^property[=].valueString = "this branch is mentioned and belongs to the general development of MDs but is not further considered here"
@@ -645,6 +918,13 @@ This list is also referred to as *digital label element library*.
     * #riskControlMeasure "risk control measure" "risk control measure"
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #useError "use error" "action or omission of the user that leads to a different result than intended by the manufacturer"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #abstract
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.90, 4.8.2; not to be confused with error (hint)"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #intendedUse "intended use" "description of the intended use (normally in combination with any risk)"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -652,6 +932,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #iso20417
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #kpiTable
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
   * #criticalCharacteristic "critical characteristics" "critical characteristics"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -793,6 +1075,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
     * #donorIdentifier "donor identifier" "identifier for the donor"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -924,6 +1208,13 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #kpiTable
+    * #componentName "component name" "name of a component, used identically in the instructions for use and on the containers"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 4.9.1, 4.9.2"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #address "address" "address and parts thereof"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -1041,11 +1332,15 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "also called expiry date or use-by date (ISO 18113-1, 3.1.22)"
     * #revisionDate "revision date" "revision date"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
     * #implantationDate "date of implantation" "date on which the device was implanted, entered by the health institution"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
@@ -1238,16 +1533,27 @@ This list is also referred to as *digital label element library*.
       * #conformityDeclarationEU "EU conformity declaration"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #legal
+    * #consultInstructionStatement "statement to read the instructions for use" "statement telling the user to read the instructions for use before using the device"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #model
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 4.1.3; the symbol may be used instead"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #contactInformation "contact" "contact information"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
     * #telephoneNumber "telephone" "telephone number"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
       * #mobilePhone "mobile" "mobile phone number"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #model
@@ -1268,6 +1574,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #model
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #dataCarrier "data carrier"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -1278,11 +1586,15 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
   * #educationalLevel "educational level"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
   * #timeOfSynchronisation "time of synchronisation"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #model
@@ -1308,6 +1620,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #model
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
     * #unitSI "SI units" "SI"
       * ^property[+].code = #comment
       * ^property[=].valueString = "handled via datatype"
@@ -1715,11 +2029,15 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #property
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
   * #nonSterile "non-sterile"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #property
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
   * #sealed "sealed"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #property
@@ -1766,6 +2084,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #iso20417
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #en50419
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
     * #visible "visible"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #property
@@ -1818,6 +2138,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #property
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
   * #strength "strength"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #property
@@ -1927,6 +2249,27 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #property
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #kpiTable
+  * #selfTesting "self-testing" "the device is intended to be used by lay users on themselves (true) or not (false)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "ISO 18113-1, 3.1.79"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
+  * #nearPatientTesting "near-patient testing" "the device is intended for testing near the patient, outside a central laboratory (true) or not (false)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "ISO 18113-1, 3.1.60; also called point-of-care testing"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
+  * #microbiologicalState "microbiological state" "microbiological state of the device (e.g. sterile, microbiologically controlled)"
+    * ^property[+].code = #dleType
+    * ^property[=].valueCode = #property
+    * ^property[+].code = #comment
+    * ^property[=].valueString = "ISO 18113-1, 4.5; not to be confused with state (address)"
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
 
 // ======================= VALUES (TEXTS + NUMERIC VALUES) ==========================================
 
@@ -2022,6 +2365,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
       * #electricalWarning "electrical warning" "warning about electrical hazards (e.g. electric shock) and the precautions to avoid them"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2032,6 +2377,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
     * #contraIndication "contraindication"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
@@ -2154,6 +2501,48 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+    * #aidToDiagnosis "aid to diagnosis" "provides additional information to help determine a clinical status; not the only basis for the decision"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.3"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #screening "screening" "determines the status of a disease or disorder in persons without symptoms"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.78"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #prediction "prediction" "determines how likely a patient is to respond or react adversely to a therapy"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.61"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #predisposition "predisposition" "determines how likely a person without symptoms is to develop a disease"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.62"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #prognosis "prognosis" "measures factors linked to the clinical outcome independent of treatment"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.63"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
+    * #physiologicalStateDetermination "determination of physiological state" "evaluates the physiological state of a person"
+      * ^property[+].code = #dleType
+      * ^property[=].valueCode = #code
+      * ^property[+].code = #comment
+      * ^property[=].valueString = "ISO 18113-1, 3.1.17"
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #deviceFamily "device family" "group of devices of the same manufacturer with the same basic design and intended purpose"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
@@ -2222,6 +2611,20 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueString = "definition based on EU IVDR 2017/746 Article 2 (2) (please verify!)"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #kpiTable
+        * #calibrator "calibrator" "material with a known value that is used to calibrate an IVD instrument or system"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #code
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.1.13"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
+        * #controlMaterial "control material" "material used to verify the performance characteristics of an IVD medical device"
+          * ^property[+].code = #dleType
+          * ^property[=].valueCode = #code
+          * ^property[+].code = #comment
+          * ^property[=].valueString = "ISO 18113-1, 3.1.15"
+          * ^property[+].code = #requirement
+          * ^property[=].valueCode = #iso18113-1
       * #ivdInstrument "IVD instrument" "in vitro diagnostic medical device that is an instrument, apparatus, piece of equipment or system"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -2229,11 +2632,20 @@ This list is also referred to as *digital label element library*.
         * ^property[=].valueString = "definition based on EU IVDR 2017/746 Article 2 (2) (please verify!)"
         * ^property[+].code = #requirement
         * ^property[=].valueCode = #kpiTable
+      * #primarySampleCollectionDevice "primary sample collection device" "device intended to obtain, contain and preserve a primary sample"
+        * ^property[+].code = #dleType
+        * ^property[=].valueCode = #code
+        * ^property[+].code = #comment
+        * ^property[=].valueString = "ISO 18113-1, 3.1.66; also called specimen receptacle (IVDR)"
+        * ^property[+].code = #requirement
+        * ^property[=].valueCode = #iso18113-1
   * #edocumentationCarrier "carrier of e-documentation"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
     * #cdrom "CD-ROM"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #code
@@ -2679,6 +3091,8 @@ This list is also referred to as *digital label element library*.
     * #multipleLanguageNotNeeded "multiple language not needed"
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
   * #symbol "symbols"
     * ^property[+].code = #dleType
     * ^property[=].valueCode = #codesystem
@@ -2686,6 +3100,8 @@ This list is also referred to as *digital label element library*.
     * ^property[=].valueCode = #iso20417
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #en50419
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
     * #symbolOnPackage "symbols on package"
       * ^property[+].code = #dleType
       * ^property[=].valueCode = #abstract
@@ -3352,6 +3768,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
       * #rfid "rfid"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -3367,6 +3785,8 @@ This list is also referred to as *digital label element library*.
       * ^property[=].valueCode = #code
       * ^property[+].code = #requirement
       * ^property[=].valueCode = #iso20417
+      * ^property[+].code = #requirement
+      * ^property[=].valueCode = #iso18113-1
       * #barcode "barcode" "barcode"
         * ^property[+].code = #dleType
         * ^property[=].valueCode = #code
@@ -3451,6 +3871,8 @@ This list is also referred to as *digital label element library*.
   * #manufacturerInformation "manufacturer information" "information provided by manufacturer"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417
+    * ^property[+].code = #requirement
+    * ^property[=].valueCode = #iso18113-1
   * #manufacturerAddress "manufacturer address" "address of manufacturer"
     * ^property[+].code = #requirement
     * ^property[=].valueCode = #iso20417

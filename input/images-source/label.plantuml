@@ -56,7 +56,11 @@ class "Product Identification" as prodid #dfd {
     description: text
     deviceModel: string
     catalogNumber: code
+    gtin: Identifier
     size
+    netQuantity: Quantity
+    numberOfTests: integer
+    countryOfOrigin: code
 }
 
 class "UDI" as udi #dfd {
@@ -78,7 +82,7 @@ class "Symbol" as sym #dfd {
 }
 
 class "Responsible Organization" as org #dfd {
-    {field} role: code (manufacturer | authorized representative | importer)
+    {field} role: code (manufacturer | authorized representative | importer |\n manufacturing site)
     name: Name
     address: Address
 }
@@ -88,13 +92,28 @@ class "Safety and Handling \nInformation" as safety #dfd {
     precautions: text
     storageCondition: text
     sterility: code
+    microbiologicalState: code
     {field} use: code (single use | multiple use)
     mrSafetyStatus: code
 }
 
 class "Conformity Marking" as conf #dfd {
-    ceMark: boolean
-    notifiedBodyId: Identifier
+    {field} mark: code (CE | UKCA | EAC | WEEE | NRTL | ...)
+    {field} notifiedBodyId: Identifier (CE mark only)
+    certificationInfo: text
+}
+
+class "Rated Input" as rated #dfd {
+    voltage
+    frequency
+    current
+    power
+}
+
+class "IVD Use" as ivd #dfd {
+    inVitroDiagnosticsUse: boolean
+    selfTesting: boolean
+    nearPatientTesting: boolean
 }
 
 class "eIFU Reference" as eifu #dfd {
@@ -106,7 +125,9 @@ label "1" *-- "0..1" udi : contains >
 label "1" *-- "0..*" sym : shows >
 label "1" *-- "1..*" org : names >
 label "1" *-- "0..1" safety : contains >
-label "1" *-- "0..1" conf : shows >
+label "1" *-- "0..*" conf : shows >
+label "1" *-- "0..*" rated : contains >
+label "1" *-- "0..1" ivd : contains >
 label "1" *-- "0..1" eifu : refers to >
 
 udi "1" -- "0..*" dc : encoded in >

@@ -9,8 +9,10 @@ title MindMap with all details assembled so far
 + [[StructureDefinition-MindMap.html mindMap]]
 
 -- Risk Management
----_ Hazard
----_ Risk Mitigation
+---_ hazard
+---_ residual risk
+---_ use error
+---_ risk control measure
 -- Symbol
 ---_ [[CodeSystem-SafetySigns7010.html icon]]
 ---_ [[CodeSystem-SafetySign7010Category.html type]]
@@ -24,6 +26,19 @@ title MindMap with all details assembled so far
 ---_ technical description
 ---_ website
 ---_ compatibility statement
+---_ implant card
+---_ patient information leaflet
+---_ summary of safety and clinical performance (SSCP)
+---_ safety data sheet
+-- Actors
+---_ manufacturer
+---_ authorized representative
+---_ importer
+---_ distributor
+---_ user
+----_ professional
+----_ lay user
+---_ patient
 --[#bfb] Process
 ---_ producing
 ----_ manufacturing
@@ -34,10 +49,10 @@ title MindMap with all details assembled so far
 -----_ relabeling
 ----_ packaging
 -----_ repackaging
-----_ transport
------_ importing
------_ dispose
------_ registering
+----_ registering
+---_ transporting
+----_ importing
+----_ distributing
 ---_ process step
 ----_ before
 ----_ during
@@ -54,7 +69,7 @@ title MindMap with all details assembled so far
 ----_ cooling
 -----_ freezing
 ----_ heating
------_ sterilize
+----_ sterilizing
 ----_ storing
 ----_ disposing
 -----_ decontaminating
@@ -63,12 +78,18 @@ title MindMap with all details assembled so far
 ----_ handling condition
 ----_ storing condition
 ----_ risk elimination
+-- Conditions
+---_ storage
+---_ transport
+---_ use
 --[#ffb] Codes
 ---_ Country
 ---_ Language
 ---_ Symbol
 ----_ ISO 7000
 ----_ ISO 7010
+----_ ISO 15223
+----_ IEC 60417
 ---_ other..
 --[#ffb] Formats
 ---_ Date/Time
@@ -98,7 +119,6 @@ title MindMap with all details assembled so far
 +++_ property
 ++++_ single use/reusable
 ++++_ implantable
-++++_ disposable
 ++++_ sterilizable
 ++++_ consumable
 ++++_ sharp (edges)
@@ -108,35 +128,72 @@ title MindMap with all details assembled so far
 ++++_ other...
 +++_ date
 ++++_ production date
-++++_ expiry date
-++++_ date for safe use
+++++_ expiry date (= date until safe for use)
 +++_ Safety-related warnings or restrictions
 +++_ marking
 ++++_ CE
+++++_ UKCA
+++++_ EAC
+++++_ WEEE (EN 50419)
+++++_ NRTL (cULus, MET, CSA)
++++_ identification
+++++_ catalog number
+++++_ GTIN
+++++_ UDI
++++++_ UDI-DI
++++++_ UDI-PI
++++_ electrical information
+++++_ rated input
++++++_ voltage
++++++_ frequency
++++++_ current
++++++_ power
++++_ performance characteristics
+++++_ analytical performance
+++++_ clinical performance
+++ In vitro Diagnostics (IVD)
++++_ reagent
++++_ instrument
++++_ primary sample
++++_ analyte
++++_ self-testing
++++_ near-patient testing
+++ Kit
++++_ kit contents
++++_ calibrator
++++_ control material
 ++ Package
 +++_ content (what is contained)
 +++_ amount of contained devices
 ++ Container
 +++_ (as part of package)
++++_ immediate container
++++_ outer container
 ++ Specific (produced) Device
 +++_ Identification
 ++++_ Serial Number
 ++++_ Lot Number
 ++++_ Batch Number
-+++_ (detachable) component
 +++_ other....
-++ Battery
-+++_ replacable
-+++_ rechargeable
-+++_ material (LMT, ..)
-+++_ disposal
-+++_ capacity, ...
+++ Component
++++_ detachable component
++++_ module
++++_ fuse
++++_ circuit breaker
++++_ cover
++++_ reactive ingredient
 ++ Accessory
 +++_ identification
 +++_ description
 ++ Spare Part
 +++_ identification
 +++_ description
++++_ battery
+++++_ replaceable
+++++_ rechargeable
+++++_ material (LMT, ..)
+++++_ disposal
+++++_ capacity, ...
 ++ Information
 +++_ on Website
 +++_ on Package/Box

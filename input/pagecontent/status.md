@@ -20,10 +20,11 @@ The following sources are currently included:
 | ISO 20417:2026 - Medical devices - Information to be supplied by the manufacturer | [`iso20417`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-iso20417) | 439 | base of the library; complete, under review |
 | EN 50419 - Marking of electrical and electronic equipment with respect to separate collection of waste (WEEE) | [`en50419`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-en50419) | 33 | new; included, definitions partly missing |
 | KPI table (developed in WP1) | [`kpiTable`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-kpiTable) | 127 | new; all columns reviewed |
+| ISO 18113-1:2022 (EN ISO 18113-1:2024) - In vitro diagnostic medical devices - Information supplied by the manufacturer - Part 1 | [`iso18113-1`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-iso18113-1) | 77 | new; part 1 included, parts 2-5 open |
 {:.grid}
 
 An element can be required by more than one source. Further sources are only partly included so far:
-legal requirements ([`legal`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-legal), 41 elements),
+legal requirements ([`legal`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-legal), 44 elements),
 EU MDR Article 18 implant card ([`eumdr18`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-eumdr18), 19),
 EU MDR Article 32 SSCP ([`eumdr32`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-eumdr32), 9) and
 the CLP Regulation ([`euclp`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-euclp), 4).
@@ -107,6 +108,21 @@ Findings from the review that are relevant beyond this dataset:
 * free-text fields ("additional text") mix unrelated content; every piece of information should be mapped to a dedicated element
 * flags (e.g. "symbol shown: yes/no") are partly inconsistent with the texts; the element itself, together with its symbol, is more reliable than a separate flag
 * product names, identifiers and markings exist in several renditions (trade name vs. name on the label, GTIN vs. UDI-DI of variants)
+
+### ISO 18113-1
+
+ISO 18113-1 contains the terms, definitions and general requirements for the information supplied with in vitro diagnostic (IVD) medical devices.
+The general requirements (clause 4) were linked to 26 existing elements of the library. The following 54 concepts are new:
+
+* **references:** ISO 13485, IEC 62366-1 and the IVD Regulation (EU) 2017/746 ([`euivdr`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-euivdr))
+* **product and packaging:** [`kit`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-kit), calibrator, control material, reactive ingredient, immediate and outer container, primary sample and its collection device, [`analyte`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-analyte)
+* **intended use:** self-testing, near-patient testing, and further types of purpose (aid to diagnosis, screening, prediction, predisposition, prognosis, determination of a physiological state)
+* **information and statements:** e.g. microbiological state, component name, limitation of the procedure, use error, advisory notice, safety data sheet, access to the instructions for use, assistance
+* **performance characteristics:** [`analyticalPerformance`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-analyticalPerformance) (e.g. trueness, precision, detection limit, measuring interval) and [`clinicalPerformance`](CodeSystem-DigitalLabelElement.html#DigitalLabelElement-clinicalPerformance) (e.g. diagnostic sensitivity and specificity, predictive values), biological reference interval, metrological traceability
+
+Elements that are only defined in part 1 (e.g. lot, serial number) are not marked with this requirement:
+parts 2-5 specify what has to be given on the label and in the instructions for use.
+Purely metrological terms are not included.
 
 ### Open Issues
 

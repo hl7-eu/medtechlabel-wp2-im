@@ -13,6 +13,7 @@ abstract class "Instructions for Use" as ifu #dfd {
     language: code [1..*]
     revisionDate: Date
     versionIdentifier: string
+    changeInformation: text [0..1]
 }
 
 class "paper \nInstructions for Use" as pifu #dfd
@@ -38,6 +39,8 @@ class "Use Information" as use #dfd {
 class "Benefit and Performance" as perf #dfd {
     clinicalBenefit: text [0..1]
     performanceCharacteristics: text
+    analyticalPerformance: text [0..*]
+    clinicalPerformance: text [0..*]
     sscpLink: URL [0..1]
 }
 
@@ -85,11 +88,23 @@ class "Accessory / \nCompatible Device" as acc #dfd {
     compatibilityStatement: text
 }
 
+class "Examination (IVD)" as exam #dfd {
+    analyte: code [1..*]
+    primarySample: code [1..*]
+    limitationsOfProcedure: text [0..*]
+    biologicalReferenceInterval: text [0..*]
+}
+
+class "Assistance and Access" as assist #dfd {
+    assistance: text
+    {field} ifuAccess: text [0..1] (if not supplied on paper)
+}
+
 ' ---------------- context ----------------
 
 class "Device" as dev #dfd {
     name: string
-    udiDi: GTIN
+    udiDi: Identifier
     catalogNumber: code
 }
 
@@ -135,6 +150,8 @@ ifu *-right- "0..1" cond
 ifu *-right- "0..1" life
 ifu *-right- "0..1" mat
 ifu *-right- "0..*" acc
+ifu *-right- "0..1" exam
+ifu *-right- "1" assist
 safety *-- "0..1" mr
 
 use .[hidden]down. perf
@@ -145,6 +162,8 @@ ster .[hidden]down. cond
 cond .[hidden]down. life
 life .[hidden]down. mat
 mat .[hidden]down. acc
+acc .[hidden]down. exam
+exam .[hidden]down. assist
 
 pil .[hidden]down. usr
 usr .[hidden]down.  sscp

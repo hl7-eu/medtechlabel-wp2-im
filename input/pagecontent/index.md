@@ -224,7 +224,7 @@ Following some standards that may or may not be of relevance:
 | ISO 14971 | Risk Management Process | open | Content and semantics <br>Assurance and decisions | supporting |
 | ISO 15223 | Medical devices - Symbols to be used with information to be supplied by the manufacturer | open | Presentation<br>Content and semantics | primary | 
 | ISO 17664 | Processing instructions and supporting validation | open | Information set <br> Assurance and decisions| supporting |
-| ISO 18113, Parts 1-5 | IVD information by product and intended user | open | Product and use profile <br>Content and semantics | primary |
+| ISO 18113, Parts 1-5 | IVD information by product and intended user | part 1 included, parts 2-5 open | Product and use profile <br>Content and semantics | primary |
 | ISO/IEC 18975 | Internet links from product identifcation | open |Access service<br> Content and Semantics | primary |
 | **ISO 20417:2026** | Medical devices - Information to be supplied by the manufacturer | included | Product and use profile<br> Content and semantics | primary | used as pilot for analysis |
 | ISO 22742:2010 | QR Code | open |

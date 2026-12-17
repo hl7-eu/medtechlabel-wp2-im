@@ -1,0 +1,106 @@
+@startuml
+
+' for edits place into comment
+' to be included for rendering
+skinparam svgDimensionStyle false
+
+title Information Model: In vitro Diagnostics (ISO 18113-1)
+
+' ---------------- device ----------------
+
+class "IVD Device" as ivd #ffa {
+    {field} purpose: code [1..*] (diagnostics, screening, monitoring, ..)
+    selfTesting: boolean
+    nearPatientTesting: boolean
+    microbiologicalState: code
+}
+
+class "IVD Reagent" as reagent #ffa
+class "IVD Instrument" as instrument #ffa
+class "Primary Sample \nCollection Device" as collector #ffa
+
+ivd <|-- reagent
+ivd <|-- instrument
+ivd <|-- collector
+
+class "Kit" as kit #ffa {
+    kitContents: text
+    numberOfTests: integer
+}
+
+class "Calibrator" as cal #ffa
+class "Control Material" as ctrl #ffa
+class "Reactive \nIngredient" as ingredient #ffa
+
+reagent <|-- cal
+reagent <|-- ctrl
+
+' ---------------- examination ----------------
+
+class "Analyte" as analyte #dfd {
+    name: string
+}
+
+class "Primary Sample" as sample #dfd {
+    type: code
+}
+
+class "Biological Reference \nInterval" as refint #dfd {
+    interval: Range
+    population: text
+}
+
+class "Limitation of \nthe Procedure" as limit #dfd {
+    description: text
+}
+
+' ---------------- performance ----------------
+
+class "Analytical Performance" as aperf #dfd {
+    trueness
+    precision
+    analyticalSpecificity
+    detectionLimit
+    quantitationLimit
+    linearity
+    measuringInterval
+    measurementUncertainty
+}
+
+class "Clinical Performance" as cperf #dfd {
+    diagnosticSensitivity
+    diagnosticSpecificity
+    positivePredictiveValue
+    negativePredictiveValue
+    likelihoodRatio
+    cutOffValue
+}
+
+class "Metrological \nTraceability" as trace #dfd {
+    reference: text
+}
+
+' ---------------- relationships ----------------
+
+ivd "0..*" -right- "1..*" analyte : detects or measures >
+analyte "0..*" -- "1..*" sample : contained in >
+analyte "1" -- "0..*" refint : has >
+collector "0..*" -- "1..*" sample : collects >
+
+ivd "1" -- "0..*" aperf : has >
+ivd "1" -- "0..*" cperf : has >
+ivd "1" -- "0..*" limit : has >
+
+kit o-- "0..*" reagent : contains >
+kit o-- "0..*" collector : contains >
+reagent o-- "0..*" ingredient : contains >
+cal "0..*" -- "0..*" instrument : calibrates >
+cal "1" -- "0..1" trace : has >
+ctrl "0..*" -- "0..*" ivd : verifies performance of >
+
+legend
+<font color=olive>yellow: devices and their parts</font>
+<font color=green>green: information about the examination and its performance</font>
+end legend
+
+@enduml

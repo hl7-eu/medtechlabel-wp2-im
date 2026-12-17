@@ -13,11 +13,11 @@ and sort it a little bit.
 {% include mindmap.svg %}
 </div>
 
-The (information model)[informationmodel.html] will be derived out of it.
+The [information model](informationmodel.html) will be derived out of it.
 
 ### Definitions / Glossary
 
-For an explanation of terms please see the (glossary)[glossary.html].
+For an explanation of terms please see the [glossary](glossary.html).
 
 ### Comments
 
